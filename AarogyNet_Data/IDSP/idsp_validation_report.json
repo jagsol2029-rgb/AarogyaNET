@@ -1,0 +1,378 @@
+{
+  "generatedAtIso": "2026-12-23T19:15:27.591Z",
+  "summary": {
+    "weeksCovered": "1–13 (2026)",
+    "weeks9To13PagesExtracted": 128,
+    "weeks9To13RecordsExtracted": 227,
+    "weeks9To13ChartReferenceTotal": 227,
+    "weeks9To13ExactChartMatch": true,
+    "combinedRecordsWeeks1To13": 529,
+    "combinedExpectedChartTotal": 529,
+    "combinedCurrentWeekRecords": 470,
+    "combinedLateReportedRecords": 59,
+    "missingSequenceNumbers1To529": [],
+    "duplicateUniqueIds": [],
+    "uniqueStatesUts": 30,
+    "uniqueDistrictPairs": 266,
+    "uniqueNormalizedDiseases": 36,
+    "totalCasesReported": 15669,
+    "totalDeathsReported": 17,
+    "casesMissingCount": 0,
+    "deathsMissingCount": 0,
+    "startDateMissingCount": 0,
+    "reportingDateMissingCount": 59,
+    "reportingDateMissingAllLate": true
+  },
+  "weeklyReconciliation": [
+    {
+      "weekNumber": 1,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "29th December 2025 to 4th January 2026",
+      "expectedAlerts": 29,
+      "extractedAlerts": 29,
+      "onTimeAlerts": 27,
+      "lateAlerts": 2,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 13,
+      "nilReports": 1,
+      "statesWithTableRows": 12,
+      "statesCheckExact": true,
+      "totalCases": 1110,
+      "totalDeaths": 4
+    },
+    {
+      "weekNumber": 2,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "5th January 2026 to 11th January 2026",
+      "expectedAlerts": 26,
+      "extractedAlerts": 26,
+      "onTimeAlerts": 25,
+      "lateAlerts": 1,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 15,
+      "nilReports": 1,
+      "statesWithTableRows": 14,
+      "statesCheckExact": true,
+      "totalCases": 910,
+      "totalDeaths": 0
+    },
+    {
+      "weekNumber": 3,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "12th January 2026 to 18th January 2026",
+      "expectedAlerts": 27,
+      "extractedAlerts": 27,
+      "onTimeAlerts": 23,
+      "lateAlerts": 4,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 13,
+      "nilReports": 1,
+      "statesWithTableRows": 12,
+      "statesCheckExact": true,
+      "totalCases": 760,
+      "totalDeaths": 1
+    },
+    {
+      "weekNumber": 4,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "19th January 2026 to 25th January 2026",
+      "expectedAlerts": 40,
+      "extractedAlerts": 40,
+      "onTimeAlerts": 34,
+      "lateAlerts": 6,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 14,
+      "nilReports": 1,
+      "statesWithTableRows": 13,
+      "statesCheckExact": true,
+      "totalCases": 1079,
+      "totalDeaths": 0
+    },
+    {
+      "weekNumber": 5,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "26th January 2026 to 1st February 2026",
+      "expectedAlerts": 40,
+      "extractedAlerts": 40,
+      "onTimeAlerts": 36,
+      "lateAlerts": 4,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 19,
+      "nilReports": 1,
+      "statesWithTableRows": 18,
+      "statesCheckExact": true,
+      "totalCases": 1592,
+      "totalDeaths": 0
+    },
+    {
+      "weekNumber": 6,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "2nd February 2026 to 8th February 2026",
+      "expectedAlerts": 40,
+      "extractedAlerts": 40,
+      "onTimeAlerts": 40,
+      "lateAlerts": 0,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 15,
+      "nilReports": 1,
+      "statesWithTableRows": 14,
+      "statesCheckExact": true,
+      "totalCases": 1068,
+      "totalDeaths": 2
+    },
+    {
+      "weekNumber": 7,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "9th February 2026 to 15th February 2026",
+      "expectedAlerts": 42,
+      "extractedAlerts": 42,
+      "onTimeAlerts": 40,
+      "lateAlerts": 2,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 16,
+      "nilReports": 1,
+      "statesWithTableRows": 15,
+      "statesCheckExact": true,
+      "totalCases": 1421,
+      "totalDeaths": 1
+    },
+    {
+      "weekNumber": 8,
+      "reportFilename": "2026weekly data for arogyaNet .pdf",
+      "periodLabel": "16th February 2026 to 22nd February 2026",
+      "expectedAlerts": 58,
+      "extractedAlerts": 58,
+      "onTimeAlerts": 51,
+      "lateAlerts": 7,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 16,
+      "nilReports": 0,
+      "statesWithTableRows": 16,
+      "statesCheckExact": true,
+      "totalCases": 2149,
+      "totalDeaths": 2
+    },
+    {
+      "weekNumber": 9,
+      "reportFilename": "9 week 26.pdf",
+      "periodLabel": "23rd February 2026 to 1st March 2026",
+      "expectedAlerts": 68,
+      "extractedAlerts": 68,
+      "onTimeAlerts": 56,
+      "lateAlerts": 12,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 21,
+      "nilReports": 1,
+      "statesWithTableRows": 20,
+      "statesCheckExact": true,
+      "totalCases": 1556,
+      "totalDeaths": 3
+    },
+    {
+      "weekNumber": 10,
+      "reportFilename": "10 week 26.pdf",
+      "periodLabel": "2nd March 2026 to 8th March 2026",
+      "expectedAlerts": 41,
+      "extractedAlerts": 41,
+      "onTimeAlerts": 37,
+      "lateAlerts": 4,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 18,
+      "nilReports": 1,
+      "statesWithTableRows": 17,
+      "statesCheckExact": true,
+      "totalCases": 799,
+      "totalDeaths": 0
+    },
+    {
+      "weekNumber": 11,
+      "reportFilename": "11 week 26.pdf",
+      "periodLabel": "9th March 2026 to 15th March 2026",
+      "expectedAlerts": 41,
+      "extractedAlerts": 41,
+      "onTimeAlerts": 38,
+      "lateAlerts": 3,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 20,
+      "nilReports": 1,
+      "statesWithTableRows": 19,
+      "statesCheckExact": true,
+      "totalCases": 1255,
+      "totalDeaths": 0
+    },
+    {
+      "weekNumber": 12,
+      "reportFilename": "12 week 26.pdf",
+      "periodLabel": "16th March 2026 to 22nd March 2026",
+      "expectedAlerts": 34,
+      "extractedAlerts": 34,
+      "onTimeAlerts": 26,
+      "lateAlerts": 8,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 16,
+      "nilReports": 1,
+      "statesWithTableRows": 15,
+      "statesCheckExact": true,
+      "totalCases": 901,
+      "totalDeaths": 1
+    },
+    {
+      "weekNumber": 13,
+      "reportFilename": "13 week 26.pdf",
+      "periodLabel": "23rd March 2026 to 29th March 2026",
+      "expectedAlerts": 43,
+      "extractedAlerts": 43,
+      "onTimeAlerts": 37,
+      "lateAlerts": 6,
+      "matchesChart": true,
+      "statesSubmittedInclNil": 17,
+      "nilReports": 1,
+      "statesWithTableRows": 16,
+      "statesCheckExact": true,
+      "totalCases": 1069,
+      "totalDeaths": 3
+    }
+  ],
+  "historicalVectorChartValidationW13": {
+    "allExactMatch2026": true,
+    "rows": [
+      {
+        "diseaseNormalized": "Acute Diarrhoeal Disease",
+        "chart2026Estimate": 66,
+        "extractedW1ToW13TableCount": 66,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Acute Diarrhoeal Disease (Klebsiella)",
+        "chart2026Estimate": 1,
+        "extractedW1ToW13TableCount": 1,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Acute Encephalitis Syndrome (AES)",
+        "chart2026Estimate": 0,
+        "extractedW1ToW13TableCount": 0,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Acute Flaccid Paralysis",
+        "chart2026Estimate": 0,
+        "extractedW1ToW13TableCount": 0,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Acute Gastroenteritis",
+        "chart2026Estimate": 37,
+        "extractedW1ToW13TableCount": 37,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Acute Hepatitis",
+        "chart2026Estimate": 0,
+        "extractedW1ToW13TableCount": 0,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Adeno Virus",
+        "chart2026Estimate": 0,
+        "extractedW1ToW13TableCount": 0,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Animal Bite-Dog Bite",
+        "chart2026Estimate": 0,
+        "extractedW1ToW13TableCount": 0,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Chickenpox",
+        "chart2026Estimate": 120,
+        "extractedW1ToW13TableCount": 120,
+        "delta": 0
+      },
+      {
+        "diseaseNormalized": "Chickenpox & Rubella",
+        "chart2026Estimate": 1,
+        "extractedW1ToW13TableCount": 1,
+        "delta": 0
+      }
+    ]
+  },
+  "geographicMatchingAudit": {
+    "exactMatched": 13,
+    "aliasMatched": 2,
+    "alreadyPresent": 212,
+    "unresolved": []
+  },
+  "sourceAnomaliesPreserved": [
+    {
+      "recordId": "OR/RAY/2026/12/472",
+      "week": 12,
+      "type": "negative_reporting_lag",
+      "detail": "Printed onset date 17-03-2026 is after printed reporting date 16-03-2026 (-1 day lag). Raw dates preserved; never swapped."
+    },
+    {
+      "recordId": "BH/SAH/2026/12/483",
+      "week": 12,
+      "type": "disease_typo",
+      "detail": "Raw PDF prints \"Surpected Typhoid\"; normalized to \"Suspected Typhoid\" while retaining diseaseRaw."
+    },
+    {
+      "recordId": "AP/GUN/2026/12/453",
+      "week": 12,
+      "type": "comment_copy_paste_error",
+      "detail": "Guntur, Andhra Pradesh narrative reads \"Sub-District Mormugao, District Guntur\" (carried over from Goa row in PDF). Preserved verbatim."
+    },
+    {
+      "recordId": "KL/PAL/2026/11/428",
+      "week": 11,
+      "type": "comment_year_typo",
+      "detail": "Narrative prints \"07.03.36\" (likely typo for 07.03.26). Preserved verbatim."
+    },
+    {
+      "recordId": "KL/KOZ/2026/10/409",
+      "week": 10,
+      "type": "onset_date_narrative_mismatch",
+      "detail": "Table onset date is 03-02-2026 while Mpox Clade II narrative notes symptom onset 24.02.2026 and Sharjah return 28.02.2026. Preserved verbatim."
+    },
+    {
+      "recordId": "KL/K0T/2026/8/263",
+      "week": 8,
+      "type": "id_typo_zero_for_O",
+      "detail": "Prior Wk 1–8 PDF prints digit \"0\" instead of letter \"O\" in K0T. Preserved verbatim."
+    },
+    {
+      "recordId": "KL/ERN/2026/62–67",
+      "week": 2,
+      "type": "id_missing_week_segment",
+      "detail": "Prior Wk 1–8 PDF omits the week segment in Unique ID. Preserved verbatim."
+    },
+    {
+      "recordId": "WEEK-12-LATE-HEADER",
+      "week": 12,
+      "type": "table_heading_typo",
+      "detail": "DISEASE OUTBREAKS OF PREVIOUS WEEKS reported from LATE"
+    }
+  ],
+  "covid19StatusNotes": [],
+  "deliverableStatus": {
+    "source_manifest.json": "complete",
+    "idsp_weekly_summary_2026.json": "complete",
+    "idsp_weekly_summary_2026.csv": "complete",
+    "idsp_outbreak_records_2026.json": "complete",
+    "idsp_outbreak_records_2026.csv": "complete",
+    "idsp_disease_weekly_counts_2026.json": "complete",
+    "idsp_disease_weekly_counts_2026.csv": "complete",
+    "idsp_historical_comparison.json": "complete",
+    "idsp_reporting_status_2026.json": "complete",
+    "idsp_late_reported_outbreaks_2026.json": "complete",
+    "idsp_disease_aliases.json": "complete",
+    "idsp_validation_report.json": "complete",
+    "idsp_data_dictionary.md": "complete",
+    "original_pdfs_preserved_untouched": "complete",
+    "week_26_mh_pilot_isolated": "complete",
+    "historical_2022_2025_printed_numeric_table": "blocked (not present in source PDFs; vector-bar geometry extracted instead with exact 2026 cross-check)",
+    "non_reporting_state_names": "blocked (source PDF cover sheets only report aggregate counts)",
+    "district_population_and_bed_denominators": "blocked (absent from IDSP weekly PDFs; no fabricated rates)"
+  }
+}

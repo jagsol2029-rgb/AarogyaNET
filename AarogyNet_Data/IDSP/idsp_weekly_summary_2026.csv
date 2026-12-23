@@ -1,0 +1,14 @@
+weekNumber,reportFilename,periodLabel,periodStartIso,periodEndIso,pdfPages,statesSubmitted,nilReports,statesReportingInTable,expectedTotalAlerts,extractedCount,onTimeCount,lateReportedCount,totalCases,totalDeaths,matchesChartCount
+1,2026weekly data for arogyaNet .pdf,29th December 2025 to 4th January 2026,2025-12-29,2026-01-04,19,13,1,12,29,29,27,2,1110,4,true
+2,2026weekly data for arogyaNet .pdf,5th January 2026 to 11th January 2026,2026-01-05,2026-01-11,17,15,1,14,26,26,25,1,910,0,true
+3,2026weekly data for arogyaNet .pdf,12th January 2026 to 18th January 2026,2026-01-12,2026-01-18,17,13,1,12,27,27,23,4,760,1,true
+4,2026weekly data for arogyaNet .pdf,19th January 2026 to 25th January 2026,2026-01-19,2026-01-25,23,14,1,13,40,40,34,6,1079,0,true
+5,2026weekly data for arogyaNet .pdf,26th January 2026 to 1st February 2026,2026-01-26,2026-02-01,21,19,1,18,40,40,36,4,1592,0,true
+6,2026weekly data for arogyaNet .pdf,2nd February 2026 to 8th February 2026,2026-02-02,2026-02-08,23,15,1,14,40,40,40,0,1068,2,true
+7,2026weekly data for arogyaNet .pdf,9th February 2026 to 15th February 2026,2026-02-09,2026-02-15,27,16,1,15,42,42,40,2,1421,1,true
+8,2026weekly data for arogyaNet .pdf,16th February 2026 to 22nd February 2026,2026-02-16,2026-02-22,29,16,0,16,58,58,51,7,2149,2,true
+9,9 week 26.pdf,23rd February 2026 to 1st March 2026,2026-02-23,2026-03-01,36,21,1,20,68,68,56,12,1556,3,true
+10,10 week 26.pdf,2nd March 2026 to 8th March 2026,2026-03-02,2026-03-08,26,18,1,17,41,41,37,4,799,0,true
+11,11 week 26.pdf,9th March 2026 to 15th March 2026,2026-03-09,2026-03-15,25,20,1,19,41,41,38,3,1255,0,true
+12,12 week 26.pdf,16th March 2026 to 22nd March 2026,2026-03-16,2026-03-22,21,16,1,15,34,34,26,8,901,1,true
+13,13 week 26.pdf,23rd March 2026 to 29th March 2026,2026-03-23,2026-03-29,20,17,1,16,43,43,37,6,1069,3,true

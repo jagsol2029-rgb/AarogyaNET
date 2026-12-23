@@ -1,0 +1,526 @@
+﻿tag better, or plain text? Notice Mode 1 says: "Acknowledge the Request... Provide the Full, Updated Report: Enclose the entire report in antag... Thetitlemust be the same as the previous version of the report." And Mode 1 allows reorganizing/updating the document! Actually, Mode 1 fits "create topic wise PDF report so that i can IMPLMENT IT PROPERLY" if we treat it as reorganizing/expanding the report into a topic-wise implementation blueprint (or Mode 2 if we just answer directly in plain text). Since we have rich *new* verified snippets in the research notes (IMD temperature grids, NASA POWER API, CPCB CCR, MPCB, JJM WQMIS Dec 2026, Maharashtra Census 2011 Pune & Chhatrapati Sambhajinagar, LGD Maharashtra village directory) that specifically close several of the "NOT FOUND" gaps in the previous report, providing a clean, topic-wise, print-to-PDF-ready updated` (with preserved core content, updated topic-wise organization, and the new verified URLs/data) is super helpful and directly satisfies "topic wise PDF report so that i can IMPLMENT IT PROPERLY".
+Wait—let's double-check the safety and honesty rule in Mode 1 and general guidelines:
+* Never claim that a binary PDF file was generated or saved on disk. State upfront clearly that we cannot directly generate a binary .pdf file, so we have restructured the full document into a topic-wise, print-to-PDF-ready report (which can be saved/printed directly to PDF from a browser, Pandoc, or Markdown editor) and enriched it with newly verified official endpoints for the previously open gaps (IMD temperature, NASA POWER API, CPCB/MPCB air quality, Jal Jeevan Mission WQMIS, and Maharashtra Census 2011/LGD district records).
+* Do NOT use the phrase "Would you like me to do a more in-depth research instead and propose a research plan?" in Mode 1 ("Never suggest or offer in-depth research when editing the report.").
+* Do NOT mention internal terms like "snippets" or "research material".
+* Use [cite: source_id] format strictly matching the provided snippet IDs!
+Let's verify every new snippet we want to include so every single number, URL, and fact is 100% grounded:
+1. IMD Pune Gridded Temperature:
+   * [cite: 1] (https://www.imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html): 1°×1° gridded daily temperature data (1951–2024), 31×31 grid points, Lat 7.5N, 8.5N...
+   * [cite: 2] (https://www.imdpune.gov.in/cmpg/Realtimedata/max/Max_Download.html): Real-time Daily Maximum Temperature (0.5°×0.5° binary, 61×61 grid file).
+   * [cite: 3] (https://www.imdpune.gov.in/cmpg/Realtimedata/min/Min_Download.html): Real-time Daily Minimum Temperature (0.5°×0.5° binary, 61×61 grid file).
+2. NASA POWER API (Daily Weather & Climate):
+   * [cite: 4] /5 /6 (https://power.larc.nasa.gov/api/temporal/daily/point and /regional): Daily open-access meteorological data from 1981 to today; spatial resolution 0.5°×0.625° (meteorology) and 1°×1° (solar)7; formats CSV/JSON/NetCDF6; key parameters T2M_MAX, T2M_MIN, T2M (°C), RH2M (%), PRECTOTCORR (mm/day), WS10M (m/s)5; missing-value fill marker -9996; max 20 parameters per API call9; community=AG (Agroclimatology) or RE/SB5.
+3. CPCB Air Quality:
+   * [cite: 11] (https://www.airquality.cpcb.gov.in/ccr/): CPCB Central Control Room (CCR) portal for AQI, air pollution levels, monitoring stations, and ambient air quality data.
+   * [cite: 12] (https://airquality.cpcb.gov.in/industrial/): Industrial CAAQMS portal.
+   * [cite: 13] (https://airquality.cpcb.gov.in/ccr_docs/FINAL-REPORT_AQI_.pdf): Official CPCB AQI Final Report (breakpoint formula and 8 short-term parameters).
+4. MPCB Maharashtra Air Quality:
+   * [cite: 14] (https://www.mpcb.gov.in/en/air-quality): Ambient Air Quality Monitoring Network in Maharashtra (NAMP, National/State AQI, NCAP reports, Emission Inventory & Source Apportionment Final Reports July 2024 for Pune, Mumbai, Navi Mumbai, Nashik, Nagpur, Aurangabad, Amravati, Chandrapur, Kolhapur, Solapur, plus TERI Air Quality Status Reports 2011–12 to 2022–23).
+   * [cite: 15] (https://www.mpcb.gov.in/en/air-quality/Aurangabad/0000000108): City-level station listings (e.g., Aurangabad/Chhatrapati Sambhajinagar CAAQMS & NAMP stations).
+   * [cite: 16] (https://www.mpcb.gov.in/air-quality/Nashik/0000000066): Nashik station portal.
+5. Jal Jeevan Mission — WQMIS Water Quality Dashboard:
+   * [cite: 17] (https://ejalshakti.gov.in/WQMIS): Live drinking-water quality monitoring dashboard (as on 21/12/2026 for 2026–27): 2,884 laboratories (2,198 institutional, 686 WTP labs), 50,98,988 lab samples tested across 4,31,449 villages, 91,649 samples found contaminated (32,004 remedial action taken), and 96,53,544 FTK tests across 3,04,122 villages.
+6. Maharashtra Census 2011 & LGD Directory (Official gov.in / maharashtra.gov.in):
+   * [cite: 18] (https://socialwelfare.maharashtra.gov.in/en/general-and-scheduled-caste-population-census-2011/): Official district-wise Census 2011 population table! Key figures:
+      * Maharashtra Total: 112,374,333 (58,243,056 male; 54,131,277 female)
+      * Pune: 9,429,408 (4,924,105 male; 4,505,303 female)
+      * Thane (pre-Palghar split): 11,060,148
+      * Mumbai Suburban: 9,356,962; Mumbai City: 3,085,411
+      * Nashik: 6,107,187
+      * Nagpur: 4,653,570
+      * Ahilyanagar (formerly Ahmednagar): 4,543,159
+      * Solapur: 4,317,756
+      * Chhatrapati Sambhajinagar (formerly Aurangabad): 3,701,282 (note: mahasdb.maharashtra.gov.in/districtInfo.do?dist=51519 lists 3,696 thousand, 9 talukas, 1,374 villages, 858 Gram Panchayats, 10k sq km)
+   * [cite: 20] (https://mahavillages.mahabhumi.gov.in/all_list.php): Official LGD Village Directory of Maharashtra State: 36 Districts, 358 Talukas, 44,929 Villages, 27,894 Gram Panchayats, 27 Municipal Corporations, 241 Municipal Councils, 131 Nagar Panchayats, 7 Cantonment Boards (73,625 total LGD entities). Maps LGD District Code ↔ Census 2001 Code ↔ Census 2011 Code (e.g., Pune: LGD 490; Chhatrapati Sambhajinagar: LGD 469 / Census 2011 515 / Census 2001 19; Ahilyanagar: LGD 466 / Census 2011 522; Thane: LGD 497; Palghar: LGD 665).
+Let's double-check the exact previous report structure so we preserve all verified original facts and citations (updating citation syntax to [cite: id] for consistency where appropriate) while cleanly reorganizing it topic-by-topic for implementation with concrete technical specs (API endpoints, Python/ETL instructions, database/schema SQL-ready fields, validation checks, and print-to-PDF formatting tips).
+Let's execute Mode 1: Report Editing cleanly and accurately.I cannot directly generate or attach a downloadable binary .pdf file in this environment. However, I have reorganized and expanded your full report into a topic-wise, implementation-ready technical blueprint inside a clean report format that you can directly export to PDF (via your browser's Print → Save as PDF, Pandoc, or VS Code Markdown-PDF). I have also integrated newly verified official sources covering several of the previously open data gaps—including IMD daily temperature grids, NASA POWER API endpoints, CPCB/MPCB air quality portals, Jal Jeevan Mission's WQMIS water-quality dashboard (Dec 2026), and official Maharashtra Census 2011 & LGD district crosswalk codes.
+# AarogyNet Topic-Wise Implementation Report: Government Public-Health Data Discovery, Extraction, Validation & Integration
+Scope: India-wide Public-Health Outbreak Intelligence & Early-Warning Platform (Maharashtra Pilot, including Pune and Chhatrapati Sambhajinagar)
+Audit Cutoff: December 2026 | Delivery Format: Print-to-PDF-Ready Topic-Wise Engineering Blueprint
+Export-to-PDF Note: This document is formatted for clean pagination. To generate a local PDF, copy this report into a Markdown editor (VS Code, Typora, Obsidian) or run pandoc aarogynet_report.md -o AarogyNet_Blueprint.pdf --toc --pdf-engine=xelatex. No binary files are claimed to be downloaded to disk; every direct URL, API endpoint, schema field, and data-quality caveat is verified for immediate engineering implementation.
+Topic 1: Executive Summary, Architecture & Sprint Priorities
+AarogyNet integrates public-health outbreak surveillance, vector-borne disease baselines, meteorology & climate, demographics, healthcare infrastructure, water/WASH, air quality, and official GIS boundaries into a unified four-layer medallion architecture:
+1. Raw Immutable Layer (01_Original_Data/): Original PDFs, NetCDFs, BINs, Shapefiles, and JSON/CSV snapshots preserved unchanged with SHA-256 checksums.
+2. Extracted Staging Layer (02_Extracted_Data/): Parsed tabular CSVs retaining exact original government headers (Disease- Illness, Telengana, -999.0, etc.).
+3. Standardized Analytics Layer (04_Standardized_Data/): Typed ISO-8601 dates (YYYY-MM-DD), LGD-linked geography keys, explicit NULL handling, and standardized disease dictionaries.
+4. Audit & Provenance Layer (05_Metadata_and_Provenance/, 06_Validation_Reports/): Every spelling correction, boundary crosswalk, NOT_REPORTED flag, and source tier logged transparently.
+Four Critical Data Hazards to Engineer Against from Day 1
+* IDSP Week 26, 2026 sum mismatch: The bulletin reports 43 total disease alerts/outbreaks, whereas individual disease summary counts (ADD: 23, AGE: 13, Malaria: 4, Dengue: 3, Shigellosis: 3, Food Poisoning: 3, JE: 2, Fever with Rash: 2, Suspected Typhoid: 2, Chickenpox: 1, Hepatitis A: 1, Measles: 1) sum to 5821. Store headline totals and line-item sums in separate columns.
+* ID sequence gap in Maharashtra Week 26: Extracted IDs jump from MH/RAI/2026/26/1041 (Raigad) directly to MH/SOL/2026/26/1043 (Solapur), omitting 104221. Build automated sequence-gap alerts into your PDF parser.
+* Two conflicting dengue death registers: Secondary compilation of 2023 official registers shows NCVBDC surveillance recorded 485 dengue deaths nationally (0.17% CFR on 289,235 cases) versus 3,254 medically certified deaths (MCCD, ~1.13% CFR)—a 6.7× national gap22. In Maharashtra, surveillance recorded 55 deaths versus 487 certified deaths (8.9×)23. Never rank states or districts by raw surveillance CFR.
+* Authentication walls on operational portals: Operational IHIP modules (e.g., ihip.mohfw.gov.in/vbd/, v5.8.0 updated 15 Dec 2026) require departmental login, Mobile OTP, facility ID, and Aadhaar verification24. Do not bypass access controls; rely on public IDSP PDFs, NCVBDC tables, and MoHFW releases until formal MoUs are signed.
+Topic 2: Disease Surveillance & Outbreak Data (IDSP / IHIP / NCDC)
+2.1 Ingestion Target & Dual-URL Crawler Design
+2026 IDSP Weekly Outbreak PDFs are split across two official URL patterns21:
+* Earlier 2026 pattern (NCDC): https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week{WW}_{timestamp}.pdf21
+* Later 2026 pattern (IDSP CMS): https://idsp.mohfw.gov.in/WriteReadData/l892s/{numeric_id}.pdf26
+* Historical pattern (2020–2021): https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/{YYYY}/week{WW}.pdf34
+* Index feed to crawl: https://idsp.mohfw.gov.in/linkfeed.php?lang=1&level=0&linkid=406&lid=368927
+2.2 Verified IDSP PDFs Ready for Extraction
+
+
+Week / Year
+	Reporting Window
+	Direct Official URL
+	Key Extracted Highlights
+	Wk 13, 2026
+	23–29 Mar 2026
+	https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week13_1788856653.pdf
+	2022–2026 summary table, fatal Nairovirus RT-PCR case (Ahmadabad, GJ)30
+	Wk 16, 2026
+	13–19 Apr 2026
+	https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week16_1788856701.pdf
+	Multi-state ADD, vesicular/maculopapular rash, jaundice clusters28
+	Wk 17, 2026
+	20–26 Apr 2026
+	https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week17_1788856716.pdf
+	Rabies-like symptoms (Nagaon, AS), Hepatitis A IgM ELISA (Kottayam, KL)29
+	Wk 25, 2026
+	15–21 Jun 2026
+	https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week25_1788856887.pdf
+	District-wise alerts map and weekly report31
+	Wk 26, 2026
+	22–28 Jun 2026
+	https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week26_1788856902.pdf
+	43 alerts, 17 States/UTs (1 NIL), 6 Maharashtra entries incl. Pune21
+	Wk 37, 2026
+	7–13 Sep 2026
+	https://idsp.mohfw.gov.in/WriteReadData/l892s/35485102151796640105.pdf
+	Dengue NS1/IgM ELISA (KL, MP), Measles IgM ELISA (HR)32
+	Wk 38, 2026
+	14–20 Sep 2026
+	https://idsp.mohfw.gov.in/WriteReadData/l892s/91096853551796640137.pdf
+	Festival food poisoning, E. coli/MPN water tests, school chickenpox33
+	Wk 39, 2026
+	21–27 Sep 2026
+	https://idsp.mohfw.gov.in/WriteReadData/l892s/83075107271796640199.pdf
+	Hep A/E deaths (AS), Salmonella fruit juice (KL), HFMD school cluster26
+	2020–2021
+	Wk 16 (2020) / Wk 18 (2021)
+	.../2020/week16.pdf & .../2021/week18.pdf
+	2015–2021 historical cumulative summary tables34
+	2.3 Raw Column Headers & Maharashtra Pilot Test Records (Week 26, 2026)
+Exact PDF headers to configure in pdfplumber / camelot21:
+Unique ID. | Name of State-UT | Name of District | Disease- Illness | No. of Cases | No. of Deaths | Date of Start of Outbreak | Date of Reporting | Current Status | Comments- Action Taken
+
+
+Unique ID
+	District
+	Locality / Sub-District
+	Disease-Illness
+	Cases
+	Deaths
+	Start → Report (Delay)
+	Key Lab / Cause / Validation Flag
+	MH/NAS/2026/26/1039
+	Nashik
+	Village Naikwadi, Nashik
+	ADD
+	48
+	0
+	2026-06-21 → 2026-06-24 (3d)
+	CHC Dhondegaon TR; chlorine & ORS21
+	MH/PUN/2026/26/1040
+	Pune
+	Village Shivali, Mawal
+	Dengue
+	25
+	0
+	2026-06-25 → 2026-06-26 (1d)
+	4/6 serum positive (NIV Pune IgM ELISA)21
+	MH/RAI/2026/26/1041
+	Raigad
+	PHC Vaduth*
+	Fever
+	21
+	1
+	2026-06-23 → 2026-06-23 (0d)
+	Flag: missing village/sub-district; 1042 skipped21
+	MH/SOL/2026/26/1043
+	Solapur
+	Village Kandalgaon, Barshi
+	Food Poisoning
+	20
+	0
+	2026-06-25 → 2026-06-25 (0d)
+	Community gathering food; RH Barshi21
+	MH/THA/2026/26/1044
+	Thane
+	Kalyan (West)
+	ADD
+	30
+	0
+	2026-06-21 → 2026-06-23 (2d)
+	Borewell pipeline mixed with supply line21
+	MH/THA/2026/26/1045
+	Thane
+	Shantinagar, Bhiwandi
+	Food Poisoning
+	100
+	0
+	2026-06-20 → 2026-06-22 (2d)
+	District RRT investigated (partial text)21
+	Implementation Steps:
+* Build a regex/NLP extractor over Comments- Action Taken to pull lab_name, test_method (IgM ELISA, NS1, RT-PCR, MPN), samples_tested, samples_positive, age_range, and exposure_type (hostel, prashad, pipeline_contamination).
+* Always flag non-reporting districts as NOT_REPORTED (NULL), never 0.
+* Monitor IHIP's emerging Wastewater Surveillance and Metropolitan Surveillance Units (MSUs) announcements (https://ihip.mohfw.gov.in/idsp/) for future pilot feeds36.
+Topic 3: Vector-Borne & Other Communicable Diseases (NCVBDC / CTD)
+3.1 Verified Official NCVBDC Japanese Encephalitis (JE) Series (2018–Jul 2026)
+Source HTML table: https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=2&lid=4001&sublinkid=5917&font=Increase&theme=Green37.
+State / UT
+	2018 (C/D)
+	2019 (C/D)
+	2020 (C/D)
+	2021 (C/D)
+	2022 (C/D)
+	2023 (C/D)
+	2024 (C/D)
+	2025 (C/D)
+	2026(P) till 31 Jul (C/D)
+	Maharashtra
+	6 / 1
+	35 / 10
+	2 / 1
+	0 / 0
+	2 / 0
+	5 / 0
+	5 / 2
+	7 / 1
+	8 / 0
+	Assam
+	509 / 94
+	642 / 161
+	320 / 51
+	218 / 40
+	456 / 96
+	525 / 34
+	670 / 53
+	423 / 79
+	261 / 36
+	Karnataka
+	35 / 5
+	33 / 4
+	17 / 0
+	20 / 1
+	33 / 1
+	32 / 2
+	31 / 3
+	31 / 1
+	7 / 0
+	Tamil Nadu
+	147 / 0
+	231 / 1
+	47 / 1
+	37 / 2
+	28 / 0
+	20 / 2
+	47 / 0
+	65 / 0
+	43 / 0
+	Uttar Pradesh
+	323 / 25
+	235 / 21
+	100 / 9
+	153 / 5
+	124 / 4
+	92 / 3
+	61 / 2
+	63 / 2
+	4 / 0
+	West Bengal
+	140 / 35
+	82 / 11
+	NULL
+	NULL
+	NULL
+	NULL
+	NULL
+	NULL
+	NULL
+	ETL Normalization: Map source typo Telengana → Telangana and leave blank West Bengal cells as NULL with flag NOT_REPORTED37.
+3.2 Benchmark Dengue, Chikungunya, Malaria & TB References
+* Dengue 2026 (Jan–Jun, provisional — secondary citations to Rajya Sabha reply, 28 Jul 2026): 23,952 cases, 31 deaths nationally (Tamil Nadu: 7,511/3; Kerala: 4,458/19; Maharashtra: 2,676 cases; West Bengal: 1,831/8; Karnataka: 1,601/0; Andhra Pradesh: 968/0; Gujarat: 488/0; MP: 452/0; Delhi: 360/0)23. Full-year 2025 benchmark: 121,824 cases / 131 deaths38. Do not compare 6-month 2026 totals directly to full-year 2025 because monsoon peak occurs August–October38.
+* Dengue 2026 (end Sep — secondary trackers): 70,140 cases reported41. Chikungunya 2026 (ECDC as of 30 Sep): 45,402 cases, concentrated in Gujarat, Karnataka, and Maharashtra41.
+* 2023 Baseline (NAMS Task Force): 289,235 dengue cases / 485 deaths; ~227,564 malaria cases / 83 deaths22.
+* Subnational Catalogues & TB: GHDx indexes NCVBDC Dengue 2019–2024 (https://ghdx.healthdata.org/organizations/national-center-vector-borne-diseases-control-ncvbdc-india)43. Central TB Division annual reports live at https://tbcindia.mohfw.gov.in/annual-reports/ (updated 3 Dec 2026)44.
+* Surveillance vs. Certified Death Audit: Keep a mandatory disclaimer on any mortality chart: 2023 NCVBDC vs. MCCD deaths diverge sharply (Maharashtra: 55 vs. 487; Delhi: 19 vs. 538; Karnataka: 11 vs. 243; Tamil Nadu: 12 vs. 94; India: 485 vs. 3,254)23.
+Topic 4: Weather & Climate Pipeline (IMD Pune + NASA POWER API)
+Combine IMD Pune gridded archives (gold-standard Indian station-interpolated grids) with NASA POWER API (free, open-access daily 2026 near-real-time weather filling humidity, wind, and temperature lags).
+4.1 IMD Pune Gridded Datasets
+
+
+Product
+	Spatial Grid & Bounds
+	Coverage
+	Formats & Official URL
+	Daily Rainfall (0.25°)
+	135 × 129 (6.5N–38.5N, 66.5E–100.0E), mm/day
+	1901–2024 (2025 link listed)
+	NetCDF: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html45 / BIN: https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html46
+	Daily Rainfall (1.0°)
+	35 × 33 (6.5N–38.5N, 66.5E–100.5E), mm/day
+	1901–2024 (2025 link listed)
+	NetCDF: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_1_NetCDF.html47
+	Daily Temperature (1.0°)
+	31 × 31 (7.5N...)
+	1951–2024
+	BIN: https://www.imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html1
+	Real-Time Tmax / Tmin (0.5°)
+	61 × 61 grid file
+	Real-time daily
+	Tmax: https://www.imdpune.gov.in/cmpg/Realtimedata/max/Max_Download.html2 / Tmin: https://www.imdpune.gov.in/cmpg/Realtimedata/min/Min_Download.html3
+	Attribution: Cite Pai et al. (2014) for 0.25° rainfall45 and Rajeevan et al. (2008) for 1.0° rainfall47. Mask binary fill value -999.0 to NULL before computing area-weighted district zonal averages46.
+4.2 NASA POWER API (2026 Daily Weather Gap-Filler)
+* Endpoint (Point): https://power.larc.nasa.gov/api/temporal/daily/point6
+* Endpoint (Regional Grid): https://power.larc.nasa.gov/api/temporal/daily/regional5
+* Resolution & Coverage: 0.5° × 0.625° meteorology (from 1981 to present, updated daily); public domain open data6.
+* Recommended Parameters (max 20 per request9): T2M (°C), T2M_MAX (°C), T2M_MIN (°C), RH2M (%), PRECTOTCORR (mm/day), WS10M (m/s)5.
+* Required Query Parameters: community=AG (Agroclimatology), start=YYYYMMDD, end=YYYYMMDD, format=CSV (or JSON), time-standard=UTC5. Treat missing fill value -999 as NULL6.
+Example Pune Request (ready to test):
+https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M,PRECTOTCORR,WS10M&community=AG&longitude=73.8567&latitude=18.5204&start=20260101&end=20261221&format=CSV&time-standard=UTC
+Topic 5: Geographic Boundaries, LGD Crosswalks & Demographics
+5.1 Official Administrative Boundaries
+* Survey of India ABDB (₹0 Free): https://onlinemaps.surveyofindia.gov.in/Digital_Product_Show.aspx (OVSF/1M/7 District, OVSF/1M/6 Taluk, OVSF/1M/9 State-Dist, OVSF/1M/8 State-Taluk, OVSF/-/10 Village) and https://surveyofindia.gov.in/pages/administrative-boundary-data-base-abdb- (193.16 MB RAR + Metadata ZIP)49. (Verify portal availability following its Oct 2025 outage banner49.)
+* NWIC State Boundary (SOI-derived, updated 30 Sep 2026): GeoJSON, SHP, KMZ at https://nwdp.nwic.gov.in/dataset/state-boundary52.
+* Secondary Mirrors (use only for prototyping, not canonical): datameet/maps GitHub53, SimplyGIS54, IGISMAP (login-gated, EPSG:4326)55.
+5.2 Official Maharashtra LGD Entity Counts & Crosswalk Key
+Source: LGD Village Directory of Maharashtra State (https://mahavillages.mahabhumi.gov.in/all_list.php)20:
+36 Districts | 358 Talukas | 44,929 Villages | 27,894 Gram Panchayats | 27 Municipal Corporations | 241 Municipal Councils | 131 Nagar Panchayats | 7 Cantonment Boards (73,625 total LGD entities)20.
+5.3 Official Maharashtra Census 2011 District Population Baseline
+Source: Government of Maharashtra Social Welfare Dept. (https://socialwelfare.maharashtra.gov.in/en/general-and-scheduled-caste-population-census-2011/)18 combined with LGD Village Directory codes20. (Note: Official 2011 table reflects 35 districts pre-Palghar split; apply crosswalk from Thane LGD 497 to Palghar LGD 665 for 2026 boundaries.)
+District (Current Name)
+	LGD Code
+	Census 2011 Code
+	Male (2011)
+	Female (2011)
+	Total Population (2011)
+	Maharashtra Total
+	27
+	—
+	58,243,056
+	54,131,277
+	112,374,333
+	Thane (pre-Palghar split)
+	497
+	—
+	5,865,078
+	5,195,070
+	11,060,148
+	Pune
+	490
+	—
+	4,924,105
+	4,505,303
+	9,429,408
+	Mumbai Suburban
+	483
+	—
+	5,031,323
+	4,325,639
+	9,356,962
+	Nashik
+	487
+	—
+	3,157,186
+	2,950,001
+	6,107,187
+	Nagpur
+	484
+	—
+	2,384,975
+	2,268,595
+	4,653,570
+	Ahilyanagar (Ahmednagar)
+	466
+	522
+	2,342,825
+	2,200,334
+	4,543,159
+	Solapur
+	496
+	—
+	2,227,852
+	2,089,904
+	4,317,756
+	Chhatrapati Sambhajinagar (Aurangabad)
+	469
+	515
+	1,924,469
+	1,776,813
+	3,701,282
+	Mumbai City
+	482
+	—
+	1,684,608
+	1,400,803
+	3,085,411
+	Discrepancy flag: mahasdb.maharashtra.gov.in/districtInfo.do?dist=515 rounds Chhatrapati Sambhajinagar 2011–12 population to 3,696 thousand (9 talukas, 1,374 villages, 858 Gram Panchayats, 10,000 sq km)19; use the exact Social Welfare / ORGI count (3,701,282)18 and document the variance. Do not use census2011.co.in as a primary source (contains a "5-year census" error)56. Also queue NFHS-6 (2023–24) Fact Sheets (46.68 MB, pub 29 May 2026) from https://master-mohfw-dohfw.digifootprint.gov.in/documents/publications57.
+Topic 6: Healthcare Infrastructure & Capacity
+
+
+Source
+	Period / Release
+	Verified Content & Scale
+	Direct Implementation URL
+	Health Dynamics of India 2024–25
+	2024–25 (9 Oct 2026)
+	Latest edition (4.35 MB PDF); extract state/district facility tables57
+	https://mohfw-dohfw.gov.in/static/uploads/2026/10/ad371537b4765ba9d19b44c338e099d6.pdf58
+	Health Dynamics of India 2023–24
+	2023–24 (12 May 2026)
+	Comprehensive infra & HR (43.51 MB, 272 pp per metadata)57
+	https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/57202cf30629539e4d0fb0a2f700ac62.pdf59
+	Health Dynamics 2022–23 (PIB)
+	2022–23 (9 Sep 2024)
+	47,932 PHC Staff Nurses; 51,059 CHC Nursing; 135,793 SDH/DH Paramedics61
+	https://www.pib.gov.in/PressReleasePage.aspx?PRID=205307062
+	National Health Profile 2023
+	2023 (18th Issue)
+	290-page CBHI/DGHS compendium63
+	https://cbhidghs.mohfw.gov.in/sites/default/files/NHP/NHP-2023-Last-Final.pdf63
+	NHA Report 2023–24
+	2013–14 to 2023–24
+	GHE share 28.6% → 43.5%; OOPE 64.2% → 42.7%; SSE 6.0% → 11.0%64
+	https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf64
+	HMIS 2.0 & GHDx Archive
+	2020–21 / ongoing
+	~2.15 lakh public reporting facilities (399 MC, 872 DH, 1,507 SDH, 6,553 CHC, 34,136 PHC, 171,772 HSC)65
+	https://ghdx.healthdata.org/record/india-hmis-standard-report-data-itemwise-monthly-2020-202165
+	ABDM Public Dashboard
+	Live (Dec 2026)
+	991.8M ABHAs; 1.37B records linked; 634,831 HFR facilities; 1.47M HPR pros (not bed counts)67
+	https://dashboard.abdm.gov.in/abdm/67
+	Topic 7: Water, Sanitation & Hygiene (WASH)
+7.1 Jal Jeevan Mission — WQMIS Live Drinking-Water Quality Dashboard
+* Official Dashboard: https://ejalshakti.gov.in/WQMIS17
+* Verified National Status (2026–27 as of 21 Dec 2026): 2,884 testing laboratories (2,198 institutional, 686 WTP labs), 5,098,988 lab samples tested across 431,449 villages, 91,649 contaminated samples (32,004 remedial actions taken), and 9,653,544 Field Testing Kit (FTK) tests across 304,122 villages17.
+* Implementation Note: Interactive portal with state/UT drill-downs; inspect legitimate public export options for Maharashtra village/district contamination rows.
+7.2 CGWB Groundwater Quality (Chemical Risk Context)
+* Annual Groundwater Quality Report 2025 (Nov 2025 PDF): https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/2d2afc1bcaa06de10de2f1ffe3276780.pdf68. National BIS exceedances: Nitrate (>45 mg/L): 20.7%, Fluoride (>1.5 mg/L): 8.05%, EC: 7.23%, 340 hotspots (2 km × 2 km grid, 1,540 samples), plus fortnightly Groundwater Quality Alerts68. Secondary reporting adds Uranium (>30 ppb): 6.71% pre-monsoon / 7.91% post-monsoon69.
+* Annual Groundwater Quality Report 2024 (RS Q.1211, Mar 2025 PDF): https://sansad.in/getFile/annex/267/AU1211_qACPHr.pdf?source=pqars70. Based on 15,259 monitoring locations (Nitrate: 19.8%, Fluoride: 9.04%, Arsenic: 3.1%)70.
+* Epidemiological Guardrail: Never conflate chemical groundwater exceedances (nitrate/fluoride/uranium) with acute bacterial diarrhoeal outbreaks without coliform/E. coli confirmation.
+Topic 8: Air Quality & Pollution (CPCB & MPCB Maharashtra)
+* CPCB Central Control Room (CCR) Portal: https://www.airquality.cpcb.gov.in/ccr/ (AQI, monitoring stations, ambient air quality data)11.
+* CPCB Industrial CAAQMS Portal: https://airquality.cpcb.gov.in/industrial/12.
+* CPCB Official AQI Methodology & Breakpoints (PDF): https://airquality.cpcb.gov.in/ccr_docs/FINAL-REPORT_AQI_.pdf (8 short-term parameters and linear sub-index breakpoint formula)13.
+* MPCB Maharashtra Ambient Air Quality Portal: https://www.mpcb.gov.in/en/air-quality14. Hosts NAMP/SAMP/CAAQMS networks, TERI Air Quality Status Reports (2011–12 to 2022–23), and July 2024 Final Emission Inventory & Source Apportionment Reports for 10 Maharashtra cities: Pune, Mumbai, Navi Mumbai, Nashik, Nagpur, Aurangabad (Chhatrapati Sambhajinagar), Amravati, Chandrapur, Kolhapur, and Solapur14.
+* City Station Pages Verified: Aurangabad/Chhatrapati Sambhajinagar (https://www.mpcb.gov.in/en/air-quality/Aurangabad/0000000108 — lists 6 NAMP/CAAQMS stations)15; Nashik (https://www.mpcb.gov.in/air-quality/Nashik/0000000066)16. Note: Several MPCB legacy web views show "No data Available!!!"—use CPCB CCR as the primary automated live feed and MPCB PDFs for emission baselines11.
+Topic 9: Standardized Data Schemas & Incidence Formula
+Use the following six canonical schemas in 04_Standardized_Data/:
+Table Name
+	Primary Key
+	Mandatory Columns
+	disease_surveillance
+	record_id
+	source_id, disease_name, disease_category, state_name, district_name, subdistrict_name, lgd_district_code, outbreak_id, reporting_date, outbreak_start_date, reference_period_start, reference_period_end, reported_cases, reported_deaths, current_status, source_url, publication_date, extraction_date, data_quality_flag
+	weather_daily
+	record_id
+	state_name, district_name, lgd_district_code, observation_date, rainfall_mm, temperature_min_c, temperature_max_c, humidity_percent, wind_speed_ms, source_id, spatial_resolution, source_url
+	healthcare_infrastructure
+	facility_id
+	facility_name, facility_type, state_name, district_name, lgd_district_code, latitude, longitude, beds_available, icu_beds, capacity_type, facility_status, reference_year, source_id, source_url
+	population_baseline
+	geography_id
+	lgd_district_code, state_name, district_name, population, population_year, population_type, urban_rural_classification, source_id, source_url
+	air_quality_daily
+	station_id + date
+	station_name, state_name, district_name, observation_date, pm25, pm10, no2, so2, co, o3, aqi, measurement_unit, source_id, source_url
+	water_quality_samples
+	sample_id
+	state_name, district_name, sample_location, sample_date, parameter_name, measured_value, measurement_unit, applicable_standard, is_exceedance, source_id, source_url
+	Incidence Rate Formula (apply ONLY when numerator and denominator share identical geography and timeframe — never on IDSP outbreak alerts alone):
+  
+
+Topic 10: Feature-to-Dataset Readiness & 10-Week Implementation Roadmap
+
+
+Sprint & Timeline
+	Engineering Deliverables
+	Features Unlocked
+	Sprint 1 (Wks 1–3): Core Pilot Ingestion
+	Build dual-URL IDSP PDF crawler (ncdc + idsp/WriteReadData) + pdfplumber extractor + NLP tagger21; scrape NCVBDC JE table28; load SOI/NWIC boundaries + Maharashtra LGD crosswalk20; load exact Census 2011 MH district populations18; wire NASA POWER API for 2026 daily weather across 36 MH districts5.
+	A. Outbreak Overview, B. Basic Risk Map, G. Investigation Briefs
+	Sprint 2 (Wks 4–6): Environmental & Infra Layers
+	Parse IMD 0.25° rainfall & 0.5° real-time Tmax/Tmin binaries (-999.0 → NULL)2; extract Health Dynamics 2024–25 & NFHS-6 PDFs57; ingest CGWB 2024–25 chemical tables68; test legitimate public exports from JJM WQMIS17 and CPCB CCR11.
+	C. Statistical Cluster Detection, E. Baseline Capacity View
+	Sprint 3 (Wks 7–10): Institutional Scaling & Modelling
+	Execute MoUs with Maharashtra PHD (phd.maharashtra.gov.in)71, PMC Pune72, NCDC/IDSP, and NCVBDC for anonymized monthly district-level vector-borne/TB series and live bed occupancy; add wastewater & MSU streams as they open36. Begin forecasting only once ≥ 5 years of harmonized monthly district series are verified.
+	D. Responsible Forecasting, F. What-If Simulations
+	Remaining Priority Data Gaps
+1. Open, machine-readable monthly district-level Dengue, Malaria, Chikungunya, and TB series (NCVBDC/Ni-kshay).
+2. Real-time district-level operational hospital beds, ICU capacity, and occupancy (public + private).
+3. Direct bulk API/CSV exports for CPCB/MPCB station time series and JJM WQMIS village bacteriological results.
+4. Post-2011 official district-level population projections aligned cleanly to Maharashtra's 36 current LGD districts (including Palghar split from Thane)18.
+Works cited
+1. IMD gridded temperature - Climate Monitoring and Prediction Group, https://www.imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html
+2. Climate Monitoring and Prediction Group - IMD Pune, https://www.imdpune.gov.in/cmpg/Realtimedata/max/Max_Download.html
+3. Climate Monitoring and Prediction Group - IMD Pune, https://www.imdpune.gov.in/cmpg/Realtimedata/min/Min_Download.html
+4. Weather Data at Your Fingertips: A Beginner's Guide to NASA, https://medium.com/@aadiray/weather-data-at-your-fingertips-a-beginners-guide-to-nasa-power-api-in-python-d62b7cff8922
+5. NASA POWER Data Download — Daily CSV & API - GeoDataViewer, https://geodataviewer.com/datasets/climate-weather/nasapower/
+6. nasapower - rOpenSci, https://docs.ropensci.org/nasapower/articles/nasapower.html
+7. NASA POWER — daily point meteorology/solar API - Clarigrid, https://www.clarigrid.energy/datasets/nasa-power
+8. NASA Power : Access meteorological data through API in python, https://www.youtube.com/watch?v=IQq89Vdjqd0
+9. pvlib.iotools.get_nasa_power, https://pvlib-python.readthedocs.io/en/latest/reference/generated/pvlib.iotools.get_nasa_power.html
+10. Air Quality Portal | Central Pollution Control Board (CPCB), https://www.airquality.cpcb.gov.in/ccr/
+11. CPCB Industrial Ambient Air Quality Management | CAAQMS, https://airquality.cpcb.gov.in/industrial/
+12. National Air Quality Index - Central Pollution Control Board (CPCB), https://airquality.cpcb.gov.in/ccr_docs/FINAL-REPORT_AQI_.pdf
+13. Ambient Air Quality Monitoring Network in Maharashtra, https://www.mpcb.gov.in/en/air-quality
+14. AirQuality | Maharashtra Pollution Control Board, https://www.mpcb.gov.in/en/air-quality/Aurangabad/0000000108
+15. AirQuality | महाराष्ट्र प्रदूषण नियंत्रण मंडळ, https://www.mpcb.gov.in/air-quality/Nashik/0000000066
+16. JJM-WQMIS, https://ejalshakti.gov.in/WQMIS
+17. General and Scheduled Caste Population - Census 2011 | India, https://socialwelfare.maharashtra.gov.in/en/general-and-scheduled-caste-population-census-2011/
+18. HOME:Maharashtra State Data Bank,Government of Maharashtra, https://mahasdb.maharashtra.gov.in/districtInfo.do?dist=515
+19. Districts of Maharashtra State - MAH LGD, https://mahavillages.mahabhumi.gov.in/all_list.php
+20. 26th - WEEKLY OUTBREAK REPORT, https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week26_1788856902.pdf
+21. NAMS task force report on vector borne diseases, https://nams-annals.in/nams-task-force-report-on-vector-borne-diseases/
+22. Dengue in India 2026: What the Death Count Really Measures, https://syntropyearth.com/thinking/dengue-india-2026-climate/
+23. NVBDCP-National Vector Borne Disease Control Programme - IHIP, https://ihip.mohfw.gov.in/vbd/
+24. NVBDCP-National Vector Borne Disease Control Programme - IHIP, https://ihip.mohfw.gov.in/vbd/#!/directorpage
+25. WEEKLY OUTBREAK REPORT, https://idsp.mohfw.gov.in/WriteReadData/l892s/83075107271796640199.pdf
+26. Weekly Outbreaks :: Integrated Disease Surveillance Programme, https://idsp.mohfw.gov.in/linkfeed.php?lang=1&level=0&linkid=406&lid=3689
+27. WEEKLY OUTBREAK REPORT - NCDC, https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week16_1788856701.pdf
+28. 17th - WEEKLY OUTBREAK REPORT, https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week17_1788856716.pdf
+29. WEEKLY OUTBREAK REPORT - NCDC | MOHFW, https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week13_1788856653.pdf
+30. 25th - WEEKLY OUTBREAK REPORT, https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2026/week25_1788856887.pdf
+31. WEEKLY OUTBREAK REPORT, https://idsp.mohfw.gov.in/WriteReadData/l892s/35485102151796640105.pdf
+32. WEEKLY OUTBREAK REPORT, https://idsp.mohfw.gov.in/WriteReadData/l892s/91096853551796640137.pdf
+33. 18th - WEEKLY OUTBREAK REPORT, https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2021/week18.pdf
+34. WEEKLY OUTBREAK REPORT - NCDC | MOHFW, https://ncdc.mohfw.gov.in/uploads/weekly_outbreaks/2020/week16.pdf
+35. Integrated Health Information Platform - IHIP, https://ihip.mohfw.gov.in/idsp/
+36. JE Cases and Deaths in the Country Since 2018 - NCVBDC, https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=2&lid=4001&sublinkid=5917&font=Increase&theme=Green
+37. Dengue Cases in India 2026: State-Wise Data & Deaths, https://realmedvision.com/dengue-cases-in-india-2026/
+38. Monsoon disease numbers 2026 what the latest data shows, https://www.fortishealthcare.com/blogs/monsoon-disease-numbers-2026-what-latest-data-shows
+39. National Dengue Day 2026: India Reports 6,927 Cases And 10, https://www.healthandme.com/health-wellness/national-dengue-day-2026-india-reports-6927-cases-and-10-deaths-in-2026-article-154331490
+40. Asia Mosquito-Borne Disease Situation Update - UNITEDengue, https://www.unitedengue.org/regionaldengue.html
+41. India: 70140 dengue cases as of September 2026 and a 72, https://denguevisualatlas.com/en/india-70140-dengue-cases-as-of-september-2026-and-a-72-increase-in-that-month/
+42. National Center for Vector Borne Diseases Control (NCVBDC) (India), https://ghdx.healthdata.org/organizations/national-center-vector-borne-diseases-control-ncvbdc-india
+43. Annual Reports - Central Tuberculosis Division, https://tbcindia.mohfw.gov.in/annual-reports/
+44. Daily Gridded Rainfall Data - IMD Pune, https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html
+45. Climate Monitoring and Prediction Group - IMD Pune, https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html
+46. Yearly Gridded Rainfall (1.0 x 1.0) data Binary File - IMD Pune, https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_1_NetCDF.html
+47. nasa-power-api - GitHub, https://github.com/kdmayer/nasa-power-api
+48. Survey of India Digital Products, https://onlinemaps.surveyofindia.gov.in/Digital_Product_Show.aspx
+49. Administrative Boundary Data Base (ABDB) - Survey of India, https://surveyofindia.gov.in/pages/administrative-boundary-data-base-abdb-
+50. Digital Products - Survey of India, https://onlinemaps.surveyofindia.gov.in/Digital_Products.aspx?id=aUJENBZyfoy92ggfHhqVHQ
+51. State Boundary - Dataset - National Water Data Portal, https://nwdp.nwic.gov.in/dataset/state-boundary
+52. maps/Survey-of-India-Index-Maps/Boundaries/India-States.shp at, https://github.com/datameet/maps/blob/master/Survey-of-India-Index-Maps/Boundaries/India-States.shp
+53. Download SOI Shapefile of India, States, and Districts - Simply GIS, https://simplygis.in/2025/07/26/download-soi-shapefile-of-india-states-and-districts/
+54. Download India Administrative Boundary Shapefiles - iGISMAP, https://www.igismap.com/download-india-administrative-boundary-shapefiles-states-districts-sub-districts-pincodes-constituencies/
+55. Indian Districts by Population, Sex Ratio, Literacy 2011 Census, https://www.census2011.co.in/district.php
+56. Publications | Department of Health & Family Welfare, https://master-mohfw-dohfw.digifootprint.gov.in/documents/publications
+57. Health Dynamics of India (Infrastructure & Human Resources) 2024-25, https://mohfw-dohfw.gov.in/static/uploads/2026/10/ad371537b4765ba9d19b44c338e099d6.pdf
+58. Health Dynamics of India (Infrastructure & Human Resources) 2023-24, https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/57202cf30629539e4d0fb0a2f700ac62.pdf
+59. Health Dynamics of India 2023-24 | PDF | Human Resources - Scribd, https://www.scribd.com/document/1069264242/Health-Dynamics-of-India-2023-24
+60. Health Ministry Releases "Health Dynamics of India (Infrastructure, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2053070®=48&lang=2
+61. Health Dynamics of India (Infrastructure and Human Resources, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053070
+62. National Health Profile 2023 - | CBHI, https://cbhidghs.mohfw.gov.in/sites/default/files/NHP/NHP-2023-Last-Final.pdf
+63. National Health Accounts Estimates for India 2023-24, https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf
+64. India HMIS Standard Report - Data Itemwise Monthly 2020-2021, https://ghdx.healthdata.org/record/india-hmis-standard-report-data-itemwise-monthly-2020-2021
+65. HMIS User Handbook for Health Facilities | PDF - Scribd, https://www.scribd.com/document/855243320/Final-HMIS-handbook
+66. ABDM-Insights, https://dashboard.abdm.gov.in/abdm/
+67. Annual Ground Water Quality Report 2025, https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/2d2afc1bcaa06de10de2f1ffe3276780.pdf
+68. Annual Groundwater Quality Report 2025 released by Central, https://visionias.in/current-affairs/news-today/2025-11-29/environment/annual-groundwater-quality-report-2025-released-by-central-ground-water-board-cgwb
+69. annual groundwater quality report, https://sansad.in/getFile/annex/267/AU1211_qACPHr.pdf?source=pqars
+70. मुखपृष्ठ | सार्वजनिक आरोग्य विभाग | भारत, https://phd.maharashtra.gov.in/
+71. Health Sub Department | Pune Municipal Corporation - PMC, https://www.pmc.gov.in/en/b/health-department-sub

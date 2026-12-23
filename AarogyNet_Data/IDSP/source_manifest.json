@@ -1,0 +1,131 @@
+{
+  "packageName": "AarogyNet IDSP 2026 Structured Dataset (Weeks 1–13)",
+  "generatedAtIso": "2026-12-23T19:15:27.587Z",
+  "originalPdfsUntouched": true,
+  "sources": [
+    {
+      "sourceId": "IDSP-2026-W1-W8-COMBINED",
+      "filename": "2026weekly data for arogyaNet .pdf",
+      "workspaceAssetPath": "public/assets/aistudio/2026weekly_data_for_arogyaNet__8ee5f193.pdf",
+      "weeksCovered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "reportingPeriodStart": "2025-12-29",
+      "reportingPeriodEnd": "2026-02-22",
+      "pdfPages": 176,
+      "chartAlertsTotal": 302,
+      "extractedRecords": 302,
+      "currentWeekRecords": 276,
+      "lateReportedRecords": 26,
+      "extractionScope": "Prior turn baseline (preserved verbatim)"
+    },
+    {
+      "sourceId": "IDSP-2026-W9",
+      "filename": "9 week 26.pdf",
+      "workspaceAssetPath": "public/assets/aistudio/9_week_26_a16f2ac1.pdf",
+      "weeksCovered": [
+        9
+      ],
+      "reportingPeriodStart": "2026-02-23",
+      "reportingPeriodEnd": "2026-03-01",
+      "pdfPages": 36,
+      "chartAlertsTotal": 68,
+      "extractedRecords": 68,
+      "currentWeekRecords": 56,
+      "lateReportedRecords": 12,
+      "statesSubmittedInclNil": 21,
+      "nilReports": 1,
+      "extractionScope": "Full page-by-page vector text & chart geometry extraction (cover, weekly chart, 2022–2026 vector chart, main table, late table, COVID-19 box)"
+    },
+    {
+      "sourceId": "IDSP-2026-W10",
+      "filename": "10 week 26.pdf",
+      "workspaceAssetPath": "public/assets/aistudio/10_week_26_384074ca.pdf",
+      "weeksCovered": [
+        10
+      ],
+      "reportingPeriodStart": "2026-03-02",
+      "reportingPeriodEnd": "2026-03-08",
+      "pdfPages": 26,
+      "chartAlertsTotal": 41,
+      "extractedRecords": 41,
+      "currentWeekRecords": 37,
+      "lateReportedRecords": 4,
+      "statesSubmittedInclNil": 18,
+      "nilReports": 1,
+      "extractionScope": "Full page-by-page vector text & chart geometry extraction (cover, weekly chart, 2022–2026 vector chart, main table, late table, COVID-19 box)"
+    },
+    {
+      "sourceId": "IDSP-2026-W11",
+      "filename": "11 week 26.pdf",
+      "workspaceAssetPath": "public/assets/aistudio/11_week_26_f618e910.pdf",
+      "weeksCovered": [
+        11
+      ],
+      "reportingPeriodStart": "2026-03-09",
+      "reportingPeriodEnd": "2026-03-15",
+      "pdfPages": 25,
+      "chartAlertsTotal": 41,
+      "extractedRecords": 41,
+      "currentWeekRecords": 38,
+      "lateReportedRecords": 3,
+      "statesSubmittedInclNil": 20,
+      "nilReports": 1,
+      "extractionScope": "Full page-by-page vector text & chart geometry extraction (cover, weekly chart, 2022–2026 vector chart, main table, late table, COVID-19 box)"
+    },
+    {
+      "sourceId": "IDSP-2026-W12",
+      "filename": "12 week 26.pdf",
+      "workspaceAssetPath": "public/assets/aistudio/12_week_26_abf6ead7.pdf",
+      "weeksCovered": [
+        12
+      ],
+      "reportingPeriodStart": "2026-03-16",
+      "reportingPeriodEnd": "2026-03-22",
+      "pdfPages": 21,
+      "chartAlertsTotal": 34,
+      "extractedRecords": 34,
+      "currentWeekRecords": 26,
+      "lateReportedRecords": 8,
+      "statesSubmittedInclNil": 16,
+      "nilReports": 1,
+      "extractionScope": "Full page-by-page vector text & chart geometry extraction (cover, weekly chart, 2022–2026 vector chart, main table, late table, COVID-19 box)"
+    },
+    {
+      "sourceId": "IDSP-2026-W13",
+      "filename": "13 week 26.pdf",
+      "workspaceAssetPath": "public/assets/aistudio/13_week_26_f8b3f420.pdf",
+      "weeksCovered": [
+        13
+      ],
+      "reportingPeriodStart": "2026-03-23",
+      "reportingPeriodEnd": "2026-03-29",
+      "pdfPages": 20,
+      "chartAlertsTotal": 43,
+      "extractedRecords": 43,
+      "currentWeekRecords": 37,
+      "lateReportedRecords": 6,
+      "statesSubmittedInclNil": 17,
+      "nilReports": 1,
+      "extractionScope": "Full page-by-page vector text & chart geometry extraction (cover, weekly chart, 2022–2026 vector chart, main table, late table, COVID-19 box)"
+    }
+  ],
+  "totals": {
+    "weeksCovered": "1–13 (2026)",
+    "weeks9To13Pages": 128,
+    "combinedPages": 304,
+    "weeks9To13Alerts": 227,
+    "combinedAlerts": 529,
+    "combinedCurrentAlerts": 470,
+    "combinedLateAlerts": 59,
+    "combinedCases": 15669,
+    "combinedDeaths": 17
+  }
+}

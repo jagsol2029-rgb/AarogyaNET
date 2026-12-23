@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "datasetId": "MH-CENSUS-2011-LGD",
+    "title": "Maharashtra Census 2011 Baseline & LGD Administrative Crosswalk",
+    "sourceLabel": "Historical data",
+    "primarySources": [
+      {
+        "name": "Social Welfare Department, Government of Maharashtra — General and Scheduled Caste Population (Census 2011)",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/general-and-scheduled-caste-population-census-2011/"
+      },
+      {
+        "name": "Maharashtra Local Government Directory (LGD)",
+        "url": "https://mahavillages.mahabhumi.gov.in/all_list.php"
+      },
+      {
+        "name": "Maharashtra State Data Bank (MahaSDB) — Chhatrapati Sambhajinagar District Profile",
+        "url": "https://mahasdb.maharashtra.gov.in/districtInfo.do?dist=515"
+      }
+    ],
+    "referenceYear": 2011,
+    "auditCutoff": "2026-12",
+    "boundaryNote": "Census 2011 populations reflect the pre-Palghar split (35 districts). Palghar was carved out of Thane in August 2014 (36 districts currently).",
+    "denominatorGuardrail": "Do NOT compute 2026 incidence rates per 100,000 using Census 2011 denominators. Do NOT rely on census2011.co.in as a primary government source.",
+    "pendingUpdates": [
+      {
+        "name": "NFHS-6 (2023–24) Fact Sheets",
+        "status": "Queued (46.68 MB, published 29 May 2026)",
+        "url": "https://master-mohfw-dohfw.digifootprint.gov.in/documents/publications"
+      }
+    ]
+  },
+  "lgdEntityCounts": {
+    "totalEntities": 73625,
+    "districts": 36,
+    "talukas": 358,
+    "villages": 44929,
+    "gramPanchayats": 27894,
+    "municipalCorporations": 27,
+    "municipalCouncils": 241,
+    "nagarPanchayats": 131,
+    "cantonmentBoards": 7
+  },
+  "stateTotal2011": {
+    "name": "Maharashtra",
+    "lgdCode": "27",
+    "male": 58243056,
+    "female": 54131277,
+    "total": 112374333,
+    "districtsIn2011": 35,
+    "districtsCurrent": 36
+  },
+  "districts": [
+    {
+      "officialName": "Thane",
+      "legacyNames": ["Thane"],
+      "lgdCode": "497",
+      "census2011Code": "517",
+      "geojsonName": "Thane",
+      "male2011": 5865078,
+      "female2011": 5195070,
+      "total2011": 11060148,
+      "splitCaveat": "Pre-Palghar split figure (includes areas transferred to Palghar LGD 665 / GeoJSON 732 in Aug 2014). Do not compare directly to post-2014 Thane totals.",
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Palghar",
+      "legacyNames": ["Palghar"],
+      "lgdCode": "665",
+      "census2011Code": null,
+      "geojsonName": "Palghar",
+      "male2011": null,
+      "female2011": null,
+      "total2011": null,
+      "splitCaveat": "Carved out of Thane in August 2014. No standalone Census 2011 district code; 2011 population included under Thane (LGD 497).",
+      "discrepancyNote": null,
+      "isPilotPriority": false
+    },
+    {
+      "officialName": "Pune",
+      "legacyNames": ["Pune"],
+      "lgdCode": "490",
+      "census2011Code": "521",
+      "geojsonName": "Pune",
+      "male2011": 4924105,
+      "female2011": 4505303,
+      "total2011": 9429408,
+      "splitCaveat": null,
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Mumbai Suburban",
+      "legacyNames": ["Mumbai Suburban"],
+      "lgdCode": "483",
+      "census2011Code": "518",
+      "geojsonName": "Mumbai",
+      "male2011": 5031323,
+      "female2011": 4325639,
+      "total2011": 9356962,
+      "splitCaveat": "GeoJSON boundary merges Mumbai City (LGD 482) and Mumbai Suburban (LGD 483) into a single polygon named Mumbai (519).",
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Mumbai City",
+      "legacyNames": ["Mumbai City"],
+      "lgdCode": "482",
+      "census2011Code": "519",
+      "geojsonName": "Mumbai",
+      "male2011": 1684608,
+      "female2011": 1400803,
+      "total2011": 3085411,
+      "splitCaveat": "GeoJSON boundary merges Mumbai City (LGD 482) and Mumbai Suburban (LGD 483) into a single polygon named Mumbai (519).",
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Nashik",
+      "legacyNames": ["Nashik"],
+      "lgdCode": "487",
+      "census2011Code": "516",
+      "geojsonName": "Nashik",
+      "male2011": 3157186,
+      "female2011": 2950001,
+      "total2011": 6107187,
+      "splitCaveat": null,
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Nagpur",
+      "legacyNames": ["Nagpur"],
+      "lgdCode": "484",
+      "census2011Code": "505",
+      "geojsonName": "Nagpur",
+      "male2011": 2384975,
+      "female2011": 2268595,
+      "total2011": 4653570,
+      "splitCaveat": null,
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Ahilyanagar",
+      "legacyNames": ["Ahmednagar", "Ahmadnagar"],
+      "lgdCode": "466",
+      "census2011Code": "522",
+      "geojsonName": "Ahmednagar",
+      "male2011": 2342825,
+      "female2011": 2200334,
+      "total2011": 4543159,
+      "splitCaveat": "Renamed from Ahmednagar to Ahilyanagar. Legacy GeoJSON layer retains Ahmednagar (522).",
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Solapur",
+      "legacyNames": ["Solapur"],
+      "lgdCode": "496",
+      "census2011Code": "526",
+      "geojsonName": "Solapur",
+      "male2011": 2227852,
+      "female2011": 2089904,
+      "total2011": 4317756,
+      "splitCaveat": null,
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Chhatrapati Sambhajinagar",
+      "legacyNames": ["Aurangabad"],
+      "lgdCode": "469",
+      "census2011Code": "515",
+      "census2001Code": "19",
+      "geojsonName": "Aurangabad",
+      "male2011": 1924469,
+      "female2011": 1776813,
+      "total2011": 3701282,
+      "splitCaveat": "Renamed from Aurangabad to Chhatrapati Sambhajinagar. Legacy GeoJSON layer retains Aurangabad (515).",
+      "discrepancyNote": "MahaSDB districtInfo.do?dist=515 rounds 2011–12 population to 3,696 thousand (9 talukas, 1,374 villages, 858 Gram Panchayats, 10,000 sq km). Exact Census 2011 figure of 3,701,282 is retained as primary; variance logged (~5,282 rounding difference).",
+      "isPilotPriority": true
+    },
+    {
+      "officialName": "Dharashiv",
+      "legacyNames": ["Osmanabad"],
+      "lgdCode": "488",
+      "census2011Code": "525",
+      "geojsonName": "Osmanabad",
+      "male2011": null,
+      "female2011": null,
+      "total2011": null,
+      "splitCaveat": "Renamed from Osmanabad to Dharashiv. Legacy GeoJSON layer retains Osmanabad (525). Exact district Census 2011 count not included in verified excerpt.",
+      "discrepancyNote": null,
+      "isPilotPriority": false
+    },
+    {
+      "officialName": "Raigad",
+      "legacyNames": ["Raigad", "Raigarh"],
+      "lgdCode": "491",
+      "census2011Code": "520",
+      "geojsonName": "Raigad",
+      "male2011": null,
+      "female2011": null,
+      "total2011": null,
+      "splitCaveat": "Exact district Census 2011 total not included in verified excerpt.",
+      "discrepancyNote": null,
+      "isPilotPriority": true
+    }
+  ]
+}

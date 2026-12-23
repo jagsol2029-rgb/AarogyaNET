@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "datasetId": "ENV-IMD-NASA-CPCB-MPCB",
+    "title": "Gridded Weather, Satellite Agro-Climatology & Air Quality Monitoring Sources",
+    "sourceLabel": "Verified source data",
+    "auditCutoff": "2026-12",
+    "sentinelRule": "IMD Pune and NASA POWER represent missing gridded observations using sentinel values (-999 or -999.0). Always mask sentinel values to NULL before aggregation."
+  },
+  "imdPuneProducts": [
+    {
+      "id": "IMD-RAIN-025-NC",
+      "product": "Daily Rainfall (0.25° × 0.25°)",
+      "gridSize": "135 × 129",
+      "coverage": "1901–2024",
+      "format": "NetCDF / Binary",
+      "citation": "Pai et al. 2014",
+      "sentinelValue": -999.0,
+      "url": "https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html",
+      "altUrl": "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html"
+    },
+    {
+      "id": "IMD-RAIN-100-NC",
+      "product": "Daily Rainfall (1.0° × 1.0°)",
+      "gridSize": "35 × 33",
+      "coverage": "1901–2024",
+      "format": "NetCDF",
+      "citation": "Rajeevan et al. 2008",
+      "sentinelValue": -999.0,
+      "url": "https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_1_NetCDF.html",
+      "altUrl": null
+    },
+    {
+      "id": "IMD-TEMP-100-BIN",
+      "product": "Daily Maximum / Minimum Temperature (1.0° × 1.0°)",
+      "gridSize": "31 × 31",
+      "coverage": "1951–2024",
+      "format": "Binary (.GRD)",
+      "citation": "IMD Pune Gridded Temp",
+      "sentinelValue": -999.0,
+      "url": "https://www.imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html",
+      "altUrl": null
+    },
+    {
+      "id": "IMD-RT-TMAX-050",
+      "product": "Real-time Tmax (0.5° × 0.5°)",
+      "gridSize": "All-India 0.5°",
+      "coverage": "Operational Real-Time",
+      "format": "Download Grid",
+      "citation": "IMD Pune Real-time",
+      "sentinelValue": -999.0,
+      "url": "https://www.imdpune.gov.in/cmpg/Realtimedata/max/Max_Download.html",
+      "altUrl": null
+    },
+    {
+      "id": "IMD-RT-TMIN-050",
+      "product": "Real-time Tmin (0.5° × 0.5°)",
+      "gridSize": "All-India 0.5°",
+      "coverage": "Operational Real-Time",
+      "format": "Download Grid",
+      "citation": "IMD Pune Real-time",
+      "sentinelValue": -999.0,
+      "url": "https://www.imdpune.gov.in/cmpg/Realtimedata/min/Min_Download.html",
+      "altUrl": null
+    }
+  ],
+  "nasaPowerConfig": {
+    "endpoint": "https://power.larc.nasa.gov/api/temporal/daily/point",
+    "resolution": "0.5° × 0.625°",
+    "temporalCoverage": "1981–present",
+    "community": "AG",
+    "timeStandard": "UTC",
+    "fillValue": -999,
+    "parameters": [
+      { "code": "T2M", "label": "Mean Temp (2m)", "unit": "°C" },
+      { "code": "T2M_MAX", "label": "Max Temp (2m)", "unit": "°C" },
+      { "code": "T2M_MIN", "label": "Min Temp (2m)", "unit": "°C" },
+      { "code": "RH2M", "label": "Relative Humidity (2m)", "unit": "%" },
+      { "code": "PRECTOTCORR", "label": "Corrected Precipitation", "unit": "mm/day" },
+      { "code": "WS10M", "label": "Wind Speed (10m)", "unit": "m/s" }
+    ],
+    "maharashtraCentroids": [
+      { "id": "pune", "district": "Pune", "lat": 18.5204, "lon": 73.8567, "note": "District centroid / PMC pilot hub" },
+      { "id": "csn", "district": "Chhatrapati Sambhajinagar", "lat": 19.8762, "lon": 75.3433, "note": "Legacy name: Aurangabad" },
+      { "id": "nashik", "district": "Nashik", "lat": 19.9975, "lon": 73.7898, "note": "Week 26 ADD signal district" },
+      { "id": "nagpur", "district": "Nagpur", "lat": 21.1458, "lon": 79.0882, "note": "Weeks 1–8 repeat district" },
+      { "id": "solapur", "district": "Solapur", "lat": 17.6599, "lon": 75.9064, "note": "Week 26 Food Poisoning signal district" },
+      { "id": "thane", "district": "Thane", "lat": 19.2183, "lon": 72.9781, "note": "Pre-Palghar boundary caveat applies" },
+      { "id": "raigad", "district": "Raigad (Alibag)", "lat": 18.6414, "lon": 72.8722, "note": "Week 26 Fever signal (1 death, missing sub-district)" }
+    ]
+  },
+  "airQualityNetworks": {
+    "cpcbPortals": [
+      {
+        "name": "CPCB Central Control Room (CCR)",
+        "url": "https://www.airquality.cpcb.gov.in/ccr/",
+        "note": "National real-time CAAQMS repository"
+      },
+      {
+        "name": "CPCB Industrial CAAQMS Portal",
+        "url": "https://airquality.cpcb.gov.in/industrial/",
+        "note": "Industrial emissions continuous monitoring"
+      },
+      {
+        "name": "National AQI Final Report (PDF)",
+        "url": "https://airquality.cpcb.gov.in/ccr_docs/FINAL-REPORT_AQI_.pdf",
+        "note": "Official National Air Quality Index methodology"
+      }
+    ],
+    "mpcbPortal": {
+      "name": "Maharashtra Pollution Control Board (MPCB) — Air Quality",
+      "url": "https://www.mpcb.gov.in/en/air-quality",
+      "teriSeries": "TERI Air Quality Status Reports (2011–12 to 2022–23)",
+      "emissionInventory": "July 2024 Final Emission Inventory & Source Apportionment Reports (10 cities)",
+      "legacyCaveat": "Some legacy MPCB city web pages intermittently display 'No data Available!!!' — verify before ingestion."
+    },
+    "mpcbCities": [
+      { "city": "Pune", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" },
+      { "city": "Mumbai", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" },
+      { "city": "Navi Mumbai", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" },
+      { "city": "Nashik", "hasEmissionInventory2024": true, "stationPageUrl": "https://www.mpcb.gov.in/air-quality/Nashik/0000000066", "verifiedStations": null, "statusNote": "Verified MPCB city station page" },
+      { "city": "Nagpur", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" },
+      { "city": "Chhatrapati Sambhajinagar (Aurangabad)", "hasEmissionInventory2024": true, "stationPageUrl": "https://www.mpcb.gov.in/en/air-quality/Aurangabad/0000000108", "verifiedStations": 6, "statusNote": "Verified 6-station MPCB page (legacy URL uses Aurangabad)" },
+      { "city": "Amravati", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" },
+      { "city": "Chandrapur", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" },
+      { "city": "Kolhapur", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" },
+      { "city": "Solapur", "hasEmissionInventory2024": true, "stationPageUrl": null, "verifiedStations": null, "statusNote": "July 2024 Final Report available" }
+    ]
+  }
+}

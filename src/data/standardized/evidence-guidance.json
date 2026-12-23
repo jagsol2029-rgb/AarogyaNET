@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "lastVerified": "2026-12-22",
+    "policy": "Zero fabricated papers, DOIs, authors, or guidance grades. Only official institutional portals, verified programme pages, and observed surveillance datasets are bundled offline."
+  },
+  "governmentGuidance": [
+    {
+      "id": "GOV-MOHFW-PORTAL",
+      "agency": "MoHFW",
+      "agencyFull": "Ministry of Health & Family Welfare, Government of India",
+      "title": "National Public Health Bulletins, Directives & Advisories",
+      "domain": "National Policy",
+      "diseases": ["ALL"],
+      "url": "https://mohfw.gov.in/",
+      "evidenceDescription": "Primary national ministry repository for disease advisories, programme orders, and public-health communications.",
+      "uncertaintyNote": "Always confirm whether a specific circular has been superseded by a newer state or central advisory.",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-NCDC-IDSP",
+      "agency": "NCDC / IDSP",
+      "agencyFull": "National Centre for Disease Control — Integrated Disease Surveillance Programme",
+      "title": "IDSP Weekly Outbreak Reports & Field Investigation Portal",
+      "domain": "Surveillance & Outbreak Response",
+      "diseases": ["ALL", "Acute Diarrhoeal Disease", "Acute Gastroenteritis", "Suspected Food Poisoning", "Hepatitis A", "Measles", "Chickenpox", "Nipah Virus", "Crimean-Congo Haemorrhagic Fever", "Mpox"],
+      "url": "https://idsp.mohfw.gov.in/",
+      "evidenceDescription": "Official weekly outbreak report archive, rapid response team (RRT) reporting format, and public-health laboratory network overview.",
+      "uncertaintyNote": "Weekly PDF tables reflect reported alerts under investigation; historical rows may be revised in subsequent state updates.",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-IHIP-PLATFORM",
+      "agency": "IHIP / MoHFW",
+      "agencyFull": "Integrated Health Information Platform",
+      "title": "IHIP Operational Surveillance & Case-Based Reporting",
+      "domain": "Surveillance & Outbreak Response",
+      "diseases": ["ALL"],
+      "url": "https://ihip.mohfw.gov.in/",
+      "evidenceDescription": "National near-real-time digital surveillance platform covering syndromic (S), presumptive (P), and laboratory-confirmed (L) reporting forms.",
+      "uncertaintyNote": "Operational dashboard is authentication-gated; AarogyNet never bypasses login or scrapes restricted endpoints.",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-NCVBDC-VBD",
+      "agency": "NCVBDC",
+      "agencyFull": "National Center for Vector Borne Diseases Control",
+      "title": "Guidelines for Prevention & Control of Dengue, Chikungunya, Malaria & JE",
+      "domain": "Vector-Borne Disease",
+      "diseases": ["Dengue", "Chikungunya", "Malaria", "Japanese Encephalitis", "Zika Virus"],
+      "url": "https://ncvbdc.mohfw.gov.in/",
+      "evidenceDescription": "Official programme guidelines, annual/provisional state case tables, entomological index guidance, and vector source-reduction protocols.",
+      "uncertaintyNote": "Programme mortality counts can diverge from civil registration / MCCD cause-of-death statistics (see 2023 reconciliation audit).",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-NHM-GUIDELINES",
+      "agency": "NHM",
+      "agencyFull": "National Health Mission, MoHFW",
+      "title": "Primary Health Care, ORS/Zinc, Immunization & Outbreak Readiness",
+      "domain": "Health Systems & Response",
+      "diseases": ["Acute Diarrhoeal Disease", "Acute Gastroenteritis", "Measles", "Chickenpox", "Mumps", "Rubella", "Pertussis"],
+      "url": "https://nhm.gov.in/",
+      "evidenceDescription": "National operational guidance supporting ASHA/ANM community surveillance, oral rehydration therapy, Vitamin A, and routine immunization catch-up.",
+      "uncertaintyNote": "Facility readiness and staff availability vary by district and cannot be inferred solely from registry counts.",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-ICMR-RESEARCH",
+      "agency": "ICMR",
+      "agencyFull": "Indian Council of Medical Research",
+      "title": "Reference Virology, Laboratory Diagnostics & Outbreak Protocols",
+      "domain": "Laboratory & Research",
+      "diseases": ["Nipah Virus", "Mpox", "Crimean-Congo Haemorrhagic Fever", "Dengue", "Measles", "Zika Virus", "Cholera"],
+      "url": "https://www.icmr.gov.in/",
+      "evidenceDescription": "National biomedical research council hosting Virus Research & Diagnostic Laboratories (VRDL) network references and NIV Pune confirmatory frameworks.",
+      "uncertaintyNote": "Clinical testing availability and turnaround times depend on district specimen referral pathways.",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-MH-PHD",
+      "agency": "Maharashtra PHD",
+      "agencyFull": "Public Health Department, Government of Maharashtra",
+      "title": "State Health Services & District Surveillance Coordination",
+      "domain": "State Public Health",
+      "diseases": ["ALL", "Dengue", "Acute Diarrhoeal Disease", "Hepatitis A", "Measles", "Suspected Food Poisoning"],
+      "url": "https://arogya.maharashtra.gov.in/",
+      "evidenceDescription": "Official state public-health portal covering Maharashtra district health services, seasonal advisories, and epidemic control communications.",
+      "uncertaintyNote": "Legacy district names (Ahmednagar, Aurangabad, Osmanabad) appear in older files; apply LGD crosswalks when comparing trends.",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-WHO-OUTBREAKS",
+      "agency": "WHO",
+      "agencyFull": "World Health Organization",
+      "title": "WHO Health Topics, Water Safety & Disease Outbreak News",
+      "domain": "Global Reference",
+      "diseases": ["ALL", "Dengue", "Measles", "Mpox", "Nipah Virus", "Cholera", "Hepatitis A", "Acute Diarrhoeal Disease"],
+      "url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "evidenceDescription": "International epidemiological situation summaries, infection prevention & control (IPC) guidance, and WASH outbreak response frameworks.",
+      "uncertaintyNote": "Global advisories require adaptation to Indian state programme protocols and local laboratory capacity.",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "GOV-JJM-WASH",
+      "agency": "DDWS / Jal Shakti",
+      "agencyFull": "Department of Drinking Water and Sanitation — Jal Jeevan Mission",
+      "title": "WQMIS Drinking-Water Quality Surveillance & Field Testing Protocol",
+      "domain": "WASH & Water Safety",
+      "diseases": ["Acute Diarrhoeal Disease", "Acute Gastroenteritis", "Hepatitis A", "Hepatitis E", "Jaundice", "Suspected Typhoid", "Cholera", "Shigellosis"],
+      "url": "https://ejalshakti.gov.in/WQMIS",
+      "evidenceDescription": "National drinking-water monitoring framework tracking laboratory and field test kit (FTK) samples for bacteriological and chemical quality.",
+      "uncertaintyNote": "Do not conflate chronic chemical exceedances (nitrate/fluoride/arsenic) with acute bacterial diarrhoeal outbreaks without E. coli or coliform testing.",
+      "lastVerified": "2026-12-22"
+    }
+  ],
+  "responseActionCatalog": [
+    {
+      "id": "ACT-WATER-WASH",
+      "category": "Water, Food & Sanitation",
+      "applicableDiseases": ["Acute Diarrhoeal Disease", "Acute Gastroenteritis", "Hepatitis A", "Hepatitis E", "Jaundice", "Suspected Typhoid", "Cholera", "Shigellosis", "Dysentery", "Suspected Food Poisoning"],
+      "simpleAction": "Test drinking water, fix leaking pipes, add safe chlorine where advised, and share clean handwashing and food-safety habits.",
+      "studentAction": "Conduct source-water bacteriological testing (H2S/coliform/E. coli), inspect distribution pipelines for leaks, chlorinate contaminated tanks, distribute ORS/zinc, and issue food-hygiene advisories.",
+      "researchAction": "Pair IDSP RRT line-listing with sanitary inspection, residual free chlorine (OT) checks, coliform/E. coli MPN sampling, and culture confirmation (e.g., V. cholerae, Shigella) before attributing outbreak vehicle. Coordinate municipal PHED pipeline repairs and evaluate point-of-use chlorination.",
+      "evidenceBasis": "Aligned with IDSP field actions observed in Wk 1–8 reports (e.g., MP/IND/2026/01/16, GJ/GAN/2026/01/09, MH/SAN/2026/8/276) and JJM WQMIS monitoring guidance.",
+      "limitation": "Operational execution requires authorized District RRT, PHED, and food-safety officers."
+    },
+    {
+      "id": "ACT-VECTOR-CONTROL",
+      "category": "Vector Control & Entomology",
+      "applicableDiseases": ["Dengue", "Chikungunya", "Malaria", "Zika Virus", "Japanese Encephalitis"],
+      "simpleAction": "Empty standing water around homes and schools, check mosquito breeding spots, and help people get early fever check-ups.",
+      "studentAction": "Run house-to-house fever surveys, inspect water containers (House, Container, Breteau indices), eliminate stagnant breeding sites, and apply targeted anti-larval measures per NCVBDC guidance.",
+      "researchAction": "Deploy structured entomological assessments (HI, CI, BI, PMHD) alongside NS1/IgM ELISA or RT-PCR confirmation. Time source reduction ahead of monsoon peaks (Aug–Oct) and maintain separate tracking for MCCD vs programme mortality definitions.",
+      "evidenceBasis": "Aligned with NCVBDC protocols and IDSP Wk 1–8 vector cluster reports (KL/THR/2026/01/15, KN/GAD/2026/4/94).",
+      "limitation": "Fogging alone without larval source reduction provides only transient adult suppression."
+    },
+    {
+      "id": "ACT-VACCINE-PREVENTABLE",
+      "category": "Immunization & Isolation",
+      "applicableDiseases": ["Measles", "Rubella", "Chickenpox", "Mumps", "Fever with Rash", "Pertussis"],
+      "simpleAction": "Help sick children rest safely at home, inform schools, share nutrition and Vitamin A support where doctors advise, and check missed vaccines.",
+      "studentAction": "Perform active fever-with-rash case search, refer serum/swab samples for IgM ELISA or PCR confirmation, advise appropriate home isolation, administer Vitamin A where clinically indicated (measles), and review MR immunization coverage.",
+      "researchAction": "Verify case status via IgM ELISA / PCR referral to VRDL or reference laboratories, track vaccination status (MR1/MR2) among cases to distinguish susceptibility pockets from waning immunity, and coordinate targeted supplementary immunization activities under NHM/UIP guidance.",
+      "evidenceBasis": "Aligned with IDSP Wk 1–8 measles/chickenpox response records (e.g., MH/PAR/2026/01/20, AN/SOU/2026/2/30) and NHM immunization protocols.",
+      "limitation": "Do not administer or modify clinical treatment protocols without qualified medical supervision."
+    },
+    {
+      "id": "ACT-HIGH-CONSEQUENCE",
+      "category": "High-Consequence Pathogen Readiness",
+      "applicableDiseases": ["Nipah Virus", "Crimean-Congo Haemorrhagic Fever", "Mpox", "Human Rabies", "Meningococcal Meningitis"],
+      "simpleAction": "Immediately inform qualified district doctors, follow safe hospital care steps, and keep close contacts checked by trained health teams.",
+      "studentAction": "Notify state surveillance officers immediately, enforce hospital infection prevention and control (IPC), refer confirmatory specimens to designated reference labs (e.g., NIV Pune), and conduct structured 21-day contact follow-up where specified.",
+      "researchAction": "Activate statutory high-priority escalation under NCDC/ICMR protocols: strict barrier IPC, biosafety specimen transport to NIV Pune / designated VRDL, One Health coordination for zoonotic events (tick/livestock for CCHF, dog-bite ARV/PEP tracking for rabies), and verified contact tracing with transparent follow-up denominator.",
+      "evidenceBasis": "Aligned with IDSP Wk 1–8 fatal/high-consequence narratives (GJ/ARV/2026/01/06, WB/PAR/2026/3/76, AS/NAG/2026/6/163, KL/KOZ/2026/2/43).",
+      "limitation": "Public dashboard displays summary status only; clinical containment decisions belong exclusively to statutory health authorities."
+    }
+  ],
+  "scientificLiteraturePolicy": {
+    "status": "no_offline_papers_bundled",
+    "reason": "To maintain strict scientific integrity, AarogyNet does not bundle unverified papers, synthetic summaries, or invented DOIs. Users may run an optional, user-triggered live read-only search against the public NCBI PubMed E-utilities API when online.",
+    "pubmedEndpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+  }
+}

@@ -1,0 +1,157 @@
+reporting_year,reporting_week,reporting_period_start,reporting_period_end,disease_normalized,raw_labels_observed,total_alerts,current_week_alerts,late_reported_alerts,total_cases,total_deaths,states_affected_count,districts_affected_count,states_affected
+2026,1,2025-12-29,2026-01-04,Suspected Food Poisoning,Suspected Food Poisoning,9,9,0,347,0,7,8,Andhra Pradesh; Assam; Gujarat; Kerala; Maharashtra; Odisha; Tamil Nadu
+2026,1,2025-12-29,2026-01-04,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,4,4,0,313,0,3,4,Gujarat; Madhya Pradesh; Tamil Nadu
+2026,1,2025-12-29,2026-01-04,Acute Gastroenteritis,Acute Gastroenterit is,4,4,0,71,3,2,3,Kerala; Madhya Pradesh
+2026,1,2025-12-29,2026-01-04,Measles,Measles,4,2,2,53,0,4,4,Bihar; Gujarat; Maharashtra; Uttar Pradesh
+2026,1,2025-12-29,2026-01-04,Chickenpox,Chickenpox,2,2,0,34,0,2,2,Chhattisgarh; Tamil Nadu
+2026,1,2025-12-29,2026-01-04,Crimean-Congo Haemorrhagic Fever,Crimean - Congo Haemorrhagi c Fever,1,1,0,1,1,1,1,Gujarat
+2026,1,2025-12-29,2026-01-04,Dengue,Dengue,1,1,0,19,0,1,1,Kerala
+2026,1,2025-12-29,2026-01-04,Fever,Fever,1,1,0,11,0,1,1,Madhya Pradesh
+2026,1,2025-12-29,2026-01-04,Fever with Rash,Fever with Rash,1,1,0,9,0,1,1,West Bengal
+2026,1,2025-12-29,2026-01-04,Hepatitis A,Hepatitis A,1,1,0,63,0,1,1,Odisha
+2026,1,2025-12-29,2026-01-04,Suspected Typhoid,Suspected Typhoid,1,1,0,189,0,1,1,Gujarat
+2026,2,2026-01-05,2026-01-11,Chickenpox,Chickenpox,9,9,0,138,0,7,8,Andhra Pradesh; Jharkhand; Karnataka; Kerala; Odisha; Punjab; Tamil Nadu
+2026,2,2026-01-05,2026-01-11,Acute Diarrhoeal Disease,Acute Diarrheal Disease; Acute Diarrhoeal Disease,5,5,0,330,0,4,5,Assam; Jammu and Kashmir; Maharashtra; Tamil Nadu
+2026,2,2026-01-05,2026-01-11,Suspected Food Poisoning,Suspected Food Poisoning,5,5,0,295,0,4,5,Gujarat; Kerala; Odisha; West Bengal
+2026,2,2026-01-05,2026-01-11,Acute Gastroenteritis,Acute Gastroenterit is,2,2,0,38,0,1,2,Kerala
+2026,2,2026-01-05,2026-01-11,Measles,Measles,2,1,1,78,0,2,2,Andaman and Nicobar Islands; Madhya Pradesh
+2026,2,2026-01-05,2026-01-11,Chikungunya,Chikungunya,1,1,0,29,0,1,1,Tamil Nadu
+2026,2,2026-01-05,2026-01-11,Crimean-Congo Haemorrhagic Fever,Crimean - Congo Hemorrhagic Fever,1,1,0,1,0,1,1,Gujarat
+2026,2,2026-01-05,2026-01-11,Mpox (Clade I),Mpox,1,1,0,1,0,1,1,Kerala
+2026,3,2026-01-12,2026-01-18,Chickenpox,Chickenpox,5,5,0,52,0,5,5,Jharkhand; Karnataka; Kerala; Madhya Pradesh; West Bengal
+2026,3,2026-01-12,2026-01-18,Measles,Measles,5,3,2,63,0,3,5,Arunachal Pradesh; Assam; Madhya Pradesh
+2026,3,2026-01-12,2026-01-18,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,4,3,1,148,0,3,4,Himachal Pradesh; Maharashtra; West Bengal
+2026,3,2026-01-12,2026-01-18,Acute Gastroenteritis,Acute Gastroenteritis,4,4,0,159,0,2,3,Kerala; Odisha
+2026,3,2026-01-12,2026-01-18,Hepatitis A,Hepatitis A,3,2,1,52,0,1,2,Kerala
+2026,3,2026-01-12,2026-01-18,Suspected Food Poisoning,Suspected Food Poisoning,2,2,0,128,0,2,2,Odisha; West Bengal
+2026,3,2026-01-12,2026-01-18,Dysentery,Dysentry,1,1,0,150,0,1,1,Assam
+2026,3,2026-01-12,2026-01-18,Meningococcal Meningitis,Meningococcal Meningitis,1,1,0,1,0,1,1,Delhi
+2026,3,2026-01-12,2026-01-18,Mumps,Mumps,1,1,0,5,0,1,1,Tamil Nadu
+2026,3,2026-01-12,2026-01-18,Nipah Virus,Nipah Virus,1,1,0,2,1,1,1,West Bengal
+2026,4,2026-01-19,2026-01-25,Chickenpox,Chickenpox,13,12,1,163,0,5,9,Jharkhand; Karnataka; Kerala; Odisha; Tamil Nadu
+2026,4,2026-01-19,2026-01-25,Measles,Measles,7,4,3,116,0,4,6,Bihar; Chhattisgarh; Gujarat; Madhya Pradesh
+2026,4,2026-01-19,2026-01-25,Acute Gastroenteritis,Acute Gastroenteri tis,6,6,0,162,0,5,6,Chhattisgarh; Gujarat; Kerala; Tamil Nadu; Uttar Pradesh
+2026,4,2026-01-19,2026-01-25,Hepatitis A,Hepatitis A,4,2,2,181,0,2,3,Kerala; Tamil Nadu
+2026,4,2026-01-19,2026-01-25,Suspected Food Poisoning,Suspected Food Poisoning,3,3,0,259,0,3,3,Kerala; Maharashtra; Punjab
+2026,4,2026-01-19,2026-01-25,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease; Disease,2,2,0,85,0,2,2,Andhra Pradesh; Uttar Pradesh
+2026,4,2026-01-19,2026-01-25,Chikungunya,Chikunguny a,1,1,0,47,0,1,1,Karnataka
+2026,4,2026-01-19,2026-01-25,Jaundice,Jaundice,1,1,0,18,0,1,1,Kerala
+2026,4,2026-01-19,2026-01-25,Mpox (Clade I),Mpox,1,1,0,1,0,1,1,Kerala
+2026,4,2026-01-19,2026-01-25,Mumps,Mumps,1,1,0,17,0,1,1,Kerala
+2026,4,2026-01-19,2026-01-25,Suspected Typhoid,Suspected Typhoid,1,1,0,30,0,1,1,Jharkhand
+2026,5,2026-01-26,2026-02-01,Chickenpox,Chickenpox,9,8,1,173,0,6,8,Andhra Pradesh; Chhattisgarh; Jammu and Kashmir; Kerala; Madhya Pradesh; Odisha
+2026,5,2026-01-26,2026-02-01,Measles,Measles,9,8,1,84,0,6,9,Bihar; Gujarat; Madhya Pradesh; Maharashtra; Odisha; Uttar Pradesh
+2026,5,2026-01-26,2026-02-01,Suspected Food Poisoning,Suspected Food Poisoning,8,8,0,642,0,5,8,Kerala; Maharashtra; Odisha; Tamil Nadu; West Bengal
+2026,5,2026-01-26,2026-02-01,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,3,3,0,155,0,3,3,Chhattisgarh; Madhya Pradesh; Telangana
+2026,5,2026-01-26,2026-02-01,Hepatitis A,Hepatitis A,3,2,1,224,0,2,3,Himachal Pradesh; Kerala
+2026,5,2026-01-26,2026-02-01,Mumps,Mumps,2,2,0,40,0,1,2,Kerala
+2026,5,2026-01-26,2026-02-01,Acute Gastroenteritis,Acute Gastroenteri tis,1,1,0,137,0,1,1,Assam
+2026,5,2026-01-26,2026-02-01,Dengue,Dengue,1,0,1,10,0,1,1,Andaman and Nicobar Islands
+2026,5,2026-01-26,2026-02-01,Fever with Rash,Fever with Rash,1,1,0,19,0,1,1,Bihar
+2026,5,2026-01-26,2026-02-01,Jaundice,Jaundice,1,1,0,101,0,1,1,Uttarakhand
+2026,5,2026-01-26,2026-02-01,Malaria,Malaria,1,1,0,6,0,1,1,Nagaland
+2026,5,2026-01-26,2026-02-01,Mpox (Clade I),Mpox (Clade I),1,1,0,1,0,1,1,Kerala
+2026,6,2026-02-02,2026-02-08,Chickenpox,Chickenpox,12,12,0,135,0,7,11,Bihar; Chhattisgarh; Jharkhand; Kerala; Madhya Pradesh; Odisha; Tamil Nadu
+2026,6,2026-02-02,2026-02-08,Measles,Measles,8,8,0,100,0,5,7,Bihar; Gujarat; Karnataka; Madhya Pradesh; Uttar Pradesh
+2026,6,2026-02-02,2026-02-08,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,4,4,0,147,0,4,4,Karnataka; Kerala; Odisha; West Bengal
+2026,6,2026-02-02,2026-02-08,Suspected Food Poisoning,Suspected Food Poisoning,4,4,0,241,0,2,3,Kerala; Tamil Nadu
+2026,6,2026-02-02,2026-02-08,Acute Gastroenteritis,Acute Gastroenteri tis,2,2,0,71,0,2,2,Kerala; Meghalaya
+2026,6,2026-02-02,2026-02-08,Fever with Rash,Fever with Rash,2,2,0,21,0,2,2,Bihar; Odisha
+2026,6,2026-02-02,2026-02-08,Hepatitis A,Hepatitis A,2,2,0,101,0,2,2,Maharashtra; Odisha
+2026,6,2026-02-02,2026-02-08,Chickenpox & Rubella,Chickenpox & Rubella,1,1,0,37,0,1,1,Karnataka
+2026,6,2026-02-02,2026-02-08,Chikungunya,Chikunguny a,1,1,0,12,0,1,1,Tamil Nadu
+2026,6,2026-02-02,2026-02-08,Human Rabies,Human Rabies,1,1,0,1,1,1,1,Assam
+2026,6,2026-02-02,2026-02-08,Malaria (P. falciparum & P. vivax),Malaria (P. falciparum & P. vivax),1,1,0,97,0,1,1,Jharkhand
+2026,6,2026-02-02,2026-02-08,Mumps,Mumps,1,1,0,24,0,1,1,Kerala
+2026,6,2026-02-02,2026-02-08,Shigellosis,Shigellosis,1,1,0,81,1,1,1,Odisha
+2026,7,2026-02-09,2026-02-15,Chickenpox,Chickenpox,14,14,0,190,0,7,14,Chhattisgarh; Goa; Jharkhand; Karnataka; Kerala; Madhya Pradesh; Tamil Nadu
+2026,7,2026-02-09,2026-02-15,Suspected Food Poisoning,Suspected Food Poisoning,10,10,0,642,0,7,10,Chhattisgarh; Gujarat; Karnataka; Kerala; Madhya Pradesh; Maharashtra; Odisha
+2026,7,2026-02-09,2026-02-15,Measles,Measles,4,4,0,41,0,3,3,Kerala; Maharashtra; Odisha
+2026,7,2026-02-09,2026-02-15,Acute Gastroenteritis,Acute Gastroenteriti s; Acute Gastroenteritis,3,2,1,153,0,1,2,Kerala
+2026,7,2026-02-09,2026-02-15,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,2,2,0,255,0,2,2,Haryana; Himachal Pradesh
+2026,7,2026-02-09,2026-02-15,Jaundice,Jaundice,2,2,0,38,0,1,1,Jammu and Kashmir
+2026,7,2026-02-09,2026-02-15,Cholera,Cholera,1,1,0,22,0,1,1,Gujarat
+2026,7,2026-02-09,2026-02-15,Fever with Rash,Fever with rash,1,0,1,11,0,1,1,Bihar
+2026,7,2026-02-09,2026-02-15,Hepatitis A,Hepatitis A,1,1,0,17,0,1,1,Jammu and Kashmir
+2026,7,2026-02-09,2026-02-15,Mpox (Clade I),Mpox (Clade I),1,1,0,1,0,1,1,Kerala
+2026,7,2026-02-09,2026-02-15,Pertussis,Pertussis,1,1,0,1,1,1,1,Assam
+2026,7,2026-02-09,2026-02-15,Rubella,Rubella,1,1,0,5,0,1,1,Madhya Pradesh
+2026,7,2026-02-09,2026-02-15,Suspected Typhoid,Suspected Typhoid,1,1,0,45,0,1,1,Jharkhand
+2026,8,2026-02-16,2026-02-22,Chickenpox,Chickenpox,16,14,2,186,0,6,15,Assam; Bihar; Chhattisgarh; Jharkhand; Kerala; Tamil Nadu
+2026,8,2026-02-16,2026-02-22,Measles,Measles,10,8,2,142,0,7,9,Bihar; Chhattisgarh; Gujarat; Madhya Pradesh; Odisha; Uttar Pradesh; West Bengal
+2026,8,2026-02-16,2026-02-22,Suspected Food Poisoning,Suspected Food Poisoning,9,9,0,443,2,8,9,Andhra Pradesh; Assam; Karnataka; Kerala; Maharashtra; Odisha; Rajasthan; Uttar Pradesh
+2026,8,2026-02-16,2026-02-22,Acute Gastroenteritis,Acute Gastroenteriti s; Acute Gastroenteritis,6,4,2,491,0,4,6,Andhra Pradesh; Kerala; Odisha; Tamil Nadu
+2026,8,2026-02-16,2026-02-22,Acute Diarrhoeal Disease,Acute Diarrheal Disease; Acute Diarrhoeal Disease,3,3,0,523,0,3,3,Kerala; Maharashtra; West Bengal
+2026,8,2026-02-16,2026-02-22,Hepatitis A,Hepatitis A,3,3,0,39,0,2,3,Maharashtra; Odisha
+2026,8,2026-02-16,2026-02-22,Jaundice,Jaundice,3,3,0,110,0,2,3,Chhattisgarh; Odisha
+2026,8,2026-02-16,2026-02-22,Fever with Rash,Fever with Rash,2,2,0,25,0,2,2,Assam; Bihar
+2026,8,2026-02-16,2026-02-22,Dysentery,Dysentery,1,0,1,98,0,1,1,Bihar
+2026,8,2026-02-16,2026-02-22,Hepatitis E,Hepatitis E,1,1,0,29,0,1,1,Punjab
+2026,8,2026-02-16,2026-02-22,Mpox (Clade II),Mpox (Clade II),1,1,0,1,0,1,1,Kerala
+2026,8,2026-02-16,2026-02-22,Mumps,Mumps,1,1,0,22,0,1,1,Kerala
+2026,8,2026-02-16,2026-02-22,Suspected Typhoid,Suspected Typhoid,1,1,0,39,0,1,1,Gujarat
+2026,8,2026-02-16,2026-02-22,Zika Virus,Zika Virus,1,1,0,1,0,1,1,Kerala
+2026,9,2026-02-23,2026-03-01,Chickenpox,Chickenpox,17,14,3,289,0,7,14,Andhra Pradesh; Chhattisgarh; Jharkhand; Karnataka; Kerala; Madhya Pradesh; Tamil Nadu
+2026,9,2026-02-23,2026-03-01,Measles,Measles,16,11,5,121,0,8,15,Bihar; Gujarat; Kerala; Madhya Pradesh; Maharashtra; Tamil Nadu; Uttar Pradesh; West Bengal
+2026,9,2026-02-23,2026-03-01,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,14,14,0,612,0,10,14,Andhra Pradesh; Assam; Chhattisgarh; Dadra and Nagar Haveli and Daman and Diu; Haryana; Karnataka; Kerala; Odisha; Punjab; West Bengal
+2026,9,2026-02-23,2026-03-01,Hepatitis A,Hepatitis A,5,4,1,74,0,2,5,Jammu and Kashmir; Kerala
+2026,9,2026-02-23,2026-03-01,Suspected Food Poisoning,Suspected Food Poisoning,5,5,0,190,0,3,5,Kerala; Odisha; West Bengal
+2026,9,2026-02-23,2026-03-01,Acute Gastroenteritis,Acute Gastroenterit is,2,2,0,80,0,2,2,Andhra Pradesh; Kerala
+2026,9,2026-02-23,2026-03-01,Fever with Rash,Fever with Rash; Fever with rash,2,2,0,27,0,2,2,Andhra Pradesh; Dadra and Nagar Haveli and Daman and Diu
+2026,9,2026-02-23,2026-03-01,Hepatitis A & E,Hepatitis A & E,2,1,1,67,0,2,2,Haryana; Rajasthan
+2026,9,2026-02-23,2026-03-01,Fever,Fever,1,1,0,25,0,1,1,Tamil Nadu
+2026,9,2026-02-23,2026-03-01,Leptospirosis,Leptospirosis,1,1,0,37,1,1,1,Punjab
+2026,9,2026-02-23,2026-03-01,Meningococcal Meningitis,Meningococcal Meningitis,1,0,1,2,2,1,1,Meghalaya
+2026,9,2026-02-23,2026-03-01,Mumps,Mumps,1,1,0,7,0,1,1,Kerala
+2026,9,2026-02-23,2026-03-01,Suspected Typhoid,Suspected Typhoid,1,0,1,25,0,1,1,Assam
+2026,10,2026-03-02,2026-03-08,Chickenpox,Chickenpox,10,9,1,104,0,6,9,Haryana; Jammu and Kashmir; Karnataka; Kerala; Tamil Nadu; West Bengal
+2026,10,2026-03-02,2026-03-08,Measles,Measles,10,10,0,153,0,8,9,Arunachal Pradesh; Assam; Bihar; Gujarat; Madhya Pradesh; Maharashtra; Odisha; Tamil Nadu
+2026,10,2026-03-02,2026-03-08,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,6,5,1,138,0,5,6,Gujarat; Kerala; Odisha; Sikkim; West Bengal
+2026,10,2026-03-02,2026-03-08,Hepatitis A,Hepatitis A,3,3,0,68,0,3,3,Kerala; Maharashtra; Rajasthan
+2026,10,2026-03-02,2026-03-08,Dengue,Dengue,2,2,0,60,0,2,2,Kerala; Tamil Nadu
+2026,10,2026-03-02,2026-03-08,Fever,Fever,2,2,0,39,0,2,2,Maharashtra; Tamil Nadu
+2026,10,2026-03-02,2026-03-08,Malaria,Malaria,2,2,0,49,0,1,1,Madhya Pradesh
+2026,10,2026-03-02,2026-03-08,Acute Gastroenteritis,Acute Gastroenterit is,1,0,1,23,0,1,1,Uttar Pradesh
+2026,10,2026-03-02,2026-03-08,Chikungunya,Chikunguny a,1,1,0,54,0,1,1,Madhya Pradesh
+2026,10,2026-03-02,2026-03-08,Food Poisoning,Food Poisoning,1,1,0,67,0,1,1,Tamil Nadu
+2026,10,2026-03-02,2026-03-08,Mpox (Clade II),Mpox (Clade II),1,0,1,1,0,1,1,Kerala
+2026,10,2026-03-02,2026-03-08,Suspected Food Poisoning,Suspected Food Poisoning,1,1,0,21,0,1,1,Assam
+2026,10,2026-03-02,2026-03-08,Suspected Typhoid,Suspected Typhoid,1,1,0,22,0,1,1,Chhattisgarh
+2026,11,2026-03-09,2026-03-15,Suspected Food Poisoning,Suspected Food Poisoning,9,9,0,238,0,7,9,Chhattisgarh; Madhya Pradesh; Mizoram; Odisha; Tamil Nadu; Uttar Pradesh; West Bengal
+2026,11,2026-03-09,2026-03-15,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,6,6,0,364,0,4,5,Assam; Karnataka; Kerala; West Bengal
+2026,11,2026-03-09,2026-03-15,Hepatitis A,Hepatitis A,6,6,0,126,0,5,6,Himachal Pradesh; Jammu and Kashmir; Kerala; Odisha; Rajasthan
+2026,11,2026-03-09,2026-03-15,Measles,Measles,6,5,1,82,0,4,5,Bihar; Jharkhand; Tamil Nadu; Uttarakhand
+2026,11,2026-03-09,2026-03-15,Chickenpox,Chickenpox,4,4,0,25,0,3,4,Jharkhand; Madhya Pradesh; Tamil Nadu
+2026,11,2026-03-09,2026-03-15,Suspected Typhoid,Suspected Typhoid,3,3,0,139,0,3,3,Chhattisgarh; Gujarat; Meghalaya
+2026,11,2026-03-09,2026-03-15,Acute Gastroenteritis,Acute Gastroenteri tis; Acute Gastroenteriti s,2,1,1,205,0,2,2,Arunachal Pradesh; Kerala
+2026,11,2026-03-09,2026-03-15,Fever with Rash,Fever with Rash; Fever with rash,2,2,0,18,0,1,1,Jharkhand
+2026,11,2026-03-09,2026-03-15,Cholera,Cholera,1,1,0,10,0,1,1,West Bengal
+2026,11,2026-03-09,2026-03-15,Hepatitis A & E,Hepatitis A & E,1,0,1,38,0,1,1,West Bengal
+2026,11,2026-03-09,2026-03-15,Scrub Typhus,Scrub Typhus,1,1,0,10,0,1,1,Madhya Pradesh
+2026,12,2026-03-16,2026-03-22,Measles,Measles,9,4,5,122,0,8,9,Assam; Bihar; Gujarat; Jharkhand; Madhya Pradesh; Maharashtra; Tamil Nadu; Uttar Pradesh
+2026,12,2026-03-16,2026-03-22,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,8,8,0,314,0,6,7,Goa; Gujarat; Karnataka; Maharashtra; Odisha; West Bengal
+2026,12,2026-03-16,2026-03-22,Suspected Food Poisoning,Suspected Food Poisoning,3,3,0,92,0,3,3,Assam; Maharashtra; Odisha
+2026,12,2026-03-16,2026-03-22,Suspected Typhoid,Surpected Typhoid; Suspected Typhoid,3,2,1,86,0,3,3,Bihar; Dadra and Nagar Haveli and Daman and Diu; Jharkhand
+2026,12,2026-03-16,2026-03-22,Chickenpox,Chickenpox,2,1,1,59,0,2,2,Bihar; Tamil Nadu
+2026,12,2026-03-16,2026-03-22,Fever with Rash,Fever with Rash; Fever with rash,2,1,1,12,0,2,2,Bihar; Maharashtra
+2026,12,2026-03-16,2026-03-22,Hepatitis A,Hepatitis A,2,2,0,40,0,2,2,Kerala; Tamil Nadu
+2026,12,2026-03-16,2026-03-22,Mumps,Mumps,2,2,0,24,0,1,2,Kerala
+2026,12,2026-03-16,2026-03-22,Acute Diarrhoeal Disease (Klebsiella),Acute Diarrhoeal Disease ( Klebsiella),1,1,0,65,0,1,1,Andhra Pradesh
+2026,12,2026-03-16,2026-03-22,Acute Gastroenteritis,Acute Gastroenteri tis,1,1,0,24,0,1,1,Gujarat
+2026,12,2026-03-16,2026-03-22,Shigellosis,Shigellosis,1,1,0,63,1,1,1,Kerala
+2026,13,2026-03-23,2026-03-29,Chickenpox,Chickenpox,7,7,0,74,0,4,7,Assam; Bihar; Jharkhand; Tamil Nadu
+2026,13,2026-03-23,2026-03-29,Suspected Food Poisoning,Suspected Food Poisoning,7,7,0,496,0,7,7,Assam; Kerala; Maharashtra; Odisha; Tamil Nadu; Uttar Pradesh; West Bengal
+2026,13,2026-03-23,2026-03-29,Acute Diarrhoeal Disease,Acute Diarrhoeal Disease,5,5,0,124,0,4,5,Andhra Pradesh; Assam; Karnataka; Kerala
+2026,13,2026-03-23,2026-03-29,Fever with Rash,Fever with Rash,5,5,0,40,0,1,1,Bihar
+2026,13,2026-03-23,2026-03-29,Hepatitis A,Hepatitis A,5,5,0,111,0,4,5,Himachal Pradesh; Jammu and Kashmir; Kerala; Odisha
+2026,13,2026-03-23,2026-03-29,Acute Gastroenteritis,Acute Gastroenterit is,3,2,1,89,0,3,3,Andhra Pradesh; Karnataka; Madhya Pradesh
+2026,13,2026-03-23,2026-03-29,Dengue,Dengue,2,2,0,19,0,2,2,Maharashtra; Tamil Nadu
+2026,13,2026-03-23,2026-03-29,Crimean-Congo Haemorrhagic Fever,Crimean - Congo Haemorrhagi c Fever,1,1,0,1,1,1,1,Gujarat
+2026,13,2026-03-23,2026-03-29,Dysentery,Dysentry,1,1,0,16,0,1,1,Andhra Pradesh
+2026,13,2026-03-23,2026-03-29,Human Rabies,Human Rabies,1,0,1,1,1,1,1,Madhya Pradesh
+2026,13,2026-03-23,2026-03-29,Japanese Encephalitis,Japanese Encephalitis,1,0,1,1,1,1,1,Assam
+2026,13,2026-03-23,2026-03-29,Jaundice,Jaundice,1,0,1,11,0,1,1,Kerala
+2026,13,2026-03-23,2026-03-29,Leptospirosis,Leptospirosis,1,1,0,20,0,1,1,Tamil Nadu
+2026,13,2026-03-23,2026-03-29,Measles,Measles,1,1,0,9,0,1,1,Madhya Pradesh
+2026,13,2026-03-23,2026-03-29,Meningitis,Meningitis,1,0,1,1,0,1,1,Kerala
+2026,13,2026-03-23,2026-03-29,Suspected Typhoid,Suspected Typhoid,1,0,1,56,0,1,1,Meghalaya

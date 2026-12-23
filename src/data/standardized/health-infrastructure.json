@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "datasetId": "MOHFW-HEALTH-DYNAMICS-NHA",
+    "title": "India Public Healthcare Infrastructure, Workforce, Financing & Digital Registry",
+    "sourceLabel": "Historical data",
+    "auditCutoff": "2026-12",
+    "notes": "Registry counts (ABDM HFR/HPR) represent digital registrations, NOT hospital bed counts or active duty rosters.",
+    "primarySources": [
+      {
+        "name": "Health Dynamics of India 2024–25 (9 Oct 2026, 4.35 MB)",
+        "url": "https://mohfw-dohfw.gov.in/static/uploads/2026/10/ad371537b4765ba9d19b44c338e099d6.pdf"
+      },
+      {
+        "name": "Health Dynamics of India 2023–24 (12 May 2026, 272 pp, 43.51 MB)",
+        "url": "https://www.mohfw-dohfw.gov.in/static/uploads/2026/05/57202cf30629539e4d0fb0a2f700ac62.pdf"
+      },
+      {
+        "name": "National Health Profile 2023 (18th issue, 290 pp)",
+        "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/NHP/NHP-2023-Last-Final.pdf"
+      },
+      {
+        "name": "PIB Press Release — Health Dynamics 2022–23 (9 Sep 2024)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053070"
+      },
+      {
+        "name": "HMIS 2.0 Standard Report (2020–21, GHDx)",
+        "url": "https://ghdx.healthdata.org/record/india-hmis-standard-report-data-itemwise-monthly-2020-2021"
+      },
+      {
+        "name": "National Health Accounts (NHA) Report 2023–24",
+        "url": "https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf"
+      },
+      {
+        "name": "ABDM Public Dashboard (Dec 2026)",
+        "url": "https://dashboard.abdm.gov.in/abdm/"
+      }
+    ]
+  },
+  "hmisPublicFacilities2020_21": {
+    "period": "2020–21",
+    "source": "HMIS 2.0 (GHDx)",
+    "approxTotal": 215239,
+    "approxTotalLabel": "~2.15 lakh public facilities",
+    "categories": [
+      { "code": "HSC", "label": "Health Sub-Centres (HSC)", "count": 171772, "tier": "Primary" },
+      { "code": "PHC", "label": "Primary Health Centres (PHC)", "count": 34136, "tier": "Primary" },
+      { "code": "CHC", "label": "Community Health Centres (CHC)", "count": 6553, "tier": "Secondary" },
+      { "code": "SDH", "label": "Sub-District Hospitals (SDH)", "count": 1507, "tier": "Secondary" },
+      { "code": "DH", "label": "District Hospitals (DH)", "count": 872, "tier": "Secondary" },
+      { "code": "MC", "label": "Medical Colleges", "count": 399, "tier": "Tertiary" }
+    ]
+  },
+  "healthDynamicsWorkforce2022_23": {
+    "period": "2022–23",
+    "source": "PIB PRID=2053070 (9 Sep 2024)",
+    "cadres": [
+      { "label": "SDH / DH Paramedics", "count": 135793, "setting": "Secondary Hospitals" },
+      { "label": "CHC Nursing Staff", "count": 51059, "setting": "Community Health Centres" },
+      { "label": "PHC Staff Nurses", "count": 47932, "setting": "Primary Health Centres" }
+    ]
+  },
+  "nhaFinancingComparison": {
+    "source": "NHA Report 2023–24 (NHSRC)",
+    "periodStart": "2013–14",
+    "periodEnd": "2023–24",
+    "metrics": [
+      {
+        "key": "GHE",
+        "label": "Government Health Expenditure (GHE) share of THE",
+        "value2013_14": 28.6,
+        "value2023_24": 43.5,
+        "unit": "%",
+        "direction": "Increase (+14.9 pp)"
+      },
+      {
+        "key": "OOPE",
+        "label": "Out-of-Pocket Expenditure (OOPE) share of THE",
+        "value2013_14": 64.2,
+        "value2023_24": 42.7,
+        "unit": "%",
+        "direction": "Decrease (−21.5 pp)"
+      },
+      {
+        "key": "SSE",
+        "label": "Social Security Expenditure (SSE) share of THE",
+        "value2013_14": 6.0,
+        "value2023_24": 11.0,
+        "unit": "%",
+        "direction": "Increase (+5.0 pp)"
+      }
+    ]
+  },
+  "abdmDigitalRegistry": {
+    "asOf": "2026-12",
+    "source": "ABDM Public Dashboard",
+    "disclaimer": "Registry counts only — NOT hospital bed counts, ICU availability, or active clinical staffing.",
+    "metrics": [
+      { "key": "ABHA", "label": "ABHA Accounts Created", "value": 991.8, "unit": "M", "display": "991.8M" },
+      { "key": "LINKED_RECORDS", "label": "Health Records Linked", "value": 1.37, "unit": "B", "display": "1.37B" },
+      { "key": "HFR", "label": "Health Facility Registry (HFR)", "value": 634831, "unit": "facilities", "display": "634,831" },
+      { "key": "HPR", "label": "Healthcare Professionals Registry (HPR)", "value": 1.47, "unit": "M", "display": "1.47M" }
+    ]
+  },
+  "institutionalLinks": [
+    { "name": "Public Health Department, Government of Maharashtra", "url": "https://phd.maharashtra.gov.in/" },
+    { "name": "Pune Municipal Corporation — Health Department", "url": "https://www.pmc.gov.in/en/b/health-department-sub" },
+    { "name": "IHIP / IDSP Portal (Auth-Gated)", "url": "https://ihip.mohfw.gov.in/idsp/" }
+  ]
+}

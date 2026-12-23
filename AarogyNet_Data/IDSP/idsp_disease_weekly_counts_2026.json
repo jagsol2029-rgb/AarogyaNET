@@ -1,0 +1,3364 @@
+[
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 9,
+    "current_week_alerts": 9,
+    "late_reported_alerts": 0,
+    "total_cases": 347,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Assam",
+      "Gujarat",
+      "Kerala",
+      "Maharashtra",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 8
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 0,
+    "total_cases": 313,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat",
+      "Madhya Pradesh",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 4
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenterit is"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 0,
+    "total_cases": 71,
+    "total_deaths": 3,
+    "states_affected": [
+      "Kerala",
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 2,
+    "total_cases": 53,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Gujarat",
+      "Maharashtra",
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 4
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 34,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Crimean-Congo Haemorrhagic Fever",
+    "raw_labels_observed": [
+      "Crimean - Congo Haemorrhagi c Fever"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 1,
+    "states_affected": [
+      "Gujarat"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Dengue",
+    "raw_labels_observed": [
+      "Dengue"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 19,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Fever",
+    "raw_labels_observed": [
+      "Fever"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 11,
+    "total_deaths": 0,
+    "states_affected": [
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 9,
+    "total_deaths": 0,
+    "states_affected": [
+      "West Bengal"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 63,
+    "total_deaths": 0,
+    "states_affected": [
+      "Odisha"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 1,
+    "reporting_period_start": "2025-12-29",
+    "reporting_period_end": "2026-01-04",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 189,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 9,
+    "current_week_alerts": 9,
+    "late_reported_alerts": 0,
+    "total_cases": 138,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Odisha",
+      "Punjab",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 8
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrheal Disease",
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 0,
+    "total_cases": 330,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Jammu and Kashmir",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 0,
+    "total_cases": 295,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat",
+      "Kerala",
+      "Odisha",
+      "West Bengal"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenterit is"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 38,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 1,
+    "total_cases": 78,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andaman and Nicobar Islands",
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Chikungunya",
+    "raw_labels_observed": [
+      "Chikungunya"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 29,
+    "total_deaths": 0,
+    "states_affected": [
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Crimean-Congo Haemorrhagic Fever",
+    "raw_labels_observed": [
+      "Crimean - Congo Hemorrhagic Fever"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 2,
+    "reporting_period_start": "2026-01-05",
+    "reporting_period_end": "2026-01-11",
+    "disease_normalized": "Mpox (Clade I)",
+    "raw_labels_observed": [
+      "Mpox"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 0,
+    "total_cases": 52,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "West Bengal"
+    ],
+    "states_affected_count": 5,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 2,
+    "total_cases": 63,
+    "total_deaths": 0,
+    "states_affected": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 1,
+    "total_cases": 148,
+    "total_deaths": 0,
+    "states_affected": [
+      "Himachal Pradesh",
+      "Maharashtra",
+      "West Bengal"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 4
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteritis"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 0,
+    "total_cases": 159,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Odisha"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 1,
+    "total_cases": 52,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 128,
+    "total_deaths": 0,
+    "states_affected": [
+      "Odisha",
+      "West Bengal"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Dysentery",
+    "raw_labels_observed": [
+      "Dysentry"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 150,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Meningococcal Meningitis",
+    "raw_labels_observed": [
+      "Meningococcal Meningitis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Delhi"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Mumps",
+    "raw_labels_observed": [
+      "Mumps"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 5,
+    "total_deaths": 0,
+    "states_affected": [
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 3,
+    "reporting_period_start": "2026-01-12",
+    "reporting_period_end": "2026-01-18",
+    "disease_normalized": "Nipah Virus",
+    "raw_labels_observed": [
+      "Nipah Virus"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 2,
+    "total_deaths": 1,
+    "states_affected": [
+      "West Bengal"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 13,
+    "current_week_alerts": 12,
+    "late_reported_alerts": 1,
+    "total_cases": 163,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 5,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 7,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 3,
+    "total_cases": 116,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Chhattisgarh",
+      "Gujarat",
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 6
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteri tis"
+    ],
+    "total_alerts": 6,
+    "current_week_alerts": 6,
+    "late_reported_alerts": 0,
+    "total_cases": 162,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Gujarat",
+      "Kerala",
+      "Tamil Nadu",
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 5,
+    "districts_affected_count": 6
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 2,
+    "total_cases": 181,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 259,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Maharashtra",
+      "Punjab"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease",
+      "Disease"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 85,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Chikungunya",
+    "raw_labels_observed": [
+      "Chikunguny a"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 47,
+    "total_deaths": 0,
+    "states_affected": [
+      "Karnataka"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Jaundice",
+    "raw_labels_observed": [
+      "Jaundice"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 18,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Mpox (Clade I)",
+    "raw_labels_observed": [
+      "Mpox"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Mumps",
+    "raw_labels_observed": [
+      "Mumps"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 17,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 4,
+    "reporting_period_start": "2026-01-19",
+    "reporting_period_end": "2026-01-25",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 30,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jharkhand"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 9,
+    "current_week_alerts": 8,
+    "late_reported_alerts": 1,
+    "total_cases": 173,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Chhattisgarh",
+      "Jammu and Kashmir",
+      "Kerala",
+      "Madhya Pradesh",
+      "Odisha"
+    ],
+    "states_affected_count": 6,
+    "districts_affected_count": 8
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 9,
+    "current_week_alerts": 8,
+    "late_reported_alerts": 1,
+    "total_cases": 84,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha",
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 6,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 8,
+    "current_week_alerts": 8,
+    "late_reported_alerts": 0,
+    "total_cases": 642,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Maharashtra",
+      "Odisha",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "states_affected_count": 5,
+    "districts_affected_count": 8
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 155,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Madhya Pradesh",
+      "Telangana"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 1,
+    "total_cases": 224,
+    "total_deaths": 0,
+    "states_affected": [
+      "Himachal Pradesh",
+      "Kerala"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Mumps",
+    "raw_labels_observed": [
+      "Mumps"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 40,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteri tis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 137,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Dengue",
+    "raw_labels_observed": [
+      "Dengue"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 10,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andaman and Nicobar Islands"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 19,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Jaundice",
+    "raw_labels_observed": [
+      "Jaundice"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 101,
+    "total_deaths": 0,
+    "states_affected": [
+      "Uttarakhand"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Malaria",
+    "raw_labels_observed": [
+      "Malaria"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 6,
+    "total_deaths": 0,
+    "states_affected": [
+      "Nagaland"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 5,
+    "reporting_period_start": "2026-01-26",
+    "reporting_period_end": "2026-02-01",
+    "disease_normalized": "Mpox (Clade I)",
+    "raw_labels_observed": [
+      "Mpox (Clade I)"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 12,
+    "current_week_alerts": 12,
+    "late_reported_alerts": 0,
+    "total_cases": 135,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Chhattisgarh",
+      "Jharkhand",
+      "Kerala",
+      "Madhya Pradesh",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 11
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 8,
+    "current_week_alerts": 8,
+    "late_reported_alerts": 0,
+    "total_cases": 100,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Gujarat",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 5,
+    "districts_affected_count": 7
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 0,
+    "total_cases": 147,
+    "total_deaths": 0,
+    "states_affected": [
+      "Karnataka",
+      "Kerala",
+      "Odisha",
+      "West Bengal"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 4
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 0,
+    "total_cases": 241,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteri tis"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 71,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Meghalaya"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 21,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Odisha"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 101,
+    "total_deaths": 0,
+    "states_affected": [
+      "Maharashtra",
+      "Odisha"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Chickenpox & Rubella",
+    "raw_labels_observed": [
+      "Chickenpox & Rubella"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 37,
+    "total_deaths": 0,
+    "states_affected": [
+      "Karnataka"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Chikungunya",
+    "raw_labels_observed": [
+      "Chikunguny a"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 12,
+    "total_deaths": 0,
+    "states_affected": [
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Human Rabies",
+    "raw_labels_observed": [
+      "Human Rabies"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 1,
+    "states_affected": [
+      "Assam"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Malaria (P. falciparum & P. vivax)",
+    "raw_labels_observed": [
+      "Malaria (P. falciparum & P. vivax)"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 97,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jharkhand"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Mumps",
+    "raw_labels_observed": [
+      "Mumps"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 24,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 6,
+    "reporting_period_start": "2026-02-02",
+    "reporting_period_end": "2026-02-08",
+    "disease_normalized": "Shigellosis",
+    "raw_labels_observed": [
+      "Shigellosis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 81,
+    "total_deaths": 1,
+    "states_affected": [
+      "Odisha"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 14,
+    "current_week_alerts": 14,
+    "late_reported_alerts": 0,
+    "total_cases": 190,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Goa",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 14
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 10,
+    "current_week_alerts": 10,
+    "late_reported_alerts": 0,
+    "total_cases": 642,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Gujarat",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 10
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 0,
+    "total_cases": 41,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteriti s",
+      "Acute Gastroenteritis"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 1,
+    "total_cases": 153,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 255,
+    "total_deaths": 0,
+    "states_affected": [
+      "Haryana",
+      "Himachal Pradesh"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Jaundice",
+    "raw_labels_observed": [
+      "Jaundice"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 38,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jammu and Kashmir"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Cholera",
+    "raw_labels_observed": [
+      "Cholera"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 22,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with rash"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 11,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 17,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jammu and Kashmir"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Mpox (Clade I)",
+    "raw_labels_observed": [
+      "Mpox (Clade I)"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Pertussis",
+    "raw_labels_observed": [
+      "Pertussis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 1,
+    "states_affected": [
+      "Assam"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Rubella",
+    "raw_labels_observed": [
+      "Rubella"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 5,
+    "total_deaths": 0,
+    "states_affected": [
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 7,
+    "reporting_period_start": "2026-02-09",
+    "reporting_period_end": "2026-02-15",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 45,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jharkhand"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 16,
+    "current_week_alerts": 14,
+    "late_reported_alerts": 2,
+    "total_cases": 186,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Jharkhand",
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 6,
+    "districts_affected_count": 15
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 10,
+    "current_week_alerts": 8,
+    "late_reported_alerts": 2,
+    "total_cases": 142,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Chhattisgarh",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Odisha",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 9,
+    "current_week_alerts": 9,
+    "late_reported_alerts": 0,
+    "total_cases": 443,
+    "total_deaths": 2,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Assam",
+      "Karnataka",
+      "Kerala",
+      "Maharashtra",
+      "Odisha",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 8,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteriti s",
+      "Acute Gastroenteritis"
+    ],
+    "total_alerts": 6,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 2,
+    "total_cases": 491,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Kerala",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 6
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrheal Disease",
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 523,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Maharashtra",
+      "West Bengal"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 39,
+    "total_deaths": 0,
+    "states_affected": [
+      "Maharashtra",
+      "Odisha"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Jaundice",
+    "raw_labels_observed": [
+      "Jaundice"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 110,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Odisha"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 25,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Bihar"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Dysentery",
+    "raw_labels_observed": [
+      "Dysentery"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 98,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Hepatitis E",
+    "raw_labels_observed": [
+      "Hepatitis E"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 29,
+    "total_deaths": 0,
+    "states_affected": [
+      "Punjab"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Mpox (Clade II)",
+    "raw_labels_observed": [
+      "Mpox (Clade II)"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Mumps",
+    "raw_labels_observed": [
+      "Mumps"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 22,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 39,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 8,
+    "reporting_period_start": "2026-02-16",
+    "reporting_period_end": "2026-02-22",
+    "disease_normalized": "Zika Virus",
+    "raw_labels_observed": [
+      "Zika Virus"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 17,
+    "current_week_alerts": 14,
+    "late_reported_alerts": 3,
+    "total_cases": 289,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Chhattisgarh",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 14
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 16,
+    "current_week_alerts": 11,
+    "late_reported_alerts": 5,
+    "total_cases": 121,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Gujarat",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "states_affected_count": 8,
+    "districts_affected_count": 15
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 14,
+    "current_week_alerts": 14,
+    "late_reported_alerts": 0,
+    "total_cases": 612,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Assam",
+      "Chhattisgarh",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Haryana",
+      "Karnataka",
+      "Kerala",
+      "Odisha",
+      "Punjab",
+      "West Bengal"
+    ],
+    "states_affected_count": 10,
+    "districts_affected_count": 14
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 1,
+    "total_cases": 74,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jammu and Kashmir",
+      "Kerala"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 0,
+    "total_cases": 190,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Odisha",
+      "West Bengal"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenterit is"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 80,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Kerala"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash",
+      "Fever with rash"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 27,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Dadra and Nagar Haveli and Daman and Diu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Hepatitis A & E",
+    "raw_labels_observed": [
+      "Hepatitis A & E"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 1,
+    "total_cases": 67,
+    "total_deaths": 0,
+    "states_affected": [
+      "Haryana",
+      "Rajasthan"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Fever",
+    "raw_labels_observed": [
+      "Fever"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 25,
+    "total_deaths": 0,
+    "states_affected": [
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Leptospirosis",
+    "raw_labels_observed": [
+      "Leptospirosis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 37,
+    "total_deaths": 1,
+    "states_affected": [
+      "Punjab"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Meningococcal Meningitis",
+    "raw_labels_observed": [
+      "Meningococcal Meningitis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 2,
+    "total_deaths": 2,
+    "states_affected": [
+      "Meghalaya"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Mumps",
+    "raw_labels_observed": [
+      "Mumps"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 7,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 9,
+    "reporting_period_start": "2026-02-23",
+    "reporting_period_end": "2026-03-01",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 25,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 10,
+    "current_week_alerts": 9,
+    "late_reported_alerts": 1,
+    "total_cases": 104,
+    "total_deaths": 0,
+    "states_affected": [
+      "Haryana",
+      "Jammu and Kashmir",
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "states_affected_count": 6,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 10,
+    "current_week_alerts": 10,
+    "late_reported_alerts": 0,
+    "total_cases": 153,
+    "total_deaths": 0,
+    "states_affected": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 8,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 6,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 1,
+    "total_cases": 138,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat",
+      "Kerala",
+      "Odisha",
+      "Sikkim",
+      "West Bengal"
+    ],
+    "states_affected_count": 5,
+    "districts_affected_count": 6
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 68,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Maharashtra",
+      "Rajasthan"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Dengue",
+    "raw_labels_observed": [
+      "Dengue"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 60,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Fever",
+    "raw_labels_observed": [
+      "Fever"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 39,
+    "total_deaths": 0,
+    "states_affected": [
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Malaria",
+    "raw_labels_observed": [
+      "Malaria"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 49,
+    "total_deaths": 0,
+    "states_affected": [
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenterit is"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 23,
+    "total_deaths": 0,
+    "states_affected": [
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Chikungunya",
+    "raw_labels_observed": [
+      "Chikunguny a"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 54,
+    "total_deaths": 0,
+    "states_affected": [
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Food Poisoning",
+    "raw_labels_observed": [
+      "Food Poisoning"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 67,
+    "total_deaths": 0,
+    "states_affected": [
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Mpox (Clade II)",
+    "raw_labels_observed": [
+      "Mpox (Clade II)"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 21,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 10,
+    "reporting_period_start": "2026-03-02",
+    "reporting_period_end": "2026-03-08",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 22,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 9,
+    "current_week_alerts": 9,
+    "late_reported_alerts": 0,
+    "total_cases": 238,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Madhya Pradesh",
+      "Mizoram",
+      "Odisha",
+      "Tamil Nadu",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 6,
+    "current_week_alerts": 6,
+    "late_reported_alerts": 0,
+    "total_cases": 364,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Karnataka",
+      "Kerala",
+      "West Bengal"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 6,
+    "current_week_alerts": 6,
+    "late_reported_alerts": 0,
+    "total_cases": 126,
+    "total_deaths": 0,
+    "states_affected": [
+      "Himachal Pradesh",
+      "Jammu and Kashmir",
+      "Kerala",
+      "Odisha",
+      "Rajasthan"
+    ],
+    "states_affected_count": 5,
+    "districts_affected_count": 6
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 6,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 1,
+    "total_cases": 82,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Jharkhand",
+      "Tamil Nadu",
+      "Uttarakhand"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 4,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 0,
+    "total_cases": 25,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jharkhand",
+      "Madhya Pradesh",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 4
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 139,
+    "total_deaths": 0,
+    "states_affected": [
+      "Chhattisgarh",
+      "Gujarat",
+      "Meghalaya"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteri tis",
+      "Acute Gastroenteriti s"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 1,
+    "total_cases": 205,
+    "total_deaths": 0,
+    "states_affected": [
+      "Arunachal Pradesh",
+      "Kerala"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash",
+      "Fever with rash"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 18,
+    "total_deaths": 0,
+    "states_affected": [
+      "Jharkhand"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Cholera",
+    "raw_labels_observed": [
+      "Cholera"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 10,
+    "total_deaths": 0,
+    "states_affected": [
+      "West Bengal"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Hepatitis A & E",
+    "raw_labels_observed": [
+      "Hepatitis A & E"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 38,
+    "total_deaths": 0,
+    "states_affected": [
+      "West Bengal"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 11,
+    "reporting_period_start": "2026-03-09",
+    "reporting_period_end": "2026-03-15",
+    "disease_normalized": "Scrub Typhus",
+    "raw_labels_observed": [
+      "Scrub Typhus"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 10,
+    "total_deaths": 0,
+    "states_affected": [
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 9,
+    "current_week_alerts": 4,
+    "late_reported_alerts": 5,
+    "total_cases": 122,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Bihar",
+      "Gujarat",
+      "Jharkhand",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Uttar Pradesh"
+    ],
+    "states_affected_count": 8,
+    "districts_affected_count": 9
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 8,
+    "current_week_alerts": 8,
+    "late_reported_alerts": 0,
+    "total_cases": 314,
+    "total_deaths": 0,
+    "states_affected": [
+      "Goa",
+      "Gujarat",
+      "Karnataka",
+      "Maharashtra",
+      "Odisha",
+      "West Bengal"
+    ],
+    "states_affected_count": 6,
+    "districts_affected_count": 7
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 3,
+    "late_reported_alerts": 0,
+    "total_cases": 92,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Surpected Typhoid",
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 1,
+    "total_cases": 86,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Jharkhand"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 1,
+    "total_cases": 59,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash",
+      "Fever with rash"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 1,
+    "total_cases": 12,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar",
+      "Maharashtra"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 40,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Mumps",
+    "raw_labels_observed": [
+      "Mumps"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 24,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Acute Diarrhoeal Disease (Klebsiella)",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease ( Klebsiella)"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 65,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenteri tis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 24,
+    "total_deaths": 0,
+    "states_affected": [
+      "Gujarat"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 12,
+    "reporting_period_start": "2026-03-16",
+    "reporting_period_end": "2026-03-22",
+    "disease_normalized": "Shigellosis",
+    "raw_labels_observed": [
+      "Shigellosis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 63,
+    "total_deaths": 1,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Chickenpox",
+    "raw_labels_observed": [
+      "Chickenpox"
+    ],
+    "total_alerts": 7,
+    "current_week_alerts": 7,
+    "late_reported_alerts": 0,
+    "total_cases": 74,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Bihar",
+      "Jharkhand",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 7
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Suspected Food Poisoning",
+    "raw_labels_observed": [
+      "Suspected Food Poisoning"
+    ],
+    "total_alerts": 7,
+    "current_week_alerts": 7,
+    "late_reported_alerts": 0,
+    "total_cases": 496,
+    "total_deaths": 0,
+    "states_affected": [
+      "Assam",
+      "Kerala",
+      "Maharashtra",
+      "Odisha",
+      "Tamil Nadu",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "states_affected_count": 7,
+    "districts_affected_count": 7
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Acute Diarrhoeal Disease",
+    "raw_labels_observed": [
+      "Acute Diarrhoeal Disease"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 0,
+    "total_cases": 124,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Assam",
+      "Karnataka",
+      "Kerala"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Fever with Rash",
+    "raw_labels_observed": [
+      "Fever with Rash"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 0,
+    "total_cases": 40,
+    "total_deaths": 0,
+    "states_affected": [
+      "Bihar"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Hepatitis A",
+    "raw_labels_observed": [
+      "Hepatitis A"
+    ],
+    "total_alerts": 5,
+    "current_week_alerts": 5,
+    "late_reported_alerts": 0,
+    "total_cases": 111,
+    "total_deaths": 0,
+    "states_affected": [
+      "Himachal Pradesh",
+      "Jammu and Kashmir",
+      "Kerala",
+      "Odisha"
+    ],
+    "states_affected_count": 4,
+    "districts_affected_count": 5
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Acute Gastroenteritis",
+    "raw_labels_observed": [
+      "Acute Gastroenterit is"
+    ],
+    "total_alerts": 3,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 1,
+    "total_cases": 89,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh",
+      "Karnataka",
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 3,
+    "districts_affected_count": 3
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Dengue",
+    "raw_labels_observed": [
+      "Dengue"
+    ],
+    "total_alerts": 2,
+    "current_week_alerts": 2,
+    "late_reported_alerts": 0,
+    "total_cases": 19,
+    "total_deaths": 0,
+    "states_affected": [
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 2,
+    "districts_affected_count": 2
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Crimean-Congo Haemorrhagic Fever",
+    "raw_labels_observed": [
+      "Crimean - Congo Haemorrhagi c Fever"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 1,
+    "total_deaths": 1,
+    "states_affected": [
+      "Gujarat"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Dysentery",
+    "raw_labels_observed": [
+      "Dysentry"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 16,
+    "total_deaths": 0,
+    "states_affected": [
+      "Andhra Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Human Rabies",
+    "raw_labels_observed": [
+      "Human Rabies"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 1,
+    "total_deaths": 1,
+    "states_affected": [
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Japanese Encephalitis",
+    "raw_labels_observed": [
+      "Japanese Encephalitis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 1,
+    "total_deaths": 1,
+    "states_affected": [
+      "Assam"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Jaundice",
+    "raw_labels_observed": [
+      "Jaundice"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 11,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Leptospirosis",
+    "raw_labels_observed": [
+      "Leptospirosis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 20,
+    "total_deaths": 0,
+    "states_affected": [
+      "Tamil Nadu"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Measles",
+    "raw_labels_observed": [
+      "Measles"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 1,
+    "late_reported_alerts": 0,
+    "total_cases": 9,
+    "total_deaths": 0,
+    "states_affected": [
+      "Madhya Pradesh"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Meningitis",
+    "raw_labels_observed": [
+      "Meningitis"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 1,
+    "total_deaths": 0,
+    "states_affected": [
+      "Kerala"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  },
+  {
+    "reporting_year": 2026,
+    "reporting_week": 13,
+    "reporting_period_start": "2026-03-23",
+    "reporting_period_end": "2026-03-29",
+    "disease_normalized": "Suspected Typhoid",
+    "raw_labels_observed": [
+      "Suspected Typhoid"
+    ],
+    "total_alerts": 1,
+    "current_week_alerts": 0,
+    "late_reported_alerts": 1,
+    "total_cases": 56,
+    "total_deaths": 0,
+    "states_affected": [
+      "Meghalaya"
+    ],
+    "states_affected_count": 1,
+    "districts_affected_count": 1
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "datasetId": "JJM-WQMIS-CGWB",
+    "title": "WASH Water Quality Testing & Groundwater Chemical Exceedance Baseline",
+    "sourceLabel": "Verified source data",
+    "auditCutoff": "2026-12-21",
+    "epidemiologicalGuardrail": "NEVER conflate chemical groundwater exceedances (nitrate, fluoride, arsenic, uranium, EC) with acute bacterial diarrhoeal outbreaks without E. coli or faecal coliform confirmation.",
+    "primarySources": [
+      {
+        "name": "Jal Jeevan Mission — WQMIS (FY 2026–27 as of 21 Dec 2026)",
+        "url": "https://ejalshakti.gov.in/WQMIS"
+      },
+      {
+        "name": "CGWB Annual Groundwater Quality Report 2025 (Nov 2025)",
+        "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/2d2afc1bcaa06de10de2f1ffe3276780.pdf"
+      },
+      {
+        "name": "CGWB 2024 Summary — Rajya Sabha Unstarred Q.1211 (Mar 2025)",
+        "url": "https://sansad.in/getFile/annex/267/AU1211_qACPHr.pdf?source=pqars"
+      }
+    ]
+  },
+  "jjmWqmisFY2026_27": {
+    "asOf": "2026-12-21",
+    "fiscalYear": "FY 2026–27",
+    "laboratoriesTotal": 2884,
+    "laboratoriesInstitutional": 2198,
+    "laboratoriesWtp": 686,
+    "labSamplesTested": 5098988,
+    "labVillagesCovered": 431449,
+    "labSamplesContaminated": 91649,
+    "labContaminationRatePct": 1.8,
+    "remedialActionTaken": 32004,
+    "remedialActionPct": 34.92,
+    "ftkTests": 9653544,
+    "ftkVillagesCovered": 304122
+  },
+  "cgwbGroundwaterComparison": [
+    {
+      "parameter": "Nitrate (>45 mg/L)",
+      "shortLabel": "Nitrate",
+      "threshold": ">45 mg/L",
+      "pct2024": 19.8,
+      "pct2025": 20.7,
+      "type": "Chemical"
+    },
+    {
+      "parameter": "Fluoride (>1.5 mg/L)",
+      "shortLabel": "Fluoride",
+      "threshold": ">1.5 mg/L",
+      "pct2024": 9.04,
+      "pct2025": 8.05,
+      "type": "Chemical"
+    },
+    {
+      "parameter": "Electrical Conductivity (EC)",
+      "shortLabel": "EC",
+      "threshold": "High EC",
+      "pct2024": null,
+      "pct2025": 7.23,
+      "type": "Chemical"
+    },
+    {
+      "parameter": "Arsenic",
+      "shortLabel": "Arsenic",
+      "threshold": "Exceedance",
+      "pct2024": 3.1,
+      "pct2025": null,
+      "type": "Chemical"
+    }
+  ],
+  "cgwb2025Secondary": {
+    "monitoringLocations2024": 15259,
+    "hotspotCount2025": 340,
+    "hotspotGrid": "2 km × 2 km",
+    "hotspotSamples2025": 1540,
+    "uraniumOver30ppbPreMonsoonPct": 6.71,
+    "uraniumOver30ppbPostMonsoonPct": 7.91,
+    "note": "CGWB 2024 (15,259 locations) and 2025 Annual Report are distinct chemical groundwater monitoring surveys; blank cells indicate parameter not reported in the corresponding excerpt (null, never 0)."
+  }
+}

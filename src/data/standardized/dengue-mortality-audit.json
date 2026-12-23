@@ -1,0 +1,79 @@
+{
+  "sourceId": "NCVBDC-DENGUE-MCCD-AUDIT",
+  "dengue2026JanJunProvisional": {
+    "period": "Jan – Jun 2026 (Provisional)",
+    "sourceNote": "Secondary citations to Rajya Sabha reply (28 Jul 2026). Do NOT compare directly to full-year 2025 because monsoon peak occurs August–October.",
+    "indiaTotalCases": 23952,
+    "indiaTotalDeaths": 31,
+    "states": [
+      { "state": "Tamil Nadu", "cases": 7511, "deaths": 3 },
+      { "state": "Kerala", "cases": 4458, "deaths": 19 },
+      { "state": "Maharashtra", "cases": 2676, "deaths": null, "note": "Deaths not specified in report excerpt" },
+      { "state": "West Bengal", "cases": 1831, "deaths": 8 },
+      { "state": "Karnataka", "cases": 1601, "deaths": 0 },
+      { "state": "Andhra Pradesh", "cases": 968, "deaths": 0 },
+      { "state": "Gujarat", "cases": 488, "deaths": 0 },
+      { "state": "Madhya Pradesh", "cases": 452, "deaths": 0 },
+      { "state": "Delhi", "cases": 360, "deaths": 0 }
+    ]
+  },
+  "historicalBenchmarks": [
+    {
+      "label": "Dengue Full-Year 2025",
+      "cases": 121824,
+      "deaths": 131,
+      "period": "Jan – Dec 2025",
+      "sourceNote": "Benchmark reference (secondary citation)"
+    },
+    {
+      "label": "Dengue 2026 (end Sep)",
+      "cases": 70140,
+      "deaths": null,
+      "period": "Jan – Sep 2026 (partial year)",
+      "sourceNote": "Secondary tracker update"
+    },
+    {
+      "label": "Chikungunya 2026 (ECDC)",
+      "cases": 45402,
+      "deaths": null,
+      "period": "As of 30 Sep 2026",
+      "sourceNote": "Concentrated in Gujarat, Karnataka, Maharashtra"
+    },
+    {
+      "label": "Dengue 2023 Baseline",
+      "cases": 289235,
+      "deaths": 485,
+      "period": "Jan – Dec 2023",
+      "sourceNote": "NAMS Task Force report (NCVBDC surveillance)"
+    },
+    {
+      "label": "Malaria 2023 Baseline",
+      "cases": 227564,
+      "deaths": 83,
+      "period": "Jan – Dec 2023",
+      "sourceNote": "NAMS Task Force report (approximate case count '~227,564')"
+    }
+  ],
+  "mortalityAudit2023": {
+    "title": "2023 Dengue Death Register Reconciliation (NCVBDC vs MCCD)",
+    "warning": "Never rank states or districts by raw surveillance CFR. Medically certified dengue deaths (MCCD) are dramatically higher than programme surveillance counts.",
+    "sourceUrl": "https://syntropyearth.com/thinking/dengue-india-2026-climate/",
+    "rows": [
+      { "region": "India Total", "ncvbdcDeaths": 485, "mccdDeaths": 3254, "gapFactor": 6.7 },
+      { "region": "Maharashtra", "ncvbdcDeaths": 55, "mccdDeaths": 487, "gapFactor": 8.9 },
+      { "region": "Delhi", "ncvbdcDeaths": 19, "mccdDeaths": 538, "gapFactor": 28.3 },
+      { "region": "Karnataka", "ncvbdcDeaths": 11, "mccdDeaths": 243, "gapFactor": 22.1 },
+      { "region": "Tamil Nadu", "ncvbdcDeaths": 12, "mccdDeaths": 94, "gapFactor": 7.8 }
+    ]
+  },
+  "additionalCatalogues": [
+    {
+      "label": "GHDx NCVBDC Dengue Archive (2019–2024)",
+      "url": "https://ghdx.healthdata.org/organizations/national-center-vector-borne-diseases-control-ncvbdc-india"
+    },
+    {
+      "label": "Central TB Division Annual Reports (updated 3 Dec 2026)",
+      "url": "https://tbcindia.mohfw.gov.in/annual-reports/"
+    }
+  ]
+}

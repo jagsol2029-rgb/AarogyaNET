@@ -1,0 +1,1964 @@
+{
+  "Andhra Pradesh::Sri Sathya Sai": {
+    "lat": 14.164,
+    "lng": 77.813,
+    "geoDistrict": "Anantapur",
+    "geoState": "Andhra Pradesh",
+    "resolution": "carved_district_hq_coord",
+    "note": "Sri Sathya Sai carved from Anantapur (2022)"
+  },
+  "Assam::Jorhat": {
+    "lat": 26.651,
+    "lng": 94.28,
+    "geoDistrict": "Jorhat",
+    "geoState": "Assam",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Balod": {
+    "lat": 20.726,
+    "lng": 81.167,
+    "geoDistrict": "Balod",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Anand": {
+    "lat": 22.493,
+    "lng": 72.798,
+    "geoDistrict": "Anand",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Arvalli": {
+    "lat": 23.468,
+    "lng": 73.299,
+    "geoDistrict": "Sabar Kantha",
+    "geoState": "Gujarat",
+    "resolution": "carved_district_hq_coord",
+    "note": "Arvalli carved from Sabarkantha (2013)"
+  },
+  "Gujarat::Banaskantha": {
+    "lat": 24.27,
+    "lng": 72.342,
+    "geoDistrict": "Banaskantha",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Gandhinagar": {
+    "lat": 23.277,
+    "lng": 72.677,
+    "geoDistrict": "Gandhinagar",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Narmada": {
+    "lat": 21.736,
+    "lng": 73.643,
+    "geoDistrict": "Narmada",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Ernakulam": {
+    "lat": 10.042,
+    "lng": 76.621,
+    "geoDistrict": "Ernakulam",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Palakkad": {
+    "lat": 10.79,
+    "lng": 76.476,
+    "geoDistrict": "Palakkad",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Thrissur": {
+    "lat": 10.474,
+    "lng": 76.425,
+    "geoDistrict": "Thrissur",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Indore": {
+    "lat": 22.712,
+    "lng": 75.843,
+    "geoDistrict": "Indore",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Rajgarh": {
+    "lat": 23.868,
+    "lng": 76.709,
+    "geoDistrict": "Rajgarh",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Ujjain": {
+    "lat": 23.312,
+    "lng": 75.689,
+    "geoDistrict": "Ujjain",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Jalgaon": {
+    "lat": 20.842,
+    "lng": 75.6,
+    "geoDistrict": "Jalgaon",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Parbhani": {
+    "lat": 19.288,
+    "lng": 76.647,
+    "geoDistrict": "Parbhani",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Kalahandi": {
+    "lat": 19.806,
+    "lng": 83.165,
+    "geoDistrict": "Kalahandi",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Kendrapara": {
+    "lat": 20.547,
+    "lng": 86.653,
+    "geoDistrict": "Kendrapara",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Khordha": {
+    "lat": 20.054,
+    "lng": 85.511,
+    "geoDistrict": "Khordha",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Coimbatore": {
+    "lat": 10.813,
+    "lng": 76.975,
+    "geoDistrict": "Coimbatore",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Thiruvallur": {
+    "lat": 13.255,
+    "lng": 79.815,
+    "geoDistrict": "Thiruvallur",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Tiruchirappalli": {
+    "lat": 10.855,
+    "lng": 78.586,
+    "geoDistrict": "Tiruchirappalli",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "West Bengal::Jhargram": {
+    "lat": 22.332,
+    "lng": 86.901,
+    "geoDistrict": "Jhargram",
+    "geoState": "West Bengal",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::East Champaran": {
+    "lat": 26.641,
+    "lng": 84.897,
+    "geoDistrict": "East Champaran",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Uttar Pradesh::Sambhal": {
+    "lat": 28.435,
+    "lng": 78.576,
+    "geoDistrict": "Sambhal",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Andaman and Nicobar Islands::South Andamans": {
+    "lat": 11.368,
+    "lng": 92.584,
+    "geoDistrict": "South Andaman",
+    "geoState": "Andaman and Nicobar Islands",
+    "resolution": "alias_district_polygon"
+  },
+  "Andhra Pradesh::Visakhapatnam": {
+    "lat": 17.889,
+    "lng": 82.74,
+    "geoDistrict": "Visakhapatnam",
+    "geoState": "Andhra Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Jamnagar": {
+    "lat": 22.336,
+    "lng": 70.189,
+    "geoDistrict": "Jamnagar",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Navsari": {
+    "lat": 20.825,
+    "lng": 73.109,
+    "geoDistrict": "Navsari",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Jammu and Kashmir::Jammu": {
+    "lat": 32.774,
+    "lng": 74.75,
+    "geoDistrict": "Jammu",
+    "geoState": "Jammu and Kashmir",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::Jamtara": {
+    "lat": 23.979,
+    "lng": 86.888,
+    "geoDistrict": "Jamtara",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Karnataka::Koppal": {
+    "lat": 15.575,
+    "lng": 76.318,
+    "geoDistrict": "Koppal",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Kottayam": {
+    "lat": 9.627,
+    "lng": 76.673,
+    "geoDistrict": "Kottayam",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Kozhikode": {
+    "lat": 11.456,
+    "lng": 75.849,
+    "geoDistrict": "Kozhikode",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Wayanad": {
+    "lat": 11.715,
+    "lng": 76.106,
+    "geoDistrict": "Wayanad",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Nagpur": {
+    "lat": 21.151,
+    "lng": 78.953,
+    "geoDistrict": "Nagpur",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Satara": {
+    "lat": 17.625,
+    "lng": 74.238,
+    "geoDistrict": "Satara",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Jagatsinghapur": {
+    "lat": 20.18,
+    "lng": 86.394,
+    "geoDistrict": "Jagatsinghpur",
+    "geoState": "Odisha",
+    "resolution": "alias_district_polygon"
+  },
+  "Punjab::Rupnagar": {
+    "lat": 31.087,
+    "lng": 76.511,
+    "geoDistrict": "Rupnagar",
+    "geoState": "Punjab",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Salem": {
+    "lat": 11.647,
+    "lng": 78.26,
+    "geoDistrict": "Salem",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Tenkasi": {
+    "lat": 9.081,
+    "lng": 77.505,
+    "geoDistrict": "Tenkasi",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "West Bengal::Howrah": {
+    "lat": 22.475,
+    "lng": 88.106,
+    "geoDistrict": "Howrah",
+    "geoState": "West Bengal",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Shivpuri": {
+    "lat": 25.369,
+    "lng": 77.768,
+    "geoDistrict": "Shivpuri",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Arunachal Pradesh::Papum Pare": {
+    "lat": 27.304,
+    "lng": 93.717,
+    "geoDistrict": "Papum Pare",
+    "geoState": "Arunachal Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Assam::Biswanath": {
+    "lat": 26.795,
+    "lng": 93.421,
+    "geoDistrict": "Biswanath",
+    "geoState": "Assam",
+    "resolution": "exact_district_polygon"
+  },
+  "Assam::Kokrajhar": {
+    "lat": 26.495,
+    "lng": 90.13,
+    "geoDistrict": "Kokrajhar",
+    "geoState": "Assam",
+    "resolution": "exact_district_polygon"
+  },
+  "Delhi::South East": {
+    "lat": 28.556,
+    "lng": 77.269,
+    "geoDistrict": "South",
+    "geoState": "Delhi",
+    "resolution": "carved_district_hq_coord",
+    "note": "South East Delhi district (reorganized 2012)"
+  },
+  "Karnataka::Hassan": {
+    "lat": 13.037,
+    "lng": 76.095,
+    "geoDistrict": "Hassan",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Thiruvananthapuram": {
+    "lat": 8.576,
+    "lng": 76.976,
+    "geoDistrict": "Thiruvananthapuram",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Burhanpur": {
+    "lat": 21.338,
+    "lng": 76.367,
+    "geoDistrict": "Burhanpur",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Narsinghpur": {
+    "lat": 22.926,
+    "lng": 79.038,
+    "geoDistrict": "Narsinghpur",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Chandrapur": {
+    "lat": 20.087,
+    "lng": 79.395,
+    "geoDistrict": "Chandrapur",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Nanded": {
+    "lat": 19.087,
+    "lng": 77.66,
+    "geoDistrict": "Nanded",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Kendujhar": {
+    "lat": 21.59,
+    "lng": 85.779,
+    "geoDistrict": "Kendujhar",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Pudukkottai": {
+    "lat": 10.279,
+    "lng": 78.855,
+    "geoDistrict": "Pudukkottai",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "West Bengal::North 24 Parganas": {
+    "lat": 22.691,
+    "lng": 88.708,
+    "geoDistrict": "North 24 Parganas",
+    "geoState": "West Bengal",
+    "resolution": "exact_district_polygon"
+  },
+  "West Bengal::Alipurduar": {
+    "lat": 26.634,
+    "lng": 89.457,
+    "geoDistrict": "Alipurduar",
+    "geoState": "West Bengal",
+    "resolution": "exact_district_polygon"
+  },
+  "West Bengal::Purba Bardhaman": {
+    "lat": 23.391,
+    "lng": 87.932,
+    "geoDistrict": "Purba Bardhaman",
+    "geoState": "West Bengal",
+    "resolution": "exact_district_polygon"
+  },
+  "Himachal Pradesh::Hamirpur": {
+    "lat": 31.652,
+    "lng": 76.516,
+    "geoDistrict": "Hamirpur",
+    "geoState": "Himachal Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Malappuram": {
+    "lat": 11.107,
+    "lng": 76.187,
+    "geoDistrict": "Malappuram",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Alirajpur": {
+    "lat": 22.289,
+    "lng": 74.398,
+    "geoDistrict": "Alirajpur",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Datia": {
+    "lat": 25.661,
+    "lng": 78.567,
+    "geoDistrict": "Datia",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Andhra Pradesh::Ananthapuramu": {
+    "lat": 14.459,
+    "lng": 77.613,
+    "geoDistrict": "Anantapur",
+    "geoState": "Andhra Pradesh",
+    "resolution": "alias_district_polygon"
+  },
+  "Chhattisgarh::Janjgir - Champa": {
+    "lat": 21.978,
+    "lng": 82.785,
+    "geoDistrict": "Janjgir Champa",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Ahmedabad": {
+    "lat": 22.742,
+    "lng": 72.337,
+    "geoDistrict": "Ahmedabad",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::Latehar": {
+    "lat": 23.662,
+    "lng": 84.466,
+    "geoDistrict": "Latehar",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::West Singhbhum": {
+    "lat": 22.434,
+    "lng": 85.53,
+    "geoDistrict": "West Singhbhum",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Karnataka::Bidar": {
+    "lat": 18.013,
+    "lng": 77.171,
+    "geoDistrict": "Bidar",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Karnataka::Gadag": {
+    "lat": 15.418,
+    "lng": 75.664,
+    "geoDistrict": "Gadag",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Idukki": {
+    "lat": 9.828,
+    "lng": 77.016,
+    "geoDistrict": "Idukki",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Kerala::Kannur": {
+    "lat": 11.996,
+    "lng": 75.551,
+    "geoDistrict": "Kannur",
+    "geoState": "Kerala",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Ashoknagar": {
+    "lat": 24.619,
+    "lng": 77.876,
+    "geoDistrict": "Ashoknagar",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Morena": {
+    "lat": 26.384,
+    "lng": 77.833,
+    "geoDistrict": "Morena",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Thane": {
+    "lat": 19.357,
+    "lng": 73.282,
+    "geoDistrict": "Thane",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Sundargarh": {
+    "lat": 22.059,
+    "lng": 84.458,
+    "geoDistrict": "Sundargarh",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Punjab::Ludhiana": {
+    "lat": 30.789,
+    "lng": 75.84,
+    "geoDistrict": "Ludhiana",
+    "geoState": "Punjab",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Mayiladuthurai": {
+    "lat": 11.102,
+    "lng": 79.652,
+    "geoDistrict": "Nagapattinam",
+    "geoState": "Tamil Nadu",
+    "resolution": "carved_district_hq_coord",
+    "note": "Mayiladuthurai carved from Nagapattinam (2020)"
+  },
+  "Tamil Nadu::Namakkal": {
+    "lat": 11.306,
+    "lng": 78.086,
+    "geoDistrict": "Namakkal",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Villupuram": {
+    "lat": 12.113,
+    "lng": 79.59,
+    "geoDistrict": "Viluppuram",
+    "geoState": "Tamil Nadu",
+    "resolution": "alias_district_polygon"
+  },
+  "Uttar Pradesh::Gautam Buddha Nagar": {
+    "lat": 28.369,
+    "lng": 77.517,
+    "geoDistrict": "Gautam Buddha Nagar",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Uttar Pradesh::Ghaziabad": {
+    "lat": 28.769,
+    "lng": 77.449,
+    "geoDistrict": "Ghaziabad",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Uttar Pradesh::Lucknow": {
+    "lat": 26.832,
+    "lng": 80.883,
+    "geoDistrict": "Lucknow",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Baloda Bazar": {
+    "lat": 21.572,
+    "lng": 82.34,
+    "geoDistrict": "Baloda Bazar",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Panchmahal": {
+    "lat": 22.698,
+    "lng": 73.633,
+    "geoDistrict": "Panchmahal",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Jhabua": {
+    "lat": 22.89,
+    "lng": 74.663,
+    "geoDistrict": "Jhabua",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Andhra Pradesh::Prakasam": {
+    "lat": 15.642,
+    "lng": 79.577,
+    "geoDistrict": "Prakasam",
+    "geoState": "Andhra Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Assam::Kamrup": {
+    "lat": 26.126,
+    "lng": 91.384,
+    "geoDistrict": "Kamrup",
+    "geoState": "Assam",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Begusarai": {
+    "lat": 25.498,
+    "lng": 86.123,
+    "geoDistrict": "Begusarai",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Purnia": {
+    "lat": 25.768,
+    "lng": 87.426,
+    "geoDistrict": "Purnia",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Raigarh": {
+    "lat": 22.066,
+    "lng": 83.363,
+    "geoDistrict": "Raigarh",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Rajnandgaon": {
+    "lat": 20.968,
+    "lng": 80.801,
+    "geoDistrict": "Rajnandgaon",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Bhavnagar": {
+    "lat": 21.563,
+    "lng": 71.958,
+    "geoDistrict": "Bhavnagar",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Rajkot": {
+    "lat": 22.097,
+    "lng": 70.765,
+    "geoDistrict": "Rajkot",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Jammu and Kashmir::Baramulla": {
+    "lat": 34.171,
+    "lng": 74.294,
+    "geoDistrict": "Baramulla",
+    "geoState": "Jammu and Kashmir",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Dewas": {
+    "lat": 22.78,
+    "lng": 76.514,
+    "geoDistrict": "Dewas",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Khandwa": {
+    "lat": 21.977,
+    "lng": 76.645,
+    "geoDistrict": "Khandwa",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Gwalior": {
+    "lat": 26.029,
+    "lng": 78.148,
+    "geoDistrict": "Gwalior",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Umaria": {
+    "lat": 23.638,
+    "lng": 80.948,
+    "geoDistrict": "Umaria",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Osmanabad": {
+    "lat": 18.17,
+    "lng": 76.047,
+    "geoDistrict": "Osmanabad",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Gadchiroli": {
+    "lat": 19.752,
+    "lng": 80.316,
+    "geoDistrict": "Gadchiroli",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Nagaland::Noklak": {
+    "lat": 26.208,
+    "lng": 94.937,
+    "geoDistrict": "Tuensang",
+    "geoState": "Nagaland",
+    "resolution": "carved_district_hq_coord",
+    "note": "Noklak carved from Tuensang (2021)"
+  },
+  "Odisha::Jharsuguda": {
+    "lat": 21.8,
+    "lng": 83.917,
+    "geoDistrict": "Jharsuguda",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Nabarangpur": {
+    "lat": 19.614,
+    "lng": 82.351,
+    "geoDistrict": "Nabarangapur",
+    "geoState": "Odisha",
+    "resolution": "alias_district_polygon"
+  },
+  "Tamil Nadu::Perambalur": {
+    "lat": 11.291,
+    "lng": 78.911,
+    "geoDistrict": "Perambalur",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Telangana::Suryapet": {
+    "lat": 17.08,
+    "lng": 79.722,
+    "geoDistrict": "Suryapet",
+    "geoState": "Telangana",
+    "resolution": "exact_district_polygon"
+  },
+  "Uttar Pradesh::Farrukhabad": {
+    "lat": 27.44,
+    "lng": 79.433,
+    "geoDistrict": "Farrukhabad",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Uttarakhand::Chamoli": {
+    "lat": 30.502,
+    "lng": 79.59,
+    "geoDistrict": "Chamoli",
+    "geoState": "Uttarakhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Andaman and Nicobar Islands::Nicobars": {
+    "lat": 8.002,
+    "lng": 93.318,
+    "geoDistrict": "Nicobars",
+    "geoState": "Andaman and Nicobar Islands",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Katihar": {
+    "lat": 25.566,
+    "lng": 87.642,
+    "geoDistrict": "Katihar",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Himachal Pradesh::Mandi": {
+    "lat": 31.647,
+    "lng": 77.011,
+    "geoDistrict": "Mandi",
+    "geoState": "Himachal Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Ganjam": {
+    "lat": 19.614,
+    "lng": 84.672,
+    "geoDistrict": "Ganjam",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Assam::Nagaon": {
+    "lat": 26.335,
+    "lng": 92.851,
+    "geoDistrict": "Nagaon",
+    "geoState": "Assam",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Gopalganj": {
+    "lat": 26.421,
+    "lng": 84.403,
+    "geoDistrict": "Gopalganj",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Jehanabad": {
+    "lat": 25.151,
+    "lng": 85.017,
+    "geoDistrict": "Jehanabad",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Vaishali": {
+    "lat": 25.754,
+    "lng": 85.357,
+    "geoDistrict": "Vaishali",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Mahisagar": {
+    "lat": 23.19,
+    "lng": 73.62,
+    "geoDistrict": "Mahisagar",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Valsad": {
+    "lat": 20.435,
+    "lng": 73.107,
+    "geoDistrict": "Valsad",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::Chatra": {
+    "lat": 24.121,
+    "lng": 84.885,
+    "geoDistrict": "Chatra",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Karnataka::Chikballapur": {
+    "lat": 13.603,
+    "lng": 77.787,
+    "geoDistrict": "Chikkaballapura",
+    "geoState": "Karnataka",
+    "resolution": "alias_district_polygon"
+  },
+  "Karnataka::Haveri": {
+    "lat": 14.693,
+    "lng": 75.43,
+    "geoDistrict": "Haveri",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Karnataka::Mandya": {
+    "lat": 12.638,
+    "lng": 76.834,
+    "geoDistrict": "Mandya",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Singrauli": {
+    "lat": 24.24,
+    "lng": 82.346,
+    "geoDistrict": "Singrauli",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Meghalaya::East Khasi Hills": {
+    "lat": 25.399,
+    "lng": 91.744,
+    "geoDistrict": "East Khasi Hills",
+    "geoState": "Meghalaya",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Rayagada": {
+    "lat": 19.436,
+    "lng": 83.452,
+    "geoDistrict": "Rayagada",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Sambalpur": {
+    "lat": 21.556,
+    "lng": 84.28,
+    "geoDistrict": "Sambalpur",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Sonepur": {
+    "lat": 20.853,
+    "lng": 83.868,
+    "geoDistrict": "Subarnapur",
+    "geoState": "Odisha",
+    "resolution": "alias_district_polygon"
+  },
+  "Tamil Nadu::Ariyalur": {
+    "lat": 11.156,
+    "lng": 79.245,
+    "geoDistrict": "Ariyalur",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Thanjavur": {
+    "lat": 10.66,
+    "lng": 79.211,
+    "geoDistrict": "Thanjavur",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Uttar Pradesh::Jaunpur": {
+    "lat": 25.79,
+    "lng": 82.611,
+    "geoDistrict": "Jaunpur",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "West Bengal::Birbhum": {
+    "lat": 24.067,
+    "lng": 87.551,
+    "geoDistrict": "Birbhum",
+    "geoState": "West Bengal",
+    "resolution": "exact_district_polygon"
+  },
+  "Assam::Lakhimpur": {
+    "lat": 27.182,
+    "lng": 94.162,
+    "geoDistrict": "Lakhimpur",
+    "geoState": "Assam",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Jashpur": {
+    "lat": 22.773,
+    "lng": 83.899,
+    "geoDistrict": "Jashpur",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Raipur": {
+    "lat": 21.274,
+    "lng": 81.868,
+    "geoDistrict": "Raipur",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Goa::South Goa": {
+    "lat": 15.221,
+    "lng": 74.105,
+    "geoDistrict": "South Goa",
+    "geoState": "Goa",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Kheda": {
+    "lat": 22.843,
+    "lng": 72.965,
+    "geoDistrict": "Kheda",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Haryana::Fatehabad": {
+    "lat": 29.541,
+    "lng": 75.592,
+    "geoDistrict": "Fatehabad",
+    "geoState": "Haryana",
+    "resolution": "exact_district_polygon"
+  },
+  "Himachal Pradesh::Kangra": {
+    "lat": 32.093,
+    "lng": 76.336,
+    "geoDistrict": "Kangra",
+    "geoState": "Himachal Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Jammu and Kashmir::Kupwara": {
+    "lat": 34.516,
+    "lng": 74.181,
+    "geoDistrict": "Kupwara",
+    "geoState": "Jammu and Kashmir",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::Palamu": {
+    "lat": 24.222,
+    "lng": 84.2,
+    "geoDistrict": "Palamu",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Karnataka::Chitradurga": {
+    "lat": 14.285,
+    "lng": 76.517,
+    "geoDistrict": "Chitradurga",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Karnataka::Dakshina Kannada": {
+    "lat": 12.832,
+    "lng": 75.224,
+    "geoDistrict": "Dakshina Kannada",
+    "geoState": "Karnataka",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Jabalpur": {
+    "lat": 23.222,
+    "lng": 79.964,
+    "geoDistrict": "Jabalpur",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Panna": {
+    "lat": 24.449,
+    "lng": 80.2,
+    "geoDistrict": "Panna",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Latur": {
+    "lat": 18.354,
+    "lng": 76.783,
+    "geoDistrict": "Latur",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Bhadrak": {
+    "lat": 20.986,
+    "lng": 86.629,
+    "geoDistrict": "Bhadrak",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Mayurbhanj": {
+    "lat": 21.915,
+    "lng": 86.415,
+    "geoDistrict": "Mayurbhanj",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Erode": {
+    "lat": 11.488,
+    "lng": 77.384,
+    "geoDistrict": "Erode",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Krishnagiri": {
+    "lat": 12.523,
+    "lng": 78.059,
+    "geoDistrict": "Krishnagiri",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Tiruvannamalai": {
+    "lat": 12.429,
+    "lng": 79.189,
+    "geoDistrict": "Tiruvannamalai",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Samastipur": {
+    "lat": 25.776,
+    "lng": 85.959,
+    "geoDistrict": "Samastipur",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Andhra Pradesh::Tirupati": {
+    "lat": 13.629,
+    "lng": 79.419,
+    "geoDistrict": "Chittoor",
+    "geoState": "Andhra Pradesh",
+    "resolution": "carved_district_hq_coord",
+    "note": "Tirupati carved from Chittoor & Nellore (2022)"
+  },
+  "Assam::Charaideo": {
+    "lat": 27.069,
+    "lng": 95.052,
+    "geoDistrict": "Charaideo",
+    "geoState": "Assam",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Sheohar": {
+    "lat": 26.499,
+    "lng": 85.291,
+    "geoDistrict": "Sheohar",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Surguja": {
+    "lat": 22.955,
+    "lng": 83.201,
+    "geoDistrict": "Surguja",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Gujarat::Chhota Udepur": {
+    "lat": 22.304,
+    "lng": 74.014,
+    "geoDistrict": "Vadodara",
+    "geoState": "Gujarat",
+    "resolution": "carved_district_hq_coord",
+    "note": "Chhota Udepur carved from Vadodara (2013)"
+  },
+  "Gujarat::Surendranagar": {
+    "lat": 22.846,
+    "lng": 71.573,
+    "geoDistrict": "Surendranagar",
+    "geoState": "Gujarat",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::Dhanbad": {
+    "lat": 23.848,
+    "lng": 86.469,
+    "geoDistrict": "Dhanbad",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::Dumka": {
+    "lat": 24.308,
+    "lng": 87.264,
+    "geoDistrict": "Dumka",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Jharkhand::East Singhbhum": {
+    "lat": 22.607,
+    "lng": 86.456,
+    "geoDistrict": "East Singhbhum",
+    "geoState": "Jharkhand",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Raisen": {
+    "lat": 23.261,
+    "lng": 78.074,
+    "geoDistrict": "Raisen",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Madhya Pradesh::Shajapur": {
+    "lat": 23.371,
+    "lng": 76.585,
+    "geoDistrict": "Shajapur",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_district_polygon"
+  },
+  "Maharashtra::Sangli": {
+    "lat": 17.171,
+    "lng": 74.684,
+    "geoDistrict": "Sangli",
+    "geoState": "Maharashtra",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Cuttack": {
+    "lat": 20.369,
+    "lng": 85.564,
+    "geoDistrict": "Cuttack",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Deogarh": {
+    "lat": 21.463,
+    "lng": 84.803,
+    "geoDistrict": "Deogarh",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Odisha::Nayagarh": {
+    "lat": 20.251,
+    "lng": 84.983,
+    "geoDistrict": "Nayagarh",
+    "geoState": "Odisha",
+    "resolution": "exact_district_polygon"
+  },
+  "Punjab::Sangrur": {
+    "lat": 30.203,
+    "lng": 75.862,
+    "geoDistrict": "Sangrur",
+    "geoState": "Punjab",
+    "resolution": "exact_district_polygon"
+  },
+  "Rajasthan::Ajmer": {
+    "lat": 26.322,
+    "lng": 74.629,
+    "geoDistrict": "Ajmer",
+    "geoState": "Rajasthan",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Dindigul": {
+    "lat": 10.419,
+    "lng": 77.801,
+    "geoDistrict": "Dindigul",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::Karur": {
+    "lat": 10.822,
+    "lng": 78.17,
+    "geoDistrict": "Karur",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_district_polygon"
+  },
+  "Tamil Nadu::The Nilgiris": {
+    "lat": 11.449,
+    "lng": 76.621,
+    "geoDistrict": "Nilgiris",
+    "geoState": "Tamil Nadu",
+    "resolution": "alias_district_polygon"
+  },
+  "Andhra Pradesh::Alluri Sitharama Raju": {
+    "lat": 17.781,
+    "lng": 82.067,
+    "geoDistrict": "Visakhapatnam",
+    "geoState": "Andhra Pradesh",
+    "resolution": "carved_district_hq_coord",
+    "note": "Alluri Sitharama Raju carved from Visakhapatnam & East Godavari (2022)"
+  },
+  "Bihar::Khagaria": {
+    "lat": 25.492,
+    "lng": 86.571,
+    "geoDistrict": "Khagaria",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Bihar::Supaul": {
+    "lat": 26.276,
+    "lng": 86.778,
+    "geoDistrict": "Supaul",
+    "geoState": "Bihar",
+    "resolution": "exact_district_polygon"
+  },
+  "Chhattisgarh::Bilaspur": {
+    "lat": 22.409,
+    "lng": 82.094,
+    "geoDistrict": "Bilaspur",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_district_polygon"
+  },
+  "Andhra Pradesh::Anakapalli": {
+    "lat": 17.9534,
+    "lng": 82.6829,
+    "geoDistrict": "Visakhapatnam",
+    "geoState": "Andhra Pradesh",
+    "resolution": "carved_district_parent_geojson",
+    "note": "Anakapalli carved from Visakhapatnam (2022)"
+  },
+  "Andhra Pradesh::Chittoor": {
+    "lat": 13.3988,
+    "lng": 78.9418,
+    "geoDistrict": "Chittoor",
+    "geoState": "Andhra Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Andhra Pradesh::Srikakulam": {
+    "lat": 18.7209,
+    "lng": 84.0668,
+    "geoDistrict": "Srikakulam",
+    "geoState": "Andhra Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Assam::Golaghat": {
+    "lat": 26.4846,
+    "lng": 93.7903,
+    "geoDistrict": "Golaghat",
+    "geoState": "Assam",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Bihar::Kishanganj": {
+    "lat": 26.3038,
+    "lng": 87.9564,
+    "geoDistrict": "Kishanganj",
+    "geoState": "Bihar",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Chhattisgarh::Bastar": {
+    "lat": 19.1137,
+    "lng": 81.8029,
+    "geoDistrict": "Bastar",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Chhattisgarh::Durg": {
+    "lat": 21.1993,
+    "lng": 81.4087,
+    "geoDistrict": "Durg",
+    "geoState": "Chhattisgarh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Chhattisgarh::Gariyaband": {
+    "lat": 20.3674,
+    "lng": 82.2554,
+    "geoDistrict": "Gariaband",
+    "geoState": "Chhattisgarh",
+    "resolution": "official_rename_match",
+    "note": "Spelling match Gariaband"
+  },
+  "Gujarat::Morbi": {
+    "lat": 22.7887,
+    "lng": 70.9218,
+    "geoDistrict": "Morbi",
+    "geoState": "Gujarat",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Haryana::Ambala": {
+    "lat": 30.3414,
+    "lng": 76.9294,
+    "geoDistrict": "Ambala",
+    "geoState": "Haryana",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Haryana::Kurukshetra": {
+    "lat": 30.0368,
+    "lng": 76.7671,
+    "geoDistrict": "Kurukshetra",
+    "geoState": "Haryana",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Kerala::Pathanamthitta": {
+    "lat": 9.2932,
+    "lng": 76.9211,
+    "geoDistrict": "Pathanamthitta",
+    "geoState": "Kerala",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Madhya Pradesh::Chhindwara": {
+    "lat": 22.1466,
+    "lng": 78.8057,
+    "geoDistrict": "Chhindwara",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Madhya Pradesh::Neemuch": {
+    "lat": 24.6471,
+    "lng": 75.0658,
+    "geoDistrict": "Neemuch",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Madhya Pradesh::Ratlam": {
+    "lat": 23.5265,
+    "lng": 75.1805,
+    "geoDistrict": "Ratlam",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Odisha::Kandhamal": {
+    "lat": 20.0917,
+    "lng": 84.038,
+    "geoDistrict": "Kandhamal",
+    "geoState": "Odisha",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Odisha::Nuapada": {
+    "lat": 20.5587,
+    "lng": 82.5575,
+    "geoDistrict": "Nuapada",
+    "geoState": "Odisha",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Punjab::Shaheed Bhagat Singh Nagar": {
+    "lat": 31.1373,
+    "lng": 76.1107,
+    "geoDistrict": "Shahid Bhagat Singh Nagar",
+    "geoState": "Punjab",
+    "resolution": "official_rename_match",
+    "note": "Spelling match Shahid Bhagat Singh Nagar"
+  },
+  "Tamil Nadu::Kallakurichi": {
+    "lat": 12.0798,
+    "lng": 79.5364,
+    "geoDistrict": "Viluppuram",
+    "geoState": "Tamil Nadu",
+    "resolution": "carved_district_parent_geojson",
+    "note": "Kallakurichi carved from Viluppuram (2019)"
+  },
+  "Tamil Nadu::Theni": {
+    "lat": 9.8989,
+    "lng": 77.414,
+    "geoDistrict": "Theni",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Dadra and Nagar Haveli and Daman and Diu::Daman": {
+    "lat": 20.4363,
+    "lng": 72.8598,
+    "geoDistrict": "Daman",
+    "geoState": "Dadra and Nagar Haveli and Daman and Diu",
+    "resolution": "merged_ut_match",
+    "note": "UT merged 2020"
+  },
+  "Uttar Pradesh::Lalitpur": {
+    "lat": 24.6871,
+    "lng": 78.5794,
+    "geoDistrict": "Lalitpur",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Uttar Pradesh::Mirzapur": {
+    "lat": 24.9715,
+    "lng": 82.596,
+    "geoDistrict": "Mirzapur",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Bihar::Bhojpur": {
+    "lat": 25.4933,
+    "lng": 84.5124,
+    "geoDistrict": "Bhojpur",
+    "geoState": "Bihar",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Bihar::Patna": {
+    "lat": 25.4449,
+    "lng": 85.3752,
+    "geoDistrict": "Patna",
+    "geoState": "Bihar",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Madhya Pradesh::Chhatarpur": {
+    "lat": 24.8468,
+    "lng": 79.5892,
+    "geoDistrict": "Chhatarpur",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Maharashtra::Chhatrapati Sambhajinagar": {
+    "lat": 20.1225,
+    "lng": 75.3569,
+    "geoDistrict": "Aurangabad",
+    "geoState": "Maharashtra",
+    "resolution": "official_rename_match",
+    "note": "Renamed from Aurangabad (2023)"
+  },
+  "Rajasthan::Bhilwara": {
+    "lat": 25.4977,
+    "lng": 74.8276,
+    "geoDistrict": "Bhilwara",
+    "geoState": "Rajasthan",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Arunachal Pradesh::East Kameng": {
+    "lat": 27.5669,
+    "lng": 92.8899,
+    "geoDistrict": "East Kameng",
+    "geoState": "Arunachal Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Gujarat::Mahesana": {
+    "lat": 23.5943,
+    "lng": 72.4153,
+    "geoDistrict": "Mehsana",
+    "geoState": "Gujarat",
+    "resolution": "official_rename_match",
+    "note": "Spelling match Mahesana/Mehsana"
+  },
+  "Gujarat::Sabarkantha": {
+    "lat": 23.9162,
+    "lng": 73.0556,
+    "geoDistrict": "Sabarkantha",
+    "geoState": "Gujarat",
+    "resolution": "official_rename_match",
+    "note": "Spacing match Sabar Kantha"
+  },
+  "Haryana::Nuh": {
+    "lat": 28.0229,
+    "lng": 77.0266,
+    "geoDistrict": "Nuh",
+    "geoState": "Haryana",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Jammu and Kashmir::Srinagar": {
+    "lat": 34.1414,
+    "lng": 74.8911,
+    "geoDistrict": "Srinagar",
+    "geoState": "Jammu and Kashmir",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Madhya Pradesh::Dindori": {
+    "lat": 22.8996,
+    "lng": 81.0788,
+    "geoDistrict": "Dindori",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Madhya Pradesh::Vidisha": {
+    "lat": 23.8765,
+    "lng": 77.7594,
+    "geoDistrict": "Vidisha",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Maharashtra::Nashik": {
+    "lat": 20.2704,
+    "lng": 74.059,
+    "geoDistrict": "Nashik",
+    "geoState": "Maharashtra",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Odisha::Bargarh": {
+    "lat": 21.1812,
+    "lng": 83.3247,
+    "geoDistrict": "Bargarh",
+    "geoState": "Odisha",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Rajasthan::Baran": {
+    "lat": 24.9947,
+    "lng": 76.8386,
+    "geoDistrict": "Baran",
+    "geoState": "Rajasthan",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Tamil Nadu::Thiruvarur": {
+    "lat": 10.7335,
+    "lng": 79.5326,
+    "geoDistrict": "Thiruvarur",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Uttar Pradesh::Barabanki": {
+    "lat": 26.9886,
+    "lng": 81.3227,
+    "geoDistrict": "Barabanki",
+    "geoState": "Uttar Pradesh",
+    "resolution": "official_rename_match",
+    "note": "Spacing match Bara Banki"
+  },
+  "Jharkhand::Khunti": {
+    "lat": 22.9712,
+    "lng": 85.2357,
+    "geoDistrict": "Khunti",
+    "geoState": "Jharkhand",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Jharkhand::Lohardaga": {
+    "lat": 23.4873,
+    "lng": 84.643,
+    "geoDistrict": "Lohardaga",
+    "geoState": "Jharkhand",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Kerala::Alappuzha": {
+    "lat": 9.4613,
+    "lng": 76.4527,
+    "geoDistrict": "Alappuzha",
+    "geoState": "Kerala",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Madhya Pradesh::Rewa": {
+    "lat": 24.8209,
+    "lng": 81.6144,
+    "geoDistrict": "Rewa",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Mizoram::Mamit": {
+    "lat": 23.7915,
+    "lng": 92.4757,
+    "geoDistrict": "Mamit",
+    "geoState": "Mizoram",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Tamil Nadu::Tirupathur": {
+    "lat": 12.896,
+    "lng": 78.9746,
+    "geoDistrict": "Vellore",
+    "geoState": "Tamil Nadu",
+    "resolution": "carved_district_parent_geojson",
+    "note": "Tirupathur carved from Vellore (2019)"
+  },
+  "Uttarakhand::Dehradun": {
+    "lat": 30.4915,
+    "lng": 77.9658,
+    "geoDistrict": "Dehradun",
+    "geoState": "Uttarakhand",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Arunachal Pradesh::Pakke Kessang": {
+    "lat": 27.5669,
+    "lng": 92.8899,
+    "geoDistrict": "East Kameng",
+    "geoState": "Arunachal Pradesh",
+    "resolution": "carved_district_parent_geojson",
+    "note": "Pakke Kessang carved from East Kameng (2018)"
+  },
+  "West Bengal::Jalpaiguri": {
+    "lat": 26.7093,
+    "lng": 88.7505,
+    "geoDistrict": "Jalpaiguri",
+    "geoState": "West Bengal",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Andhra Pradesh::Guntur": {
+    "lat": 16.2637,
+    "lng": 80.0058,
+    "geoDistrict": "Guntur",
+    "geoState": "Andhra Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Assam::Darrang": {
+    "lat": 26.4601,
+    "lng": 92.0464,
+    "geoDistrict": "Darrang",
+    "geoState": "Assam",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Jharkhand::Pakur": {
+    "lat": 24.5724,
+    "lng": 87.6537,
+    "geoDistrict": "Pakur",
+    "geoState": "Jharkhand",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Maharashtra::Kolhapur": {
+    "lat": 16.4577,
+    "lng": 74.1528,
+    "geoDistrict": "Kolhapur",
+    "geoState": "Maharashtra",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Maharashtra::Pune": {
+    "lat": 18.5295,
+    "lng": 74.1292,
+    "geoDistrict": "Pune",
+    "geoState": "Maharashtra",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Tamil Nadu::Ranipet": {
+    "lat": 12.896,
+    "lng": 78.9746,
+    "geoDistrict": "Vellore",
+    "geoState": "Tamil Nadu",
+    "resolution": "carved_district_parent_geojson",
+    "note": "Ranipet carved from Vellore (2019)"
+  },
+  "Uttar Pradesh::Jalaun": {
+    "lat": 26.085,
+    "lng": 79.4408,
+    "geoDistrict": "Jalaun",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Assam::Udalguri": {
+    "lat": 26.7368,
+    "lng": 92.0518,
+    "geoDistrict": "Udalguri",
+    "geoState": "Assam",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Bihar::Gaya": {
+    "lat": 24.6828,
+    "lng": 84.9003,
+    "geoDistrict": "Gaya",
+    "geoState": "Bihar",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Bihar::Nalanda": {
+    "lat": 25.228,
+    "lng": 85.541,
+    "geoDistrict": "Nalanda",
+    "geoState": "Bihar",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Bihar::Saharsa": {
+    "lat": 25.8193,
+    "lng": 86.5862,
+    "geoDistrict": "Saharsa",
+    "geoState": "Bihar",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Gujarat::Vadodara": {
+    "lat": 22.2817,
+    "lng": 73.2526,
+    "geoDistrict": "Vadodara",
+    "geoState": "Gujarat",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Andhra Pradesh::Nandyal": {
+    "lat": 15.5039,
+    "lng": 77.9601,
+    "geoDistrict": "Kurnool",
+    "geoState": "Andhra Pradesh",
+    "resolution": "carved_district_parent_geojson",
+    "note": "Nandyal carved from Kurnool (2022)"
+  },
+  "Andhra Pradesh::NTR": {
+    "lat": 16.5777,
+    "lng": 80.7724,
+    "geoDistrict": "Krishna",
+    "geoState": "Andhra Pradesh",
+    "resolution": "carved_district_parent_geojson",
+    "note": "NTR district carved from Krishna (2022)"
+  },
+  "Andhra Pradesh::Vizianagaram": {
+    "lat": 18.4846,
+    "lng": 83.3804,
+    "geoDistrict": "Vizianagaram",
+    "geoState": "Andhra Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Assam::Goalpara": {
+    "lat": 26.0639,
+    "lng": 90.5647,
+    "geoDistrict": "Goalpara",
+    "geoState": "Assam",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Assam::Karbi Anglong": {
+    "lat": 26.1128,
+    "lng": 93.337,
+    "geoDistrict": "Karbi Anglong",
+    "geoState": "Assam",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Bihar::Madhubani": {
+    "lat": 26.3772,
+    "lng": 86.1478,
+    "geoDistrict": "Madhubani",
+    "geoState": "Bihar",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Jammu and Kashmir::Pulwama": {
+    "lat": 33.9553,
+    "lng": 75.0335,
+    "geoDistrict": "Pulwama",
+    "geoState": "Jammu and Kashmir",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Maharashtra::Amravati": {
+    "lat": 21.2621,
+    "lng": 77.5716,
+    "geoDistrict": "Amravati",
+    "geoState": "Maharashtra",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Tamil Nadu::Cuddalore": {
+    "lat": 11.5365,
+    "lng": 79.4335,
+    "geoDistrict": "Cuddalore",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Tamil Nadu::Dharmapuri": {
+    "lat": 12.0703,
+    "lng": 78.1717,
+    "geoDistrict": "Dharmapuri",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Tamil Nadu::Sivaganga": {
+    "lat": 9.9465,
+    "lng": 78.5638,
+    "geoDistrict": "Sivaganga",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Tamil Nadu::Tiruppur": {
+    "lat": 10.8197,
+    "lng": 77.3612,
+    "geoDistrict": "Tiruppur",
+    "geoState": "Tamil Nadu",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Uttar Pradesh::Meerut": {
+    "lat": 29.0531,
+    "lng": 77.7991,
+    "geoDistrict": "Meerut",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Assam::Cachar": {
+    "lat": 24.8078,
+    "lng": 92.8764,
+    "geoDistrict": "Cachar",
+    "geoState": "Assam",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Madhya Pradesh::Sehore": {
+    "lat": 22.9957,
+    "lng": 77.2069,
+    "geoDistrict": "Sehore",
+    "geoState": "Madhya Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Meghalaya::West Garo Hills": {
+    "lat": 25.6037,
+    "lng": 90.1999,
+    "geoDistrict": "West Garo Hills",
+    "geoState": "Meghalaya",
+    "resolution": "exact_geojson_match",
+    "note": "Matched directly to bundled GeoJSON district polygon centroid"
+  },
+  "Karnataka::Mysuru": {
+    "lat": 12.2359,
+    "lng": 76.4774,
+    "geoDistrict": "Mysuru",
+    "geoState": "Karnataka",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Odisha::Angul": {
+    "lat": 21.0797,
+    "lng": 84.9428,
+    "geoDistrict": "Angul",
+    "geoState": "Odisha",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Punjab::Firozepur": {
+    "lat": 30.9254,
+    "lng": 74.7616,
+    "geoDistrict": "Ferozepur",
+    "geoState": "Punjab",
+    "resolution": "official_rename_match",
+    "note": "Spelling match Ferozepur"
+  },
+  "Dadra and Nagar Haveli and Daman and Diu::Dadra and Nagar Haveli": {
+    "lat": 20.2068,
+    "lng": 73.0573,
+    "geoDistrict": "Dadra and Nagar Haveli",
+    "geoState": "Dadra and Nagar Haveli and Daman and Diu",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "West Bengal::South 24 Parganas": {
+    "lat": 22.125,
+    "lng": 88.4865,
+    "geoDistrict": "South 24 Parganas",
+    "geoState": "West Bengal",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Assam::Sivasagar": {
+    "lat": 26.9889,
+    "lng": 94.6816,
+    "geoDistrict": "Sivasagar",
+    "geoState": "Assam",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Sikkim::Pakyong": {
+    "lat": 27.269,
+    "lng": 88.679,
+    "geoDistrict": "East Sikkim",
+    "geoState": "Sikkim",
+    "resolution": "carved_district_parent_geojson",
+    "note": "Pakyong carved from East Sikkim (2021)"
+  },
+  "West Bengal::Purulia": {
+    "lat": 23.2612,
+    "lng": 86.4182,
+    "geoDistrict": "Purulia",
+    "geoState": "West Bengal",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Karnataka::Shivamogga": {
+    "lat": 14.0452,
+    "lng": 75.1497,
+    "geoDistrict": "Shivamogga",
+    "geoState": "Karnataka",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Meghalaya::East Jaintia Hills": {
+    "lat": 25.2595,
+    "lng": 92.4851,
+    "geoDistrict": "East Jaintia Hills",
+    "geoState": "Meghalaya",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Uttar Pradesh::Prayagraj": {
+    "lat": 25.322,
+    "lng": 81.9661,
+    "geoDistrict": "Prayagraj",
+    "geoState": "Uttar Pradesh",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Karnataka::Bengaluru Urban": {
+    "lat": 12.9191,
+    "lng": 77.6107,
+    "geoDistrict": "Bengaluru Urban",
+    "geoState": "Karnataka",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Karnataka::Bengaluru Rural": {
+    "lat": 13.1732,
+    "lng": 77.6002,
+    "geoDistrict": "Bengaluru Rural",
+    "geoState": "Karnataka",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "Maharashtra::Gondia": {
+    "lat": 21.1361,
+    "lng": 80.2392,
+    "geoDistrict": "Gondia",
+    "geoState": "Maharashtra",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  },
+  "West Bengal::Darjeeling": {
+    "lat": 26.8812,
+    "lng": 88.2421,
+    "geoDistrict": "Darjeeling",
+    "geoState": "West Bengal",
+    "resolution": "exact_geojson_match",
+    "note": "Exact match"
+  }
+}

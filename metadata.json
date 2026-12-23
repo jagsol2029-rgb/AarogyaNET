@@ -1,0 +1,8 @@
+{
+  "name": "Remix  AarogyNet — Public-Health Outbreak Intelligence Platform",
+  "description": "Institutional decision-support frontend for analyzing India\u0027s 2026 IDSP Weekly Outbreak Reports (Weeks 1–8) with interactive risk mapping, cluster graph exploration, illustrative forecasting, and investigation briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

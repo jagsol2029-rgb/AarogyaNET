@@ -1,0 +1,97 @@
+{
+  "sourceId": "NCVBDC-JE-2018-2026",
+  "sourceUrl": "https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=2&lid=4001&sublinkid=5917&font=Increase&theme=Green",
+  "disease": "Japanese Encephalitis (JE)",
+  "referenceNote": "2026(P) is provisional through 31 July 2026 — do not compare directly to full calendar years without noting partial-year coverage. Blank West Bengal 2020–2026 cells are strictly null (NOT_REPORTED), never zero.",
+  "normalizationLog": [
+    "Source typo 'Telengana' mapped to 'Telangana' in ETL specification.",
+    "West Bengal blank cells (2020–2026) preserved as null / NOT_REPORTED."
+  ],
+  "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026(P) Jul"],
+  "states": [
+    {
+      "state": "Maharashtra",
+      "series": [
+        { "year": "2018", "cases": 6, "deaths": 1 },
+        { "year": "2019", "cases": 35, "deaths": 10 },
+        { "year": "2020", "cases": 2, "deaths": 1 },
+        { "year": "2021", "cases": 0, "deaths": 0 },
+        { "year": "2022", "cases": 2, "deaths": 0 },
+        { "year": "2023", "cases": 5, "deaths": 0 },
+        { "year": "2024", "cases": 5, "deaths": 2 },
+        { "year": "2025", "cases": 7, "deaths": 1 },
+        { "year": "2026(P) Jul", "cases": 8, "deaths": 0, "provisional": true }
+      ]
+    },
+    {
+      "state": "Assam",
+      "series": [
+        { "year": "2018", "cases": 509, "deaths": 94 },
+        { "year": "2019", "cases": 642, "deaths": 161 },
+        { "year": "2020", "cases": 320, "deaths": 51 },
+        { "year": "2021", "cases": 218, "deaths": 40 },
+        { "year": "2022", "cases": 456, "deaths": 96 },
+        { "year": "2023", "cases": 525, "deaths": 34 },
+        { "year": "2024", "cases": 670, "deaths": 53 },
+        { "year": "2025", "cases": 423, "deaths": 79 },
+        { "year": "2026(P) Jul", "cases": 261, "deaths": 36, "provisional": true }
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "series": [
+        { "year": "2018", "cases": 35, "deaths": 5 },
+        { "year": "2019", "cases": 33, "deaths": 4 },
+        { "year": "2020", "cases": 17, "deaths": 0 },
+        { "year": "2021", "cases": 20, "deaths": 1 },
+        { "year": "2022", "cases": 33, "deaths": 1 },
+        { "year": "2023", "cases": 32, "deaths": 2 },
+        { "year": "2024", "cases": 31, "deaths": 3 },
+        { "year": "2025", "cases": 31, "deaths": 1 },
+        { "year": "2026(P) Jul", "cases": 7, "deaths": 0, "provisional": true }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "series": [
+        { "year": "2018", "cases": 147, "deaths": 0 },
+        { "year": "2019", "cases": 231, "deaths": 1 },
+        { "year": "2020", "cases": 47, "deaths": 1 },
+        { "year": "2021", "cases": 37, "deaths": 2 },
+        { "year": "2022", "cases": 28, "deaths": 0 },
+        { "year": "2023", "cases": 20, "deaths": 2 },
+        { "year": "2024", "cases": 47, "deaths": 0 },
+        { "year": "2025", "cases": 65, "deaths": 0 },
+        { "year": "2026(P) Jul", "cases": 43, "deaths": 0, "provisional": true }
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "series": [
+        { "year": "2018", "cases": 323, "deaths": 25 },
+        { "year": "2019", "cases": 235, "deaths": 21 },
+        { "year": "2020", "cases": 100, "deaths": 9 },
+        { "year": "2021", "cases": 153, "deaths": 5 },
+        { "year": "2022", "cases": 124, "deaths": 4 },
+        { "year": "2023", "cases": 92, "deaths": 3 },
+        { "year": "2024", "cases": 61, "deaths": 2 },
+        { "year": "2025", "cases": 63, "deaths": 2 },
+        { "year": "2026(P) Jul", "cases": 4, "deaths": 0, "provisional": true }
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "series": [
+        { "year": "2018", "cases": 140, "deaths": 35 },
+        { "year": "2019", "cases": 82, "deaths": 11 },
+        { "year": "2020", "cases": null, "deaths": null, "flag": "NOT_REPORTED" },
+        { "year": "2021", "cases": null, "deaths": null, "flag": "NOT_REPORTED" },
+        { "year": "2022", "cases": null, "deaths": null, "flag": "NOT_REPORTED" },
+        { "year": "2023", "cases": null, "deaths": null, "flag": "NOT_REPORTED" },
+        { "year": "2024", "cases": null, "deaths": null, "flag": "NOT_REPORTED" },
+        { "year": "2025", "cases": null, "deaths": null, "flag": "NOT_REPORTED" },
+        { "year": "2026(P) Jul", "cases": null, "deaths": null, "flag": "NOT_REPORTED", "provisional": true }
+      ]
+    }
+  ]
+}

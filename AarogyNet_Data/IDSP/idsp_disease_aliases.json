@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "policy": "Preserve raw source labels verbatim. Normalize orthographic/line-wrap typos only. Never collapse medically distinct syndromes or pathogens.",
+  "orthographicAliases": [
+    {
+      "rawPattern": "Acute Diarrheal Disease",
+      "normalizedLabel": "Acute Diarrhoeal Disease",
+      "rationale": "US vs British spelling variant between page-2 chart labels and table cells."
+    },
+    {
+      "rawPattern": "Acute Gastroenteri tis / Acute Gastroenterit is / Acute Gastroenteriti s",
+      "normalizedLabel": "Acute Gastroenteritis",
+      "rationale": "PDF narrow-column line-wrap artifact."
+    },
+    {
+      "rawPattern": "Chikunguny a",
+      "normalizedLabel": "Chikungunya",
+      "rationale": "PDF narrow-column line-wrap artifact."
+    },
+    {
+      "rawPattern": "Crimean - Congo Haemorrhagi c Fever",
+      "normalizedLabel": "Crimean-Congo Haemorrhagic Fever",
+      "rationale": "PDF narrow-column line-wrap artifact."
+    },
+    {
+      "rawPattern": "Dysentry",
+      "normalizedLabel": "Dysentery",
+      "rationale": "Source PDF spelling typo."
+    },
+    {
+      "rawPattern": "Fever with rash",
+      "normalizedLabel": "Fever with Rash",
+      "rationale": "Case normalization only."
+    },
+    {
+      "rawPattern": "Surpected Typhoid",
+      "normalizedLabel": "Suspected Typhoid",
+      "rationale": "Source PDF typo in BH/SAH/2026/12/483 (verified against Widal-positive S. typhi narrative)."
+    },
+    {
+      "rawPattern": "Acute Diarrhoeal Disease ( Klebsiella)",
+      "normalizedLabel": "Acute Diarrhoeal Disease (Klebsiella)",
+      "rationale": "Whitespace normalization around parentheses only."
+    }
+  ],
+  "keptDistinctDeliberately": [
+    {
+      "labelA": "Acute Diarrhoeal Disease",
+      "labelB": "Acute Diarrhoeal Disease (Klebsiella)",
+      "rationale": "Specific pathogen-attributed outbreak (AP/GUN/2026/12/453) preserved distinctly rather than collapsed."
+    },
+    {
+      "labelA": "Acute Diarrhoeal Disease",
+      "labelB": "Acute Gastroenteritis",
+      "rationale": "Reported separately on IDSP page-2 bar charts and historical 2022–2026 charts."
+    },
+    {
+      "labelA": "Hepatitis A",
+      "labelB": "Hepatitis A & E",
+      "rationale": "Dual-virus co-circulation outbreaks (e.g., Ambala Wk 9, Jalpaiguri Wk 11, Bhilwara Wk 9) must remain separate from Hepatitis A alone."
+    },
+    {
+      "labelA": "Food Poisoning",
+      "labelB": "Suspected Food Poisoning",
+      "rationale": "Preserved verbatim as reported separately on the Week 10 page-2 chart (Food Poisoning=1, Suspected Food Poisoning=1)."
+    },
+    {
+      "labelA": "Mpox (Clade I)",
+      "labelB": "Mpox (Clade II)",
+      "rationale": "Clinically and epidemiologically distinct clades (Clade I in Wk 2/4 vs Clade II in Wk 10 KL/KOZ/2026/10/409)."
+    },
+    {
+      "labelA": "Meningitis",
+      "labelB": "Meningococcal Meningitis",
+      "rationale": "Distinct specificity on IDSP charts (Wk 9 Meningococcal Meningitis vs Wk 13 Meningitis, though narrative in Wk 13 KL/PAL/2026/13/526 identifies Neisseria meningitidis)."
+    },
+    {
+      "labelA": "Fever",
+      "labelB": "Fever with Rash",
+      "rationale": "Distinct clinical syndromes."
+    },
+    {
+      "labelA": "Dysentery",
+      "labelB": "Shigellosis",
+      "rationale": "Syndromic label vs pathogen-confirmed label kept distinct."
+    }
+  ],
+  "unresolvedOrCaveatItems": [
+    {
+      "recordId": "KL/PAL/2026/13/526",
+      "rawDisease": "Meningitis",
+      "narrativeNote": "Lab narrative reports Neisseria meningitidis positive blood culture; label kept as \"Meningitis\" to match page-2 chart (N=1)."
+    },
+    {
+      "recordId": "TN/THE/2026/9/348",
+      "rawDisease": "Fever",
+      "narrativeNote": "Negative IgM ELISA panel; remains undifferentiated Fever."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "sourceFileName": "IDSP Weekly Outbreak Reports 2026 (Weeks 1–8 combined + Weeks 9–13 PDFs)",
+  "sourceAssetPath": "/assets/aistudio/13_week_26_f8b3f420.pdf",
+  "sourceFiles": [
+    "2026weekly data for arogyaNet .pdf (Wk 1–8, 176 pp.)",
+    "9 week 26.pdf (36 pp.)",
+    "10 week 26.pdf (26 pp.)",
+    "11 week 26.pdf (25 pp.)",
+    "12 week 26.pdf (21 pp.)",
+    "13 week 26.pdf (20 pp.)"
+  ],
+  "pagesInspected": 304,
+  "tablePagesParsed": 278,
+  "weeksCovered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "recordsExtracted": 529,
+  "expectedRecordsFromCharts": 529,
+  "missingSequenceNumbers": [],
+  "lateReportedRecords": 59,
+  "totalCases": 15669,
+  "totalDeaths": 17,
+  "uniqueStates": 30,
+  "uniqueDistricts": 266,
+  "uniqueDiseases": 36,
+  "dateCoverage": {
+    "reportingPeriod": "29 Dec 2025 to 29 Mar 2026 (IDSP Weeks 1–13, 2026)",
+    "earliestOnsetDate": "2025-11-15",
+    "latestOnsetDate": "2026-03-29",
+    "earliestReportingDate": "2025-12-29",
+    "latestReportingDate": "2026-03-29"
+  },
+  "missingFields": {
+    "casesMissing": 0,
+    "deathsMissing": 0,
+    "startDateMissing": 0,
+    "reportingDateMissing": 59,
+    "ageGroupUnextracted": 91,
+    "commentsMissing": 0
+  },
+  "anomalyCount": 5,
+  "anomaliesSample": [
+    {
+      "id": "KL/KOZ/2026/10/409",
+      "flags": [
+        "late_reported_missing_reporting_date",
+        "source_pdf_onset_date_narrative_mismatch_03_02_vs_24_02"
+      ],
+      "state": "Kerala",
+      "district": "Kozhikode",
+      "disease": "Mpox (Clade II)",
+      "cases": 1,
+      "deaths": 0,
+      "startDate": "03-02-2026",
+      "reportingDate": null
+    },
+    {
+      "id": "KL/PAL/2026/11/428",
+      "flags": [
+        "disease_label_normalized",
+        "source_pdf_comment_year_typo_07_03_36"
+      ],
+      "state": "Kerala",
+      "district": "Palakkad",
+      "disease": "Acute Gastroenteritis",
+      "cases": 195,
+      "deaths": 0,
+      "startDate": "09-03-2026",
+      "reportingDate": "09-03-2026"
+    },
+    {
+      "id": "AP/GUN/2026/12/453",
+      "flags": [
+        "disease_label_normalized",
+        "source_pdf_comment_copy_paste_subdistrict_mormugao"
+      ],
+      "state": "Andhra Pradesh",
+      "district": "Guntur",
+      "disease": "Acute Diarrhoeal Disease (Klebsiella)",
+      "cases": 65,
+      "deaths": 0,
+      "startDate": "09-03-2026",
+      "reportingDate": "16-03-2026"
+    },
+    {
+      "id": "OR/RAY/2026/12/472",
+      "flags": [
+        "negative_reporting_lag"
+      ],
+      "state": "Odisha",
+      "district": "Rayagada",
+      "disease": "Acute Diarrhoeal Disease",
+      "cases": 14,
+      "deaths": 0,
+      "startDate": "17-03-2026",
+      "reportingDate": "16-03-2026"
+    },
+    {
+      "id": "BH/SAH/2026/12/483",
+      "flags": [
+        "late_reported_missing_reporting_date",
+        "disease_label_normalized",
+        "source_pdf_typo_surpected_typhoid"
+      ],
+      "state": "Bihar",
+      "district": "Saharsa",
+      "disease": "Suspected Typhoid",
+      "cases": 18,
+      "deaths": 0,
+      "startDate": "19-02-2026",
+      "reportingDate": null
+    }
+  ],
+  "limitations": [
+    "Reporting Date column is structurally absent in all 59 rows of the PDF \"Disease Outbreaks of Previous Weeks Reported Late\" tables across Weeks 1–13; reportingDate is preserved strictly as null.",
+    "Historical 2022–2025 comparison bar charts on page 2 do not include printed numeric data tables. Weeks 9–13 vector bar rectangle widths were decoded geometrically (±1 alert tolerance) and cross-checked against extracted 2026 table counts (100% exact match in Week 13).",
+    "District population denominators, ICU beds, isolation rooms, diagnostic kit stock, and hospital admission capacities are NOT present in IDSP weekly PDFs. Dependent metrics remain unavailable or clearly marked illustrative.",
+    "Weekly cover sheets report aggregate counts of submitting States/UTs and NIL reports without naming non-reporting states.",
+    "Source PDF typos preserved verbatim alongside normalized values: OR/RAY/2026/12/472 (-1d negative lag), BH/SAH/2026/12/483 (\"Surpected Typhoid\"), AP/GUN/2026/12/453 (\"Sub-District Mormugao\"), KL/PAL/2026/11/428 (\"07.03.36\"), KL/KOZ/2026/10/409 (table onset 03-02 vs narrative 24-02), and Week 12 heading (\"reported from LATE\").",
+    "Thirteen winter/early-spring weeks (29 Dec 2025 – 29 Mar 2026) cannot replace a multi-year seasonal baseline for monsoon-driven vector-borne or water-borne diseases."
+  ],
+  "generatedAtIso": "2026-12-23T19:15:27.616Z"
+}

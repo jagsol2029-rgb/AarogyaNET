@@ -1,0 +1,302 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --an-canvas: #F7F6F2;
+  --an-surface: #FFFFFF;
+  --an-sidebar: #EFECE6;
+  --an-stone: #E9E6DF;
+  --an-divider: #DDD8CE;
+  --an-control-border: #6E7780;
+  --an-ink: #1C242B;
+  --an-ink-muted: #4A5560;
+  --an-ink-subtle: #55606A;
+  --an-brand: #1E4D6B;
+  --an-brand-hover: #14354A;
+  --an-brand-tint: #E6EFF4;
+  --an-accent: #247C73;
+
+  /* Invariant semantic brand & status accents */
+  --an-teal: #247C73;
+  --an-teal-ink: #1C635C;
+  --an-teal-tint: #E6F1ED;
+  --an-research: #7161A8;
+  --an-research-ink: #53438A;
+  --an-research-tint: #F0EDF7;
+  --an-research-border: #CEC6E4;
+  --an-amber: #E6A23C;
+  --an-amber-ink: #7A4800;
+  --an-amber-tint: #FBF3E4;
+  --an-terracotta: #C65D3A;
+  --an-terracotta-ink: #8F3719;
+  --an-terracotta-tint: #FCECE6;
+  --an-crimson: #A52A35;
+  --an-crimson-ink: #881C24;
+  --an-crimson-tint: #F9E7E9;
+
+  --an-report-cover-bg: #14354A;
+  --an-report-cover-ink: #FFFFFF;
+  --an-report-cover-muted: #C7D8E4;
+  --an-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme {
+  --color-canvas: var(--an-canvas);
+  --color-surface: var(--an-surface);
+  --color-sidebar: var(--an-sidebar);
+  --color-stone-ui: var(--an-stone);
+  --color-divider: var(--an-divider);
+  --color-control-border: var(--an-control-border);
+  --color-ink: var(--an-ink);
+  --color-ink-muted: var(--an-ink-muted);
+  --color-ink-subtle: var(--an-ink-subtle);
+  --color-brand: var(--an-brand);
+  --color-brand-hover: var(--an-brand-hover);
+  --color-brand-tint: var(--an-brand-tint);
+  --color-accent: var(--an-accent);
+
+  --color-status-baseline: #1C635C;
+  --color-status-watchlist: #7A4800;
+  --color-status-elevated: #8F3719;
+  --color-status-critical: #881C24;
+  --color-status-research: #53438A;
+  --color-status-info: #3B5B78;
+
+  --font-editorial: "Space Grotesk", "Manrope", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-sans: "Source Sans 3", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-serif: "Space Grotesk", "Manrope", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-simple: "Nunito Sans", "Source Sans 3", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    background-color: var(--an-canvas);
+    color: var(--an-ink);
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1 {
+    font-family: var(--font-editorial);
+    text-wrap: balance;
+  }
+
+  h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* High-visibility WCAG 2.2 keyboard focus ring */
+  *:focus-visible {
+    outline: 3px solid #FFEB3B;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-simple-prose {
+  font-family: var(--font-simple);
+}
+
+/* Swiss Editorial + Soft Neo-Brutalist surface primitives */
+.an-panel {
+  background-color: var(--an-surface);
+  border: 1px solid var(--an-divider);
+  border-radius: 6px;
+}
+
+.an-panel-soft {
+  background-color: var(--an-sidebar);
+  border: 1px solid var(--an-divider);
+  border-radius: 6px;
+}
+
+.an-panel-research {
+  background-color: var(--an-research-tint);
+  border: 1px solid var(--an-research-border);
+  border-radius: 6px;
+}
+
+.an-rule-top {
+  border-top: 1px solid var(--an-ink);
+}
+
+.an-kpi-value {
+  font-family: var(--font-editorial);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+
+/* Crisp tactile interactive buttons (compositor-only hover transitions <= 180ms) */
+.an-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: 4px;
+  border: 1px solid var(--an-brand);
+  background-color: var(--an-brand);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.45rem 0.85rem;
+  white-space: nowrap;
+  transition: background-color 160ms var(--an-ease), border-color 160ms var(--an-ease), transform 140ms var(--an-ease);
+}
+
+.an-btn-primary:hover:not(:disabled) {
+  background-color: var(--an-brand-hover);
+  border-color: var(--an-brand-hover);
+}
+
+.an-btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.an-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: 4px;
+  border: 1px solid var(--an-control-border);
+  background-color: var(--an-surface);
+  color: var(--an-ink);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.45rem 0.85rem;
+  white-space: nowrap;
+  transition: background-color 160ms var(--an-ease), border-color 160ms var(--an-ease), color 160ms var(--an-ease), transform 140ms var(--an-ease);
+}
+
+.an-btn-secondary:hover:not(:disabled) {
+  background-color: var(--an-sidebar);
+  border-color: var(--an-ink);
+}
+
+.an-btn-secondary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+/* Hatched stone pattern for regions with no reported data */
+.hatch-pattern-bg {
+  background-color: var(--an-stone);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--an-stone),
+    var(--an-stone) 5px,
+    var(--an-divider) 5px,
+    var(--an-divider) 6px
+  );
+}
+
+/* Subtle Leaflet overrides to match active scientific theme */
+.leaflet-container {
+  font-family: var(--font-sans) !important;
+  background: #E8ECEF !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 6px !important;
+  box-shadow: 0 4px 16px rgba(28, 36, 43, 0.14) !important;
+  border: 1px solid var(--an-divider);
+  padding: 0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px !important;
+  color: var(--an-ink);
+}
+
+.leaflet-tooltip {
+  background: #FFFFFF !important;
+  border: 1px solid var(--an-control-border) !important;
+  border-radius: 4px !important;
+  color: var(--an-ink) !important;
+  box-shadow: 0 2px 8px rgba(28, 36, 43, 0.12) !important;
+  font-size: 12px !important;
+  padding: 6px 8px !important;
+}
+
+.leaflet-control-zoom a {
+  color: var(--an-ink) !important;
+  border-color: var(--an-divider) !important;
+  background: #FFFFFF !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: var(--an-sidebar) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.88) !important;
+  color: var(--an-ink-muted) !important;
+  font-size: 10px !important;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 14mm 12mm 16mm 12mm;
+  @bottom-left {
+    content: "AarogyNet — Modern Scientific Intelligence · Draft awaiting review";
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    font-size: 9px;
+    color: #4A5560;
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 9px;
+    color: #4A5560;
+  }
+}
+
+@page landscapeSheet {
+  size: A4 landscape;
+  margin: 12mm;
+}
+
+.print-landscape {
+  page: landscapeSheet;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #1C242B !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .print-page-break {
+    break-before: page;
+    page-break-before: always;
+  }
+}
